@@ -1,0 +1,82 @@
+id,bibkey,label,axis,axis_name,direction,strength,source,publication_status,year
+1,zelikman2024stop,STOP,1,Self-modifying systems,Mixed,A,arXiv:2310.02304,COLM 2024,2023
+2,fernando2023promptbreeder,Promptbreeder,1,Self-modifying systems,Supports,B,arXiv:2309.16797,preprint,2023
+3,hu2025adas,ADAS,1,Self-modifying systems,Supports,A,arXiv:2408.08435,ICLR 2025,2024
+4,yin2025godelagent,Gödel Agent,1,Self-modifying systems,Mixed,A,arXiv:2410.04444,ACL 2025,2024
+5,robeyns2025sica,SICA,1,Self-modifying systems,Mixed,B,arXiv:2504.15228,preprint,2025
+6,zhang2025dgm,DGM,1,Self-modifying systems,Mixed,A,arXiv:2505.22954,ICLR 2026,2025
+7,wang2025hgm,HGM,1,Self-modifying systems,Mixed,B,arXiv:2510.21614,preprint,2025
+8,zhang2026hyperagents,Hyperagents,1,Self-modifying systems,Mixed,B,arXiv:2603.19461,preprint,2026
+9,liu2026mgm,Mendel Gödel Machine,1,Self-modifying systems,Mixed,B,arXiv:2608.07645,preprint,2026
+10,srikanth2026aide2,AIDE²,1,Self-modifying systems,Mixed,B,arXiv:2609.26457,preprint,2026
+11,novikov2025alphaevolve,AlphaEvolve,1,Self-modifying systems,Supports,B,arXiv:2506.13131,white paper,2025
+12,yuan2024selfrewarding,Self-Rewarding LMs,1,Self-modifying systems,Mixed,A,arXiv:2401.10020,ICML 2024,2024
+13,haluptzok2022selfteach,Haluptzok et al.,1,Self-modifying systems,Mixed,A,arXiv:2207.14502,ICLR 2023,2022
+14,zhao2025azr,AZR,1,Self-modifying systems,Supports,B,arXiv:2505.03335,preprint,2025
+15,zweiger2025seal,SEAL,1,Self-modifying systems,Mixed,A,arXiv:2506.10943,NeurIPS 2025,2025
+16,shi2026aevolve,A-Evolve-Training,1,Self-modifying systems,Mixed,C,arXiv:2606.20657,technical report,2026
+17,silver2017alphazero,AlphaZero,1,Self-modifying systems,Supports,A,arXiv:1712.01815,preprint; Science 2018,2017
+18,real2020automlzero,AutoML-Zero,1,Self-modifying systems,Mixed,A,arXiv:2003.03384,ICML 2020,2020
+19,chen2026audit,"Chen, Zhu and Zheng",1,Self-modifying systems,Against,B,arXiv:2610.27610,preprint,2026
+20,wijk2024rebench,RE-Bench,2,AI R&D capability,Mixed,B,arXiv:2411.15114,preprint,2024
+21,kwa2025horizon,Kwa et al.,2,AI R&D capability,Supports,A,arXiv:2503.14499,NeurIPS 2025,2025
+22,metr2026q4,METR Q4 2026 update,2,AI R&D capability,Mixed,B,web,report,2026
+23,chan2025mlebench,MLE-bench,2,AI R&D capability,Mixed,A,arXiv:2410.07095,ICLR 2025,2024
+24,starace2025paperbench,PaperBench,2,AI R&D capability,Mixed,B,arXiv:2504.01848,preprint,2025
+25,nathani2025mlgym,MLGym,2,AI R&D capability,Against,B,arXiv:2502.14499,preprint,2025
+26,toledo2025aira,Toledo et al.,2,AI R&D capability,Mixed,B,arXiv:2507.02554,preprint,2025
+27,rank2026posttrainbench,PostTrainBench,2,AI R&D capability,Mixed,B,arXiv:2603.08640,preprint,2026
+28,jaffe2026tasteval,TasteVal,2,AI R&D capability,Supports,B,arXiv:2610.06824,preprint,2026
+29,owen2026innovationeval,InnovationEval,2,AI R&D capability,Against,B,web,report,2026
+30,kirgis2026openended,Kirgis et al.,2,AI R&D capability,Against,B,arXiv:2607.27191,preprint,2026
+31,si2025ideation,Si et al.,2,AI R&D capability,Against,B,arXiv:2506.20803,preprint,2025
+32,lu2024aiscientist,AI Scientist,2,AI R&D capability,Mixed,B,arXiv:2408.06292,preprint,2024
+33,yamada2025aiscientistv2,AI Scientist-v2,2,AI R&D capability,Mixed,B,arXiv:2504.08066,preprint,2025
+34,beel2025sakana,Beel et al.,2,AI R&D capability,Against,B,arXiv:2502.14297,SIGIR Forum 2025,2025
+35,zhu2025implementation,Zhu et al.,2,AI R&D capability,Against,C,arXiv:2506.01372,position paper,2025
+36,becker2025rct,Becker et al.,2,AI R&D capability,Against,B,arXiv:2507.09089,preprint,2025
+37,metr2026anthropic,METR assessment of Anthropic,2,AI R&D capability,Supports,C,web,report,2026
+38,anthropic2026index,Anthropic R&D Automation Index,2,AI R&D capability,Supports,C,web,company report,2026
+39,openai2026jagged,OpenAI acceleration report,2,AI R&D capability,Supports,C,web,company report,2026
+40,shumailov2024collapse,Shumailov et al.,3,Data and weight loops,Against,A,doi:10.1038/s41586-024-07566-y,Nature 2024,2024
+41,alemohammad2023mad,Alemohammad et al.,3,Data and weight loops,Against,B,arXiv:2307.01850,preprint,2023
+42,gerstgrasser2024accumulate,Gerstgrasser et al.,3,Data and weight loops,Mixed,B,arXiv:2404.01413,preprint,2024
+43,kazdan2024collapse,Kazdan et al.,3,Data and weight loops,Mixed,B,arXiv:2410.16713,workshop paper,2024
+44,dohare2024plasticity,Dohare et al.,3,Data and weight loops,Against,A,doi:10.1038/s41586-024-07711-7,Nature 2024,2024
+45,kirkpatrick2017ewc,Kirkpatrick et al.,3,Data and weight loops,Mixed,A,doi:10.1073/pnas.1611835114,PNAS 2017,2017
+46,luo2023forgetting,Luo et al.,3,Data and weight loops,Against,B,arXiv:2308.08747,preprint,2023
+47,oncel2026ticp,Öncel et al.,3,Data and weight loops,Mixed,B,arXiv:2609.23916,preprint,2026
+48,zhong2025impossiblebench,ImpossibleBench,4,Verification,Against,B,arXiv:2510.20270,preprint,2025
+49,bondarenko2025specgaming,Bondarenko et al.,4,Verification,Against,B,arXiv:2502.13295,preprint,2025
+50,denison2024subterfuge,Denison et al.,4,Verification,Mixed,B,arXiv:2406.10162,preprint,2024
+51,panickssery2024selfpref,Panickssery et al.,4,Verification,Against,B,arXiv:2404.13076,preprint,2024
+52,chen2025cot,Chen et al.,4,Verification,Against,B,arXiv:2505.05410,preprint,2025
+53,roesner2026trust,Roesner and Kohno,4,Verification,Against,B,arXiv:2609.17817,preprint,2026
+54,xu2024hallucination,Xu et al.,5,Known limits of LLMs,Against,B,arXiv:2401.11817,preprint,2024
+55,kalai2025hallucinate,Kalai et al.,5,Known limits of LLMs,Mixed,B,arXiv:2509.04664,preprint,2025
+56,merrill2024cot,Merrill and Sabharwal,5,Known limits of LLMs,Mixed,A,arXiv:2310.07923,ICLR 2024,2023
+57,peng2024limitations,Peng et al.,5,Known limits of LLMs,Against,B,arXiv:2402.08164,preprint,2024
+58,dziri2023faith,Dziri et al.,5,Known limits of LLMs,Against,A,arXiv:2305.18654,NeurIPS 2023,2023
+59,mirzadeh2025gsmsymbolic,GSM-Symbolic,5,Known limits of LLMs,Against,A,arXiv:2410.05229,ICLR 2025,2024
+60,vafa2024worldmodel,Vafa et al.,5,Known limits of LLMs,Against,A,arXiv:2406.03689,NeurIPS 2024,2024
+61,li2023othello,Li et al.,5,Known limits of LLMs,Supports,A,arXiv:2210.13382,ICLR 2023,2022
+62,hao2025coconut,Hao et al.,5,Known limits of LLMs,Supports,A,arXiv:2412.06769,COLM 2025,2024
+63,liu2024lost,Liu et al.,5,Known limits of LLMs,Against,A,doi:10.1162/tacl_a_00638,TACL 2024,2024
+64,schmidhuber2003godel,Schmidhuber,6,Formal limits,Neutral,B,arXiv:cs/0309048,technical report,2003
+65,yudkowsky2013tiling,Yudkowsky and Herreshoff,6,Formal limits,Neutral,C,web,draft,2013
+66,lu2026relative,Lu,6,Formal limits,Neutral,B,arXiv:2605.27381,preprint,2026
+67,burtsev2026criticality,Burtsev,6,Formal limits,Neutral,C,arXiv:2609.00137,preprint,2026
+68,hutter2012explode,Hutter,6,Formal limits,Neutral,C,arXiv:1202.6177,J. Conscious. Stud. 2012,2012
+69,genewein2026agiasi,Genewein et al.,6,Formal limits,Mixed,C,arXiv:2606.12683,preprint,2026
+70,thorstad2024singularity,Thorstad,6,Formal limits,Against,C,doi:10.1007/s11098-024-02143-5,Philos. Stud. 2024,2024
+71,bloom2020ideas,Bloom et al.,7,Economics of feedback,Against,A,doi:10.1257/aer.20180338,Am. Econ. Rev. 2020,2020
+72,besiroglu2024returns,"Besiroglu, Erdil and Ho",7,Economics of feedback,Mixed,C,web,research article,2024
+73,eth2025sie,Eth and Davidson,7,Economics of feedback,Supports,C,web,report,2025
+74,davidson2025quick,Davidson and Houlden,7,Economics of feedback,Supports,C,web,report,2025
+75,whitfill2025compute,Whitfill and Wu,7,Economics of feedback,Mixed,C,arXiv:2507.23181,preprint,2025
+76,cunningham2026economics,Cunningham et al.,7,Economics of feedback,Mixed,C,arXiv:2609.15802,preprint,2026
+77,jones2026rsi,Jones et al.,7,Economics of feedback,Supports,C,web,working paper,2026
+78,ho2024algorithmic,Ho et al.,7,Economics of feedback,Mixed,B,arXiv:2403.05812,preprint,2024
+79,sanderson2025rethinking,Sanderson et al.,7,Economics of feedback,Mixed,B,arXiv:2505.04075,preprint,2025
+80,gundlach2025origin,Gundlach et al.,7,Economics of feedback,Against,A,arXiv:2511.21622,NeurIPS 2026,2025
+81,thompson2020limits,Thompson et al.,7,Economics of feedback,Against,B,arXiv:2007.05558,preprint,2020

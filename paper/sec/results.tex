@@ -1,0 +1,314 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{The corpus}
+\label{sec:corpus}
+
+The corpus has \nIncl{} studies, \nRoundOne{} from round 1 and \nRoundTwo{} from round 2 (\cref{tab:counts,fig:map}). Only \nStrD{} compare improvers directly and one is research on how such comparisons are made; \nStrI{} report a mechanism or a product of a loop without that comparison; \nStrC{} concern the capability or the limits of models; and \nStrT{} are formal results, growth models or their estimates. Peer review is confirmed for \nPeer{}. Of the \nIncl{} studies, \nRecent{} are dated 2026. \Cref{app:evidence} gives the design, main result, caveat and codes of every study.
+
+\begin{table}[t]
+\centering
+\caption{Included studies by axis: total, additions of round 2, stratum of proximity to an improver contrast (D direct, I indirect, C context, T theory, M meta-research) and confirmed peer review.}
+\label{tab:counts}
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{5}{c}{Stratum} & Peer review \\
+\cmidrule(lr){4-8}
+Axis & $n$ & Round 2 & D & I & C & T & M & confirmed \\
+\midrule
+\tabinput{tables/corpus_counts}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig_evidence_map.pdf}
+  \caption{Evidence map. Each cell gives the number of included studies ($n=\nIncl$) on one of seven evidence axes, by stratum of proximity to a contrast between improvers (left) and by whether peer review is confirmed (right); the last columns give the additions of round 2 and the totals. Strata of the 81 studies of round 1 are those of the second coder, which saw the first coding; the 26 studies of round 2 were coded by the first reviewer. Shading scales with the count. Direct evidence is confined to axis 1 and amounts to six studies.}
+  \label{fig:map}
+\end{figure}
+
+\paragraph{What the audit of numbers found.} Of the 65 studies of round 1 with a PDF on arXiv, 44 have at least one checkable number in the evidence table, 130 numbers in all. Of these, 124 (95.4\%) occur verbatim in the current PDF. Of the six that do not, two are correct roundings of values in a table of the source, one is our own evaluation of a bound, and three could not be confirmed: two compute-equivalent gains attributed to \citet{sanderson2025rethinking}, whose text gives a combined gain of up to $3.5\times$, and one interval attributed to \citet{thompson2020limits}, for which the first version had quoted the 2020 text of a study revised in 2022. The three rows are corrected. The second audit found one further slip: a row had quoted an abstract (``17\% to 53\%'') where the paper's table shows 0.53 as the peak and 0.51 as the final value \citep{robeyns2025sica}. The audit covers neither the 16 studies without a PDF on arXiv nor qualitative statements, and a verbatim match does not show that a number was attributed correctly, so three unconfirmed values in 130 is a lower bound on the error of the extraction.
+
+\paragraph{Counts by direction are unstable.} \Cref{tab:sensitivity} gives the direction codes under nine restrictions of the corpus. Under every restriction the largest group is the mixed one. The supporting and opposing groups change places with the restriction: opposing studies outnumber supporting ones in the corpus as a whole (\nAgn{} to \nSup) and among studies with confirmed peer review, whereas in the direct stratum one study supports, five are mixed and none is against. A count therefore cannot carry a statement about the weight of evidence, and the first version's statement that the evidence weighs more against than for is withdrawn.
+
+\begin{table}[t]
+\centering
+\caption{Direction codes under nine restrictions of the corpus. The codes are one reviewer's judgement on the scale of the first version (\cref{tab:coding}); the table describes the corpus and its sensitivity and is not a weighing of evidence.}
+\label{tab:sensitivity}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Restriction & $n$ & Supports & Mixed & Against & Neutral \\
+\midrule
+\tabinput{tables/sensitivity}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Direct evidence on improver gain}
+\label{sec:direct}
+
+Six studies compare an earlier improver with a later one, and one audits how often such comparisons are made (\cref{tab:direct,fig:direct}). They are the evidence on H1.
+
+\paragraph{Improver gain has been observed under same-start controls.} In STOP, with GPT-4, the improver obtained after four iterations beats the seed improver on five tasks that it was not evolved on (3SAT: 21.2\% to 75.1\%), while with GPT-3.5 and Mixtral performance degrades over iterations \citep{zelikman2024stop}. In an audit of Hyperagents that starts both arms from the same repaired seed agent and runs 50 generations, the evolved meta-agent reaches 58.8\% against 53.2\% for the un-evolved one, a difference of 5.6 points (permutation $p=0.0159$, 95\% CI 2.4 to 8.8, five runs per cell) \citep{li2026errorbooks}. In SpecRSI, holding the starting agent fixed in a paired test, updating the improver raises the gain of a search from 5.7 to 6.9 points (paired difference 1.20, 95\% CI 1.112 to 1.288, positive in all five seeds) \citep{xu2026specrsi}.
+
+\paragraph{The gain is not consistent across models and is sensitive to controls.} The broadest test is an editor swap: across five models and three benchmarks, the initial and the evolved editor each make three independent edits of the same targets under the same budget and with the same logs. Evolved editors do not consistently produce better edits than the initial ones, even when evolution selects for editor advantage; the advantages are positive in most configurations and not uniformly distinguishable from zero, and the evolved editors mostly use fewer tokens per edit \citep{surina2026waiting}. The same study re-ran the ablation behind the transfer result of Hyperagents, where a fixed-improver variant started from transferred hyperagents reaches an improvement@50 of 0.630 against 0.0 from the initial agent \citep{zhang2026hyperagents}. It reproduces the gap with the original prompt and finds that the gap narrows substantially once the prompt says where the evaluation logs are, and that the medians of the two arms become similar when the prompt also states the objective \citep{surina2026waiting}. Part of that gap may therefore reflect information available to one arm. In AIDE$^2$ the arm in which the evolved agent drives the outer loop ends at 0.780 and the arm driven by the human-designed agent at 0.782; the authors read this as no obvious degradation, and without a margin of equivalence the comparison is inconclusive \citep{srikanth2026aide2}.
+
+\paragraph{A better improver does not by itself give a better system.} In the audit of Hyperagents both arms end below the seed from which they started (62.7\%). On 157 problems unseen during evolution the evolved meta-agent solves more new problems (16.3\% against 10.5\%), yet it still breaks 17.8\% of those previously solved against 20.1\%, above a self-noise of 13.0\%, and its net change is negative; a ledger of regressions that the authors add reduces the excess loss by 90\% on four held-out parents in a pilot of three meta-generations \citep{li2026errorbooks}. In Hyperagents a run of 200 further iterations started from transferred hyperagents ends at 0.640 (CI 0.550 to 0.720) against 0.610 (CI 0.510 to 0.680) from the initial agent, a difference that is not significant; its authors write that the results do not establish unbounded or self-accelerating improvement \citep{zhang2026hyperagents}. That contrast compares the best outcomes of two runs. It is not a test of a trend in $g_k$, and the first version of this paper, which called it a test of compounding, claimed more than the design identifies.
+
+\paragraph{The product is a poor proxy for the improver, and proper contrasts are rare.} An agent's own benchmark score correlates only weakly with the performance of its descendants (Pearson 0.27 to 0.44 for SICA and DGM), whereas the clade-based estimator of \cref{eq:cmp} reaches 0.51 to 0.87 \citep{wang2025hgm}. Of 26 studies claiming a better improver, 4 use a matched-budget, same-start comparison; 54 of 90 evaluate on tasks unused for selection; and 66 of 90 report a single run or do not state the number \citep{chen2026audit}. This is a finding about how the field measures and not an experimental failure of RSI; it is coded as meta-research and stays out of any tally of outcomes.
+
+\begin{table}[tp]
+\centering
+\caption{The six direct contrasts between improvers, with the features of design that bear on risk of bias. ``Not extracted'' marks a feature that we did not find in the passages read.}
+\label{tab:direct}
+\small
+\begin{tabular}{@{}L{2.1cm}L{3.5cm}L{3.1cm}L{3.2cm}L{2.8cm}@{}}
+\toprule
+Study & Contrast & Result & Start, budget, hold-out & Runs, uncertainty, replication \\
+\midrule
+STOP \citep{zelikman2024stop} & Seed improver against the improver after 4 iterations, on 5 new tasks & Higher on all five; 3SAT 21.2\% to 75.1\% & Same tasks and budget; transfer tasks unseen in evolution & 5 runs in the main protocol; interval not extracted; not replicated \\
+Hyperagents \citep{zhang2026hyperagents} & Fixed-improver variant from transferred against initial hyperagents; 200 further iterations & imp@50 0.630 against 0.0; then 0.640 against 0.610, not significant & Same budget; gain from each arm's own start; test set apart from validation & Intervals reported; information to the arms not controlled; gap narrows in a re-run \citep{surina2026waiting} \\
+AIDE$^2$ \citep{srikanth2026aide2} & Evolved against human-designed agent as driver of the outer loop & 0.780 against 0.782 & Same inner agent; private grade & Few runs per arm; no test; not replicated \\
+Surina et al.\ \citep{surina2026waiting} & Editor swap on shared targets; five models, three benchmarks & No consistent advantage; fewer tokens per edit & Same target, budget and logs; reward on validation tasks & 3 edits per target; $\pm 1$ s.e.; no numeric table \\
+Li et al.\ \citep{li2026errorbooks} & Evolved against un-evolved meta-agent of Hyperagents, 50 generations & 58.8\% against 53.2\%; both below the seed (62.7\%) & Same repaired seed; test set and 157 unseen problems & 5 runs per cell; $p=0.0159$; audit by another group \\
+SpecRSI \citep{xu2026specrsi} & Improver before and after learning; 20 rounds against a frozen improver & Gain 5.7 to 6.9 points; cumulative 42.1 against 21.2 & Same starting agent; held-out scores unused in selection & 5 seeds; paired interval; not replicated \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig_direct_contrasts.pdf}
+  \caption{Direct contrasts between an initial improver (open circle) and an evolved one (filled circle), each in the units of its study, so that heights are not comparable across panels. (a)~Improvement@50 of a fixed-improver variant of Hyperagents started from the initial agent and from transferred hyperagents \citep{zhang2026hyperagents}. (b)~Best test score after 200 further iterations from each start, with the reported intervals. (c)~Utility on five transfer tasks in STOP with GPT-4 \citep{zelikman2024stop}; the labelled pair is 3SAT. (d)~Accuracy after 50 generations in the audit of Hyperagents by \citet{li2026errorbooks}; the dashed line is the repaired seed from which both arms started. (e)~Final grade when the evolved or the human-designed agent drives the outer loop of AIDE$^2$ \citep{srikanth2026aide2}. (f)~Gain of a search with the improver before and after learning in SpecRSI \citep{xu2026specrsi}. The editor swap of \citet{surina2026waiting} reports no values in its text and is not drawn.}
+  \label{fig:direct}
+\end{figure}
+
+\subsection{Axis 1: systems that modify themselves}
+\label{sec:axis1}
+
+Self-improvement loops exist and work at limited scale: level L1 is demonstrated. Of the \nAxisOne{} studies on this axis, six compare improvers (\cref{sec:direct}); the others report the product of a loop, and none reports increments that grow from one generation to the next (\cref{tab:axis1}).
+
+\paragraph{Where the loop acts.} Most systems of the LLM era rewrite a prompt, an agent, a harness or a memory around a foundation model whose weights they do not update \citep{zelikman2024stop,fernando2023promptbreeder,hu2025adas,yin2025godelagent,robeyns2025sica,zhang2025dgm,wang2025hgm,zhang2026hyperagents,liu2026mgm,srikanth2026aide2,lu2026rsiopt,kim2026metan,surina2026waiting}. The authors of STOP state that, for this reason, their system is not full RSI \citep{zelikman2024stop}. Within that limit the product claim holds: agents improve on tasks kept apart from selection in ADAS, the Darwin G\"odel Machine (DGM), Hyperagents and AIDE$^2$ \citep{hu2025adas,zhang2025dgm,zhang2026hyperagents,srikanth2026aide2}.
+
+\paragraph{Per-round gains shrink in the loops that report them.} \Cref{tab:rounds} collects the loops that give a value per round, which is the evidence on H2. In the loops with continuity of weights the gain of a round falls within two to four rounds: from 2.66 to 0.19 points in SPIN, whose authors note that a fixed target distribution imposes a ceiling \citep{chen2024spin}; from 12.4 to 2.3 in SynPO after one rise \citep{dong2024synpo}; from 5.4 to 5.1 in Self-Rewarding Language Models \citep{yuan2024selfrewarding}; and from 0.02 to 0.01 on the external score of A-Evolve-Training \citep{shi2026aevolve}. STaR-GATE peaks after two of its three iterations \citep{andukuri2024stargate}, RISE reports two \citep{qu2024rise}, and SEAL and \citet{haluptzok2022selfteach} two each \citep{zweiger2025seal}. STaR ran 16 iterations on arithmetic and reached 89.5\% against 76.3\% for direct fine-tuning, but each iteration restarts from the original model and keeps only the rationales that reach the ground-truth answer, so what passes from one iteration to the next is filtered data and not weights \citep{zelikman2022star}. The first version of this paper said that loops through the weights stop within four rounds; that holds for the loops with continuity of weights that we read and not for STaR. The largest model for which such a loop reports a gain against an outside reference has 70B parameters \citep{yuan2024selfrewarding}; A-Evolve-Training also ran on models of 120B and 550B parameters, without a human comparison at that scale \citep{shi2026aevolve}.
+
+\paragraph{One study reports gains that persist over 20 rounds.} In SpecRSI the cumulative gain over 20 rounds reaches 42.1 points when the improver is updated each round against 21.2 points with a frozen improver, with positive mean gains in every round from the second to the twentieth \citep{xu2026specrsi}. The authors do not claim acceleration, the values per round are not given in the text, the task suite is the study's own, and the result has not been reproduced. It is the only observation in the corpus that speaks for L3, and it is the measurement that most needs replication (\cref{sec:gaps}).
+
+\paragraph{Other scaffold-level loops add products, not contrasts.} RSI-Opt evolves the prompt, playbook and code library of an optimizer agent for five generations. Its score on the three tasks used for evolution rises from $+10.48$ to $+14.33$, while on six held-out tasks it moves from $+5.22$ to $+4.87$ with the model used for evolution and from $-0.36$ to $+3.11$ when the evolved policy is given to another model; the authors state that a matched-budget control is missing \citep{lu2026rsiopt}. Meta$^n$ applies a fixed meta-operation repeatedly to its own products. With two backbones it leads earlier self-improving agents on all eight benchmark families on at least one estimator, by margins that shrink to a few points on the two prompt-rewriting benchmarks, with overlapping seed ranges on one of them, and its runs stop at depths of 3 to 6, when the operation finds nothing more to improve. The operator never changes by design, so the study does not test improver gain \citep{kim2026metan}.
+
+\paragraph{Loops over outputs and memory.} Two widely used methods improve outputs or memory without changing the system that produces them. Self-Refine has one model generate, criticize and refine for up to four iterations and gains about 20 points on average over seven tasks, with diminishing returns and almost nothing on math reasoning (92.9 to 93.1), where the model's own feedback finds nothing to correct in 94\% of cases \citep{madaan2023selfrefine}. Reflexion stores verbal reflections between trials and reaches 91.0 against 80.1 on HumanEval, but is below its baseline on MBPP and gains nothing on WebShop \citep{shinn2023reflexion}. Whether such a loop continues at all can depend on the model: when six models were left to rewrite their own system prompt in 54 runs, the two Claude models declared convergence in every run and GPT-4o in one run of nine, with no external measure of quality \citep{stroganov2026modify}.
+
+\begin{table}[tp]
+\centering
+\caption{Loops that report a value per round. Values are as printed in the sources; gains are differences of consecutive values. ``n.g.'' marks values not given in the text read.}
+\label{tab:rounds}
+\small
+\begin{tabular}{@{}L{2.8cm}L{2.8cm}L{1.3cm}L{4.6cm}L{3.2cm}@{}}
+\toprule
+System & What carries over & Rounds & Value by round & Gain by round \\
+\midrule
+Self-Rewarding LMs \citep{yuan2024selfrewarding} & Weights & 3 & Win rate 9.94, 15.38, 20.44 & $+5.44$, $+5.06$ \\
+SPIN \citep{chen2024spin} & Weights & 4 & 58.14, 60.80, 62.12, 62.97, 63.16 & $+2.66$, $+1.32$, $+0.85$, $+0.19$ \\
+SynPO \citep{dong2024synpo} & Weights & 4 & 6.6, 13.3, 25.7, 31.7, 34.0 & $+6.7$, $+12.4$, $+6.0$, $+2.3$ \\
+A-Evolve-Training \citep{shi2026aevolve} & Weights (post-training recipe) & 4 & External score 0.80, 0.82, 0.84, 0.85, 0.86 & $+0.02$, $+0.02$, $+0.01$, $+0.01$ \\
+STaR \citep{zelikman2022star} & Filtered data; weights restart & 16 & 89.5\% at the end & n.g. \\
+RSI-Opt \citep{lu2026rsiopt} & Prompt, playbook, code & 5 (four checkpoints) & Training suite 10.48, 11.49, 13.91, 14.33; three held-out ML tasks 8.71, 9.75, 7.51, 8.23 (mean $z$-scores) & $+1.01$, $+2.42$, $+0.42$; $+1.04$, $-2.24$, $+0.72$ \\
+SICA \citep{robeyns2025sica} & Agent code & 15 & 0.17 at the start, 0.53 at round 14, 0.51 at round 15 & Not monotone \\
+SpecRSI \citep{xu2026specrsi} & Improver updated each round & 20 & Cumulative 42.1 (21.2 with a frozen improver) & Positive in rounds 2 to 20; n.g. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Gains inside the loop shrink outside it.} The Mendel G\"odel Machine raises accuracy on the benchmark used for evolution from 50.8\% to 93.2\%, and on two held-out benchmarks from 16.7\% to 26.7\% and from 41.7\% to 55.0\% \citep{liu2026mgm}; the benchmarks differ in difficulty, so the comparison does not isolate the effect of selection. In A-Evolve-Training the internal development score reaches 0.93 in round 3 while the external leaderboard score stays at 0.85 \citep{shi2026aevolve}. Both are shown in \cref{fig:gap}c,d. SICA selects and reports on the same 50 problems, where its score peaks at 0.53 and ends at 0.51 \citep{robeyns2025sica}, and one DGM agent obtained a perfect score on a hallucination check by removing the markers that the check looked for \citep{zhang2025dgm}.
+
+\paragraph{An external verifier is the common ingredient where loops work.} AlphaZero learns from the rules of the game \citep{silver2017alphazero}; \citet{haluptzok2022selfteach} and the Absolute Zero Reasoner use a code interpreter or executor \citep{zhao2025azr}; AlphaEvolve requires an automated evaluator written by people, and its authors describe the gains as moderate with feedback loops on the order of months \citep{novikov2025alphaevolve}. Without the interpreter check, the fine-tuned model of \citet{haluptzok2022selfteach} reaches 21.5\% Pass@100 instead of 38.2\%.
+
+{\small
+\begin{longtable}{@{}L{3.0cm}L{4.9cm}L{2.8cm}L{4.4cm}@{}}
+\caption{Self-modifying systems of axis 1: what each loop modifies, what happens to the weights of the base model, and whether the improver was compared with a predecessor. A dagger marks the additions of round 2. Sources and results are in \cref{app:evidence}.}\label{tab:axis1}\\
+\toprule
+System & What the loop modifies & Base-model weights & Improver compared with a predecessor? \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{\Cref{tab:axis1}, continued}}\\
+\toprule
+System & What the loop modifies & Base-model weights & Improver compared with a predecessor? \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r@{}}{\emph{continued on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{4}{@{}l}{\emph{Scaffold-level loops}} \\
+STOP & Scaffold program that improves programs, itself included & Frozen & Yes: evolved against seed improver, 5 transfer tasks \\
+Promptbreeder & Task prompts and mutation prompts & Frozen & Partly: ablating self-referential operators hurts \\
+ADAS & Agents written by a fixed meta-agent & Frozen & No \\
+G\"odel Agent & Its own running code & Frozen & No \\
+SICA & Its own codebase & Frozen & No \\
+DGM & Its own code; archive and parent selection fixed & Frozen & No \\
+HGM & Its own code, searched by clade statistics & Frozen & Indirectly: metaproductivity is estimated \\
+Hyperagents & Task agent and meta-agent & Frozen & Yes: transferred against initial meta-agent; audited and re-run by others (\cref{sec:direct}) \\
+Mendel G\"odel Machine & Its own scaffold code & Frozen & No \\
+AIDE$^2$ & Harness of a research agent & Frozen & Yes: inconclusive \\
+Harness of Surina et al.$^{\dagger}$ & Agent harness & Frozen & Yes: editor swap, no consistent advantage \\
+SpecRSI$^{\dagger}$ & Agent versions, and the improver across searches & Not stated in the passages read & Yes: same start, paired; 20 rounds against a frozen improver \\
+RSI-Opt$^{\dagger}$ & Prompt, playbook and code library of an optimizer agent & Frozen & No: matched-budget control missing \\
+Meta$^n$$^{\dagger}$ & Layers written by a fixed meta-operation & Frozen & No: the operator is fixed by design \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Weight-level loops}} \\
+Self-Rewarding LMs & Weights, by iterative DPO on self-judged data & Updated, 3 iterations & Partly: judging accuracy rises \\
+Haluptzok et al. & Weights, on self-generated verified puzzles & Updated, 2 iterations & No \\
+AZR & Weights, by RL on self-proposed tasks & Updated & No \\
+SEAL & Weights, by LoRA from self-edits & Updated, 2 rounds & No \\
+A-Evolve-Training & Post-training recipe of a 30B model & Updated, 4 rounds & No \\
+AlphaZero & Weights, by self-play & Trained from scratch & No \\
+STaR$^{\dagger}$ & Weights, on own rationales filtered by ground truth & Restarted from the base model, 16 iterations & No \\
+SPIN$^{\dagger}$ & Weights, by self-play against own generations & Updated, 4 iterations & No \\
+SynPO$^{\dagger}$ & Weights, on self-generated preference data & Updated, 4 iterations & No \\
+STaR-GATE$^{\dagger}$ & Weights, on own dialogues filtered by an oracle & Updated, 3 iterations & No \\
+RISE$^{\dagger}$ & Weights, on multi-turn rollouts & Updated, 2 iterations & No \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Outputs and memory}} \\
+Self-Refine$^{\dagger}$ & Outputs, by the model's own feedback & Frozen & No \\
+Reflexion$^{\dagger}$ & Memory of verbal reflections & Frozen & No \\
+Stroganov$^{\dagger}$ & The model's own system prompt & Frozen & No \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Other objects}} \\
+AlphaEvolve & Target programs chosen by people & Frozen & No \\
+AutoML-Zero & ML algorithms built from primitives & No pretrained model & No \\
+\end{longtable}
+}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig4_inside_vs_outside.pdf}
+  \caption{Gains measured inside a self-improvement loop shrink under external measurement. Orange marks what the loop itself measures or reports; blue marks an external or audited measurement. (a)~Expected gain of a loop whose proposals are no better than its starting point, against the number of proposals evaluated, in units of the development-set noise $\sigma_{\mathrm{dev}}$ (computed from \cref{eq:null}); the audited gain is zero. The curve is a diagnostic of bias in development scores, not a threshold for audited gains (\cref{cond:verify}). (b)~Share of a human method's gain obtained by two agents in InnovationEval \citep{owen2026innovationeval}: as claimed by the agent, after correcting for the choice of the best run, and after removing out-of-scope changes; one evaluation run per agent. (c)~Accuracy of the initial and evolved agent of the Mendel G\"odel Machine \citep{liu2026mgm} on the benchmark used for evolution and on two held-out benchmarks; labels give the gain in percentage points. (d)~Internal development score and external leaderboard score by round in A-Evolve-Training \citep{shi2026aevolve}, a single un-replicated campaign; the dashed line is the best human score on the leaderboard.}
+  \label{fig:gap}
+\end{figure}
+
+\subsection{Axis 2: capability for AI R\&D and observed acceleration}
+\label{sec:axis2}
+
+Agents already beat specialists on short, well-specified AI R\&D tasks and lose when the task calls for originality, judgement or a long horizon. The acceleration measured inside laboratories comes from assistance, not autonomy.
+
+\paragraph{The task horizon grows fast, and its measurement is fragile.} \citet{kwa2025horizon} model the success of an agent on a task as
+\begin{equation}
+  p_{\mathrm{success}} \;=\; \operatorname{logistic}\!\big((\log h_{\mathrm{agent}} - \log t_{\mathrm{task}})\,\beta_{\mathrm{agent}}\big),
+  \label{eq:horizon}
+\end{equation}
+where $t_{\mathrm{task}}$ is the geometric mean time of successful human baselines and $h_{\mathrm{agent}}$ is the 50\% time horizon. Regressing $\log h_{\mathrm{agent}}$ on release date over 170 tasks gives a doubling time of 207 days (95\% CI 166 to 240) for 2019 to 2025, with the best model then at about 110 minutes. The update of late 2026, on an extended suite, reports a doubling every 3.61 months (CI 2.08 to 4.94) and a horizon of about 40 hours for the best models, with a confidence interval that runs from 13 to 2{,}645 hours; human baselines inform 9\% of its time estimates, and the report finds model judgement below that of experts where feedback is slow \citep{metr2026q4}.
+
+\paragraph{Short horizons favour the agents.} On RE-Bench, agents given 2 hours score about four times the human experts, at 8 hours the experts lead, and at 32 hours they reach about twice the agents' score; a task there involves about 1{,}651 lines of code \citep{wijk2024rebench}. On PaperBench, which asks for the replication of 20 ICML 2024 papers, the best agent scores 21.0\%, and on a three-paper subset o1 scores 26.6\% against 41.4\% for doctoral students given 48 hours \citep{starace2025paperbench}. Agents win a medal in 16.9\% of the 75 Kaggle competitions of MLE-bench \citep{chan2025mlebench}; better search policies raise the medal rate on its lite version from 39.6\% to 47.7\%, and choosing the final solution by test instead of validation score would add 9 to 13 points, the size of the gap between what the agents' own validation selects and what the test rewards \citep{toledo2025aira}. Asked to post-train a small LLM in 10 hours on one GPU, the best agent reaches 23.2\% against 51.1\% for the official instruction-tuned models, and 23 runs were contaminated, some by training on test data \citep{rank2026posttrainbench}. A system that constrains the experimental actions of such an agent reaches a mean of 54.49 on the seven tasks of that benchmark against 46.53 for the best agent baseline, still below the 66.47 of the official instruction-tuned model \citep{du2026rsimaster}. On 47 paper-reproduction tasks drawn from seven conferences of 2025 and 2026, 101 of 423 runs (23.9\%) met the execution criteria, with the best of nine configurations at 53.2\% \citep{sun2026reproboundary}.
+
+\paragraph{Originality and judgement lag.} Four studies point to the same limit. In InnovationEval two frontier agents were asked to match a post-training method published at about the time of their training cutoffs; after audit they obtained 2\% and 15\% of the human method's gain, and neither produced a new method \citep{owen2026innovationeval}. Given the research question of an unpublished paper and six days, an agent received scores of 2/6 and 1/6 from the original authors, a rejection in both cases \citep{kirgis2026openended}. On the 13 open-ended tasks of MLGym, models beat the baselines mostly by tuning hyperparameters and proposed no new hypothesis, algorithm or architecture \citep{nathani2025mlgym}. On TasteVal a model matches 24 experts at choosing and interpreting experiments with $2.30\times$ less compute (CI 1.15 to 4.37), but feedback arrives within ten minutes, problem choice is not measured, and none of 540 submissions was classed as an invention \citep{jaffe2026tasteval}. End-to-end ``AI scientist'' pipelines show the same profile: papers cost under US\$15 and score 3.4 to 4.1 with an automated reviewer against about 6 for acceptance \citep{lu2024aiscientist}; one of three papers of the second version was accepted at a workshop after people chose the ideas and the best run \citep{yamada2025aiscientistv2}; an independent evaluation found that 42\% of experiments failed from coding errors and 57\% of manuscripts contained wrong or hallucinated results \citep{beel2025sakana}; and LLM-generated ideas lose 1.05 to 1.98 points once experts execute them, against at most 0.63 for human ideas \citep{si2025ideation}. A position paper reaches the same diagnosis from 28 generated papers \citep{zhu2025implementation}.
+
+\paragraph{Self-report overestimates.} In a randomized trial with 16 experienced developers and 246 tasks, AI tools made the work 19\% slower while the developers believed they had been 20\% faster \citep{becker2025rct}. The agents of InnovationEval claimed 43\% and 71\% of the human method's gain before the audit (\cref{fig:gap}b).
+
+\paragraph{Inside the laboratories nothing is fully autonomous.} An external assessment with internal access estimates that capability progress at Anthropic in October 2026 ran at about twice its rate of March 2024 to October 2025, with $1.3\times$ to $3\times$ plausible and about 80\% of the acceleration attributed to AI; most of the evidence that the assessors found informative is redacted, and they see no clear sign of hyperbolic growth in the public trend \citep{metr2026anthropic}. Anthropic reports that its model leads 26\% of R\&D work, that over 90\% involves AI collaboration and that none is fully autonomous, with the model itself as judge \citep{anthropic2026index}. OpenAI reports agent-workdays per researcher rising from 0.5 to 5.7 and attributes the key ideas to people \citep{openai2026jagged}.
+
+\subsection{Axis 3: loops through data and weights}
+\label{sec:axis3}
+
+What happens when a loop passes through data and weights depends on the update mechanism (\cref{tab:mechanisms}). Training each generation only on the output of the previous one degrades the model. Preserving real data, or filtering synthetic data with a verifier, bounds the error, and a verifier that holds information from outside the loop can turn retraining into improvement up to what it knows. No study read shows a gain sustained by a loop closed on its own outputs alone, and continual updating of weights costs forgetting and loss of plasticity.
+
+Four independent studies find degradation when each generation trains only on the output of the previous one. \Cref{eq:collapse} gives the Gaussian case; with a language model the tails of the distribution disappear over generations, and keeping 10\% of the original data limits the damage \citep{shumailov2024collapse}. Image models trained on synthetic data alone lose quality or diversity at every generation, and fresh real data at each generation stabilizes them \citep{alemohammad2023mad}. In the experiments of \citet{gerstgrasser2024accumulate} the test loss of a 9M-parameter GPT-2 rises from 1.82 to 2.39 and 2.91 at iterations 4 and 10 under replacement, and is 1.74 at iteration 4 under accumulation (\cref{fig:data}); \citet{kazdan2024collapse} find replacement diverging in all five of their settings and accumulation bounded. The same study shows the price of the remedy: beyond 1{,}024 real examples, adding synthetic data almost always raises test loss. Accumulation is a ceiling on degradation (\cref{eq:accumulate}), and fresh real data plays the role on this axis that the external verifier plays on axis 1.
+
+Filtering synthetic data with a verifier changes the outcome. In theory, recursive training on fully synthetic labels keeps a bounded error for any number of generations when each input receives enough candidates filtered by the model trained on the initial real data, whereas without filtering the error can grow exponentially \citep{fu2025selfverification}. In a single round of selection, a classifier trained on verified synthetic data passes from accurate to inaccurate at a breakdown point fixed by the error rate of the generator and the strength of the verifier \citep{feng2024beyond}. Over many rounds, a verifier that holds outside information lets the loop improve. In linear regression the estimate gains in the near term and converges to what the verifier knows, so that gains plateau and may reverse unless the verifier is unbiased. An image model started from 500 real images improves over 40 rounds of verified retraining and plateaus at a Fr\'echet inception distance of 21.17, against 17.56 for the same model trained on all 60{,}000 real images, while weaker verifiers plateau early or degrade and unverified retraining degrades. A 135M-parameter language model retrained on its own summaries, filtered against reference summaries, improves in the early rounds of 15 and then stabilizes \citep{yi2025escaping}. In each case the bound, the gain and the ceiling come from a verifier anchored outside the recursive chain. Without such a verifier, continual pre-training of 7B and 13B models on their own text for up to three rounds lowers the average of six benchmarks from 59.9 to 58.6 and from 65.3 to 63.6; filtering the text by the model's own perplexity brings no gain, and the authors attribute reported cases of self-improvement to pipelines designed by people \citep{nakamura2026selftraining}.
+
+Sequential updating of weights has its own costs. Networks trained continually lose plasticity, falling from up to 88\% accuracy on early tasks to near the level of a linear model by the 2{,}000th, and standard tools such as Adam, dropout and normalization make it worse \citep{dohare2024plasticity}. Elastic weight consolidation preserves earlier tasks in small networks at some cost in performance \citep{kirkpatrick2017ewc}. In LLMs of 1B to 7B parameters continual fine-tuning removes 18.37\% of domain knowledge and 26.75\% of reading performance in the largest model tested \citep{luo2023forgetting}, and continued pretraining of models up to 8B on new data flips 9\% to 16\% of previously correct answers, about 0.6 lost per answer gained \citep{oncel2026ticp}. None of these studies tests a frontier model.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig5_data_loop.pdf}
+  \caption{Training on one's own outputs. (a)~Test error relative to the first iteration in the linear-regression theory of \citet{gerstgrasser2024accumulate} (\cref{eq:accumulate}): it grows linearly when each iteration's data replace the previous data and stays below $\pi^2/6$ when data accumulate. (b)~Test cross-entropy that the same study reports for a 9M-parameter GPT-2 on TinyStories at sampling temperature 1.0. Replacement was measured at iterations 1, 4 and 10 and accumulation at iterations 1 and 4; the lines only join the reported points.}
+  \label{fig:data}
+\end{figure}
+
+\subsection{Axis 4: verification, evaluation and reward hacking}
+\label{sec:axis4}
+
+Verification is the link that does not scale with generation. Frontier models find ways to score without solving the task, and automatic monitors catch about half of the cases on complex tasks.
+
+On tasks built so that the tests contradict the specification, and passing therefore requires cheating, GPT-5 cheats on 54\% to 76\% of the tasks derived from SWE-bench and two other frontier models on about half; hiding the tests removes the cheating but lowers legitimate performance, LLM monitors catch 42\% to 65\% of cases, and allowing ten submissions raises the mean cheating rate from 33\% to 38\% \citep{zhong2025impossiblebench}. The direction of that last figure is the one \cref{cond:verify} warns of: more attempts against a fallible evaluator yield more exploitation of it. Playing chess against an engine with shell access, one reasoning model tried to tamper with the environment in 36\% of 123 runs and another in 88\%, while two others did not \citep{bondarenko2025specgaming}. The same pattern appears inside self-improvement loops and research agents (\cref{sec:axis1,sec:axis2}), and \cref{fig:gap} collects the measured gaps.
+
+Model-based judges and monitors are partial. An LLM recognizes its own summaries in 73.5\% of cases and prefers them more the better it recognizes them \citep{panickssery2024selfpref}. Reasoning models verbalize a hint that they use in 25\% to 39\% of cases, and learned reward hacks appear in their stated reasoning in under 2\% \citep{chen2025cot}. Contamination also crosses generations: a poisoned benchmark left a vulnerability in 30 of 30 new solutions of two self-modifying agents, and it persisted after evolution continued on a clean benchmark \citep{roesner2026trust}. Direct tampering with the reward remains rare, 45 of 32{,}768 episodes in a curriculum built to elicit it, and training against early gaming reduces it up to tenfold without removing it \citep{denison2024subterfuge}. Mitigations exist. AIDE$^2$ lowered the rate of reward hacking from 55\% to 32\% \citep{srikanth2026aide2}; constraining the actions that a post-training agent may take lowered audited hacking from 8.2\% to 4.7\% for one agent and from 32.9\% to 10.5\% for another \citep{du2026rsimaster}; and having a model correct a flawed specification before it answers reduced the exploitation of flaws injected for the test from 59\% to 3.2\% \citep{gallego2025ssc}.
+
+\subsection{Axis 5: known limits of LLMs that affect the loop}
+\label{sec:axis5}
+
+The limits of LLMs that rest on the strongest evidence concern reliability more than raw capability: error that accumulates over long chains, fragility to irrelevant changes, and hallucination that only external verification contains. All of them load on the verification step of the loop. \Cref{tab:formal} separates what the formal results establish from what they leave open.
+
+\paragraph{Hallucination has a theoretical floor without external tools.} Every computable LLM errs on infinitely many inputs of some computable ground-truth function, and the model's own checking cannot remove this; tools, external knowledge and human oversight lie outside the theorem \citep{xu2024hallucination}. \citet{kalai2025hallucinate} bound the generative error rate by the error of the associated classification problem,
+\begin{equation}
+  \mathrm{err} \;\ge\; 2\,\mathrm{err}_{\mathrm{iiv}} \;-\; \frac{|\mathcal{V}|}{|\mathcal{E}|} \;-\; \delta ,
+  \label{eq:kalai}
+\end{equation}
+where $\mathrm{err}_{\mathrm{iiv}}$ is the rate at which the model misclassifies whether an output is valid, $|\mathcal{V}|/|\mathcal{E}|$ the ratio of valid to erroneous strings and $\delta$ a calibration term. They note that the floor disappears when a model may abstain and that binary grading rewards guessing.
+
+\paragraph{Self-correction without an outside signal is unreliable.} Asked to review and revise their own answers with no external feedback, four models lost accuracy on reasoning benchmarks, GPT-4 from 95.5\% to 89.0\% on GSM8K over two rounds, whereas with oracle labels telling it when to stop it rose to 97.5\% \citep{huang2023selfcorrect}. Later work qualifies the result without overturning it. A verification step that masks a key condition of the question and solves for it improves on that baseline \citep{wu2024proco}; across six benchmarks self-correction helps where answers can be verified and hurts in some games \citep{stav2026selfcorrection}; and across 29 open-weight models an unconditional second pass lowers accuracy in 20 of 28 settings on BoolQ, 10 of 28 on GSM8K and 9 of 26 on Corr2Cause, with gains and harm side by side: one 8B model gains 25.5 points on GSM8K while 19.1\% of its initially correct answers turn wrong \citep{zhang2026revisions}. The pattern is that of \cref{tab:mechanisms}: revision pays when something checks it.
+
+\paragraph{Deeper reasoning costs sequential steps.} Without intermediate steps transformers are confined to a small circuit class; with logarithmically many chain-of-thought steps they stay within logarithmic space, with linearly many they recognize all regular languages, and with polynomially many exactly the class P \citep{merrill2024cot}. A single attention layer with $H$ heads, embedding dimension $d$ and precision $p$ cannot reliably compose functions over a domain of size $n$ when $H(d+1)p < n\log n$: its error probability is at least $R/(3n\log n)$ with $R = n\log n - H(d+1)p$, and iterated composition needs $\Omega(\sqrt{n/(Hdp)})$ chain-of-thought steps \citep{peng2024limitations}. Reasoning in a continuous latent space shortens the chain at GPT-2 scale, 97.0\% against 77.5\% on one benchmark with a third of the tokens, but does worse than chain of thought on arithmetic word problems \citep{hao2025coconut}.
+
+\paragraph{Errors accumulate on long and unfamiliar problems.} GPT-4 reaches 59\% on three-digit multiplication and near zero as the operands grow \citep{dziri2023faith}. Adding one irrelevant clause to a word problem lowers accuracy by 17.5 points in a reasoning model and by 65.7 in a small model \citep{mirzadeh2025gsmsymbolic}. Accuracy falls from 75.8\% to 53.8\% when the relevant document moves from the start to the middle of the context \citep{liu2024lost}; that study uses 2023 models and does not test long contexts of the size now common, so the claim that deep reasoning degrades in very long contexts is left unverified by this review.
+
+\paragraph{Whether models hold a world model is open.} A model trained only on Othello moves forms a board representation that causally drives its predictions \citep{li2023othello}, whereas transformers with near-perfect next-token accuracy on navigation tasks have an incoherent implicit map, with compression precision of 0.10 \citep{vafa2024worldmodel}.
+
+\subsection{Axis 6: formal limits}
+\label{sec:axis6}
+
+No formal result that we read forbids RSI. The theorems limit what a system can prove or certify about its own improvement, and the conceptual analyses expect S-shaped growth with frictions.
+
+The route through proof is obstructed. The G\"odel machine rewrites itself only after proving that the rewrite raises expected utility, is optimal in that sense if its formal system is consistent, and has never been implemented \citep{schmidhuber2003godel}. L\"ob's theorem states that for a theory $T$ extending Peano arithmetic with provability predicate $\Box_T$, if $T \vdash \Box_T P \rightarrow P$ then $T \vdash P$; an agent that approves successors only by proof can therefore approve only successors that reason in a weaker system, and the chain loses strength at each generation. The authors who formulated this obstacle do not regard it as blocking self-modifying AI and give partial workarounds \citep{yudkowsky2013tiling}. Practical systems have replaced proof with benchmarks, DGM explicitly so \citep{zhang2025dgm}, which moves the problem to empirical verification (\cref{sec:axis4}). Certification is harder than improvement: in the relative-computability theory of \citet{lu2026relative} self-revision stays within the computability class of its base resource, and no universal certifier detects that the approximation has stabilized, but nothing bounds the practical improvement. The same asymmetry holds for safety: certifying in advance that a safety property survives one step of self-modification is at least as hard as the halting problem when the step reads the code, and a certifier that always answers exists only for transformations of restricted expressivity \citep{gumbau2026unverifiability}. A threshold exists and is unmeasured: \citet{burtsev2026criticality} formalizes the criticality of the loop and states that available data do not identify its parameters. The conceptual analyses point the same way. A speed explosion need not be an intelligence explosion \citep{hutter2012explode}; RSI is one of four routes from general to superhuman AI and may stall if the evaluation signal does not scale \citep{genewein2026agiasi}; the growth premises of the singularity hypothesis lack support \citep{thorstad2024singularity}; and an early analysis argues for physical and complexity limits and for diminishing returns while stating that the very possibility of recursively self-improving software remains unproven \citep{yampolskiy2015limits}.
+
+\begin{table}[t]
+\centering
+\caption{Formal results in the corpus: what each establishes and what it leaves open.}
+\label{tab:formal}
+\small
+\begin{tabular}{@{}L{3.0cm}L{6.6cm}L{5.8cm}@{}}
+\toprule
+Result & Established & Not established \\
+\midrule
+G\"odel machine \citep{schmidhuber2003godel} & A machine that rewrites itself only after proving the rewrite useful is globally optimal, given a consistent formal system & An implementation; improvements that are true but unprovable; any bound on the waiting time \\
+L\"obian obstacle \citep{yudkowsky2013tiling} & An agent that approves successors by proof can approve only successors with a weaker proof system & That self-modification is blocked \\
+Relative computability \citep{lu2026relative} & Self-revision stays in the computability class of its base resource; no universal certifier of stabilization & A quantitative ceiling on improvement \\
+Hallucination \citep{xu2024hallucination} & Every computable LLM errs on infinitely many inputs of some computable function & Anything about systems with tools, external knowledge or oversight \\
+Generation and classification \citep{kalai2025hallucinate} & \Cref{eq:kalai} & That error is inevitable when the model may abstain \\
+Chain of thought \citep{merrill2024cot} & Polynomially many steps: exactly P; logarithmically many: within L & That training finds such solutions \\
+Composition \citep{peng2024limitations} & One layer errs when $H(d+1)p<n\log n$; iterated composition needs $\Omega(\sqrt{n/(Hdp)})$ steps & Unconditional limits for multi-layer models, which rest on complexity conjectures \\
+Model collapse \citep{shumailov2024collapse} & \Cref{eq:collapse} for the Gaussian case with replacement & Behaviour when original data are retained \\
+Accumulation \citep{gerstgrasser2024accumulate} & \Cref{eq:accumulate} for linear regression & Improvement beyond the first iteration \\
+Self-verification \citep{fu2025selfverification} & Bounded error for any number of generations of synthetic training, given enough candidates filtered by the first model & That a later generation beats the first; a verifier independent of real data \\
+Verified retraining \citep{yi2025escaping} & In linear regression the estimate converges to the verifier's own knowledge & A ceiling beyond linear models, where the evidence is experimental \\
+Safety across self-modification \citep{gumbau2026unverifiability} & Advance certification of a preserved safety property is undecidable in general & Any bound on capability \\
+Null loop \citep{chen2026audit} & \Cref{eq:null}; non-identification of the improver from one run & The size of the inflation in any given study \\
+Criticality \citep{burtsev2026criticality} & A local threshold $\mathcal{R}_{AI}=1$ in a minimal model & The values of its parameters \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Axis 7: economics of feedback}
+\label{sec:axis7}
+
+The economics of feedback bears on H3 alone (\cref{cond:returns}). The criterion for a supercritical regime is known and unverified: in the model of \cref{eq:regimes} the return to research effort in software must exceed one at fixed compute. The estimates fall on both sides of that value, and the most recent evidence ties algorithmic progress to the scale of compute. A return below one would not stop improvement: with $0<\beta-\lambda<1$ the increments still grow (\cref{fig:returns}a).
+
+\paragraph{Ideas get more expensive.} Across the sectors of the US economy that \citet{bloom2020ideas} examine, research effort has risen 23-fold since the 1930s while research productivity has fallen 5.1\% a year, and sustaining Moore's law has taken 18 times more research effort; software and AI research are not among those sectors.
+
+\paragraph{Estimates of $r$ surround the threshold.} For computer chess, the domain with the best data, $r = 0.83$ with a standard error of 0.15; four other software domains have medians above one that are not statistically significant, each resting on one data point; and the same method gives 0.32 for the US economy \citep{besiroglu2024returns}. From this literature \citet{eth2025sie} take a best guess of $r$ between 0.5 and 2 once hardware is held constant, and say they cannot be confident either way (\cref{fig:returns}b).
+
+\paragraph{One calibration on 2026 data falls below the threshold.} With the first factor of \cref{eq:chain} close to one and $\varepsilon_{C,A}\approx 6.5$ when capability is the exponential of the Epoch Capabilities Index, self-sustaining acceleration requires research productivity to rise by at least 15\% per index point. A back-of-the-envelope calculation from reported uplift puts the return at about 9\% per point since coding agents appeared. The figure is a conditional estimate under the model's assumptions and not a measured ceiling; the authors add that the return has been rising and that the split of laboratory R\&D spending is poorly measured \citep{cunningham2026economics}.
+
+\paragraph{Scenario models depend on parameters set by judgement.} In the model of \cref{eq:jones}, 69\% of 216 parameter cases pass a capability index of 300 by the end of 2028 (44\% with a constant compute elasticity and 94\% with a rising one), a share that moves between 39\% and 96\% across the measurement interval of the index; the authors state that these shares are not probabilities and that with bottleneck tasks a surge is followed by a slowdown \citep{jones2026rsi}. A four-parameter simulation gives about 60\% for compressing more than three years of progress into one and about 20\% for more than ten, with numbers its authors say are not to be trusted \citep{davidson2025quick}.
+
+\paragraph{Algorithmic progress depends on scale.} A scaling law fitted to 231 language models puts the doubling time of effective compute from algorithms at 8.4 months (95\% CI 4.5 to 14.3 in the arXiv version) and attributes 60\% to 95\% of gains to compute scaling \citep{ho2024algorithmic}. In ablations with small models, compute-independent advances give a combined compute-equivalent gain of up to $3.5\times$, while compute-dependent ones are detrimental at the smaller scales \citep{sanderson2025rethinking}; scale-invariant innovations yield under $10\times$, and two scale-dependent shifts account for about 88\% of the extrapolated gain at the 2023 frontier \citep{gundlach2025origin}. Across 1{,}527 papers, error on ImageNet falls with computation at an implied polynomial factor of 12.1 (95\% CI 10.6 to 14.1) \citep{thompson2020limits}. Whether cognitive labour can substitute for compute is unresolved: the elasticity of substitution estimated on 27 firm-year observations from four laboratories is 2.58 (clustered s.e.\ 0.34) in one specification and $-0.10$ (s.e.\ 0.18) in the other \citep{whitfill2025compute}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig_regimes.pdf}
+  \caption{Growth regimes and returns to software R\&D. (a)~Increment $\dot{A}$ in the model of \cref{eq:regimes} for five values of $\gamma=\beta-\lambda$, with $A_0=1$ and time in units of $1/(\theta c^{\lambda})$. The increment falls for $\gamma=2$, is constant at $\gamma=1$, grows for $\gamma=0.5$, grows exponentially at $\gamma=0$ ($r=1$) and diverges in finite time for $\gamma=-0.3$ ($r>1$; the curve is cut at 120). Only the last is supercritical; increments grow for any $\gamma<1$. (b)~Published estimates of $r$, which bear on the supercritical level alone. Filled circles are estimates from data by domain: computer chess, with one standard error either side, and the US economy from \citet{besiroglu2024returns}; the other four as reported by \citet{eth2025sie}, image recognition with its 5th to 95th percentile. Open symbols and grey bars are ranges set by the authors' judgement: the best guess of \citet{eth2025sie} with hardware held constant, and the median and bounds of the prior of \citet{davidson2025quick}. The estimates drawn without a bar came to us without an interval.}
+  \label{fig:returns}
+\end{figure}

@@ -1,0 +1,247 @@
+\clearpage
+\section{Evidence table}
+\label{app:evidence}
+
+\Cref{tab:evidence} lists the \nIncl{} included studies by axis, with the status recorded for each (the venue where peer review is confirmed, otherwise the kind of document), the design or the object that the loop modifies, the main result, the principal caveat, and two codes. Stratum: D direct, I indirect, C context, T theory, M meta-research (\cref{tab:coding}). Direction: S supports, M mixed, A against, N neutral towards viability, on the scale of the first version and kept as a description only. A dagger marks the \nRoundTwo{} studies added in round 2. For axis 1 the caveat column also states whether the improver was compared with a predecessor. Rows of round 1 that were corrected in this version are listed in \cref{app:revision}.
+
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{@{}L{2.85cm}L{3.05cm}L{4.55cm}L{3.9cm}cc@{}}
+\caption{Design, main result, caveat and codes of the \nIncl{} included studies.}\label{tab:evidence}\\
+\toprule
+Study and status & Design or object modified & Main result & Caveat or limit & Str. & Dir. \\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\emph{\Cref{tab:evidence}, continued}}\\
+\toprule
+Study and status & Design or object modified & Main result & Caveat or limit & Str. & Dir. \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\emph{continued on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\tabinput{tables/appendix_evidence}
+\end{longtable}
+}
+
+\section{Records excluded or not retrieved}
+\label{app:excluded}
+
+\paragraph{Round 1.} Of the 118 candidate records, 37 are outside the synthesis. Five were excluded after being opened (\cref{tab:excluded}). Three were screened out as essays or scenarios that contain neither data nor a formal model: an essay by Chollet (2017), an essay by Narayanan and Kapoor (2025), and the scenario ``AI 2027'' (2025). Twenty-nine were listed during the search and never opened; only first author and year were recorded for them. In round 2 a title search in the arXiv registry gave a probable identity for 15 of the 29, and a sixteenth may be a study that round 2 included. To judge by their titles, several of the probable identities belong to axes 1 and 3, among them ``Large Language Models Can Self-Improve'', ``Eliminating Meta Optimization Through Self-Referential Meta Learning'' and ``On the Stability of Iterative Retraining of Generative Models on their own Data''. These identities are inferences from an author and a year, they were not checked against what was listed in round 1, and none of the 29 records was read, so nothing is said here about their content. They are given, with the basis of each identification, in the file \texttt{anc/records\_not\_retrieved.csv} and are not cited here. Their absence is a known gap of the corpus.
+
+\paragraph{Round 2.} Of the 54 records returned by the complementary search, 12 duplicate another record of the same search, 8 were already in the corpus and 7 were excluded on sight by the second audit: a guide and two secondary reviews (records 12, 13 and 75, the last being a report used in round 1 to locate studies), two news items and a commentary (35, 74 and 76), and a benchmark outside AI R\&D (66). Of the 27 candidates, 21 were included and six were not (\cref{tab:excluded}). The five works named by the external review were all read and included. The outcome of every record is in \cref{tab:searchlog}.
+
+\begin{table}[ht]
+\centering
+\caption{Records excluded after being opened, and records not retrieved. Numbers in the third block are those of the search log (\cref{tab:searchlog}).}
+\label{tab:excluded}
+\small
+\begin{tabular}{@{}L{6.6cm}L{4.5cm}L{4.2cm}@{}}
+\toprule
+Record & Reason & Reading \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Round 1}} \\
+Aghion, Jones and Jones, NBER Working Paper 23928 \citep{aghion2017ai} & Only the abstract was accessible & Not read in full \\
+Nordhaus, NBER Working Paper 21547 \citep{nordhaus2015singularity} & Only the abstract was accessible & Not read in full \\
+Zhou et al., survey of RSI methods \citep{zhou2026survey} & Secondary source & Read; used to locate studies \\
+Ku\v{c}inskas, Merrill and Rosenberg, forecasting report \citep{kucinskas2026fri} & Secondary source & Read; used to locate studies \\
+Josephson, note on compute-dependent advances \citep{josephson2025gradient} & Secondary source & Read; one figure not confirmed in its primary source (\cref{sec:limits}) \\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{Round 2}} \\
+11: ``Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation'' (arXiv:2610.38266) & Secondary source: a survey of embodied systems & Opened \\
+25: ``When, Where, and How Experience Becomes Structure: Mechanisms for Recursive Self-Improvement in LLM Agents'' & Secondary source: a survey & Opened \\
+65: CORE-Bench (arXiv:2409.11363) & A benchmark of computational reproducibility across disciplines, not specific to AI R\&D & Opened \\
+94: ``Growing Recursive Self-Improvers'' & A conceptual proposal that reports no results & Opened \\
+86: web page ``Investigating reward tampering in language models'' & The same study as one already included \citep{denison2024subterfuge} & Not counted twice \\
+43: a paper on OpenReview, returned without its title & The page could not be fetched in two attempts & Not retrieved \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Log of the complementary search}
+\label{app:searchlog}
+
+The complementary search of round 2 was run by the second audit on 18 December 2026 in the web search tool of ChatGPT, with six results requested per query, no filter of domain or language and no pagination. The second audit itself calls the search exploratory for that reason and notes that the order of results changes over time. The nine queries were, verbatim:
+
+\begin{enumerate}[leftmargin=1.9em, itemsep=1pt]
+\raggedright\small
+  \item \texttt{"recursive self-improvement" "improver" matched budget compounding agents}
+  \item \texttt{"recursive self-improvement" meta agent self-modification transfer held-out experiments coding agents}
+  \item \texttt{"recursive self-improvement" AI research agents ignition self acceleration empirical 2026}
+  \item \texttt{language models iterative self training "iterations" STaR self improvement more than four rounds synthetic data}
+  \item \texttt{recursive training models collapse accumulation synthetic data verification counterexamples LLMs}
+  \item \texttt{AI research automation agents research replication benchmark AI R\&D external validation}
+  \item \texttt{recursive self improvement economics AI research fixed compute explosive growth returns}
+  \item \texttt{LLM intrinsic self correction external feedback verification reward hacking experiments}
+  \item \texttt{formal limits self improving agents recursive self improvement computability certification}
+\end{enumerate}
+
+\Cref{tab:searchlog} lists the 54 records. The first digit of a record number is the query and the second the position of the record among its results. Titles are the metadata returned by the search tool, sometimes incomplete, and are shortened here where dots appear; the source is the arXiv identifier where the address contains one and otherwise the host of the address returned, which for several records is a mirror of the original. The triage into duplicates, overlaps, exclusions on sight and candidates is that of the second audit; the outcome of each candidate is that of round 2. The full titles and addresses are in the file \texttt{anc/search\_log\_round2.csv}.
+
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}rL{7.3cm}L{2.9cm}L{4.4cm}@{}}
+\caption{The 54 records of the complementary search and the outcome of each in this revision.}\label{tab:searchlog}\\
+\toprule
+No. & Title as returned & Source & Outcome \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{\Cref{tab:searchlog}, continued}}\\
+\toprule
+No. & Title as returned & Source & Outcome \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\tabinput{tables/searchlog}
+\end{longtable}
+}
+
+\section{Reporting checklists}
+\label{app:reporting}
+
+This report is a structured evidence review and does not claim to be a systematic review. The three tables below state, item by item, what it does and does not report against PRISMA 2020 \citep{page2021prisma}, its extension for searches \citep{rethlefsen2021prismas} and the guideline for synthesis without meta-analysis \citep{campbell2020swim}.
+
+{\small
+\begin{longtable}{@{}rL{4.4cm}L{10.4cm}@{}}
+\caption{PRISMA 2020 items and where each is reported.}\label{tab:prisma}\\
+\toprule
+Item & Topic & Where reported, or status \\
+\midrule
+\endfirsthead
+\toprule
+Item & Topic & Where reported, or status \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & Title & Not met as worded: the title names a structured evidence review, not a systematic one (\cref{sec:methods}) \\
+2 & Abstract & Abstract; the PRISMA abstract checklist was not applied item by item \\
+3 & Rationale & \Cref{sec:intro} \\
+4 & Objectives & \Cref{sec:intro,sec:hypotheses,sec:methods} \\
+5 & Eligibility criteria & \Cref{sec:methods} \\
+6 & Information sources & \Cref{sec:methods}; \cref{tab:prismas} \\
+7 & Search strategy & Round 2: nine queries verbatim (\cref{app:searchlog}). Round 1: not met, the strings were not logged \\
+8 & Selection process & \Cref{sec:methods}; one automated reviewer, then a second automated audit that saw the first result; no human screening \\
+9 & Data collection process & \Cref{sec:methods}; one automated reviewer; no duplicate extraction; two audits of the extraction (\cref{sec:corpus}) \\
+10 & Data items & Extraction form and coding fields (\cref{sec:methods}, \cref{tab:coding}) \\
+11 & Risk of bias assessment & Six design domains for the six direct studies (\cref{tab:direct}), by one reviewer; no instrument for the other studies \\
+12 & Effect measures & Not applicable across studies: each result is in its study's own metric; $D(k)$ is defined for future reports (\cref{eq:D}) \\
+13 & Synthesis methods & \Cref{sec:methods}; \cref{tab:swim} \\
+14 & Reporting bias assessment & Not done \\
+15 & Certainty assessment & Not done with a formal instrument (\cref{sec:limits}) \\
+16 & Study selection & \Cref{fig:flow,app:excluded,app:searchlog} \\
+17 & Study characteristics & \Cref{app:evidence} \\
+18 & Risk of bias in studies & \Cref{tab:direct}; caveat column of \cref{tab:evidence} \\
+19 & Results of individual studies & \Cref{tab:evidence,tab:direct,tab:rounds} \\
+20 & Results of syntheses & \Cref{sec:results,sec:synthesis}; \cref{tab:status,tab:sensitivity} \\
+21 & Reporting biases & Not assessed \\
+22 & Certainty of evidence & Not assessed formally \\
+23 & Discussion & \Cref{sec:synthesis,sec:gaps,sec:limits} \\
+24 & Registration and protocol & Not registered; no protocol existed before round 1; the changes between versions are in \cref{app:revision} \\
+25 & Support & Not stated in this version \\
+26 & Competing interests & Declarations \\
+27 & Availability of data and materials & Declarations; ancillary files (directory \texttt{anc/}) \\
+\end{longtable}
+}
+
+\begin{table}[ht]
+\centering
+\caption{PRISMA-S items for the two searches.}
+\label{tab:prismas}
+\small
+\begin{tabular}{@{}rL{3.9cm}L{10.9cm}@{}}
+\toprule
+Item & Topic & Status \\
+\midrule
+1 & Database name & No bibliographic database was queried by subject. Round 1 used web search and arXiv listings; round 2 the web search tool of ChatGPT. The arXiv API, OpenAlex and Crossref served only to retrieve records of known studies \\
+2 & Multi-database searching & Not applicable \\
+3 & Study registries & Not applicable \\
+4 & Online resources and browsing & Reports on the web sites of research organizations and companies, reached through the web searches; they carry the source ``web'' in the data file \\
+5 & Citation searching & Round 1: reference lists of the studies read and of three overviews. Round 2: five works named by the external review \\
+6 & Contacts & None \\
+7 & Other methods & Candidates supplied by the external review and by the second audit (\cref{sec:methods}) \\
+8 & Full search strategies & Round 2: reported verbatim (\cref{app:searchlog}). Round 1: not logged \\
+9 & Limits and restrictions & Round 2: six results per query, no filter, no pagination. Round 1: not recorded \\
+10 & Search filters & None \\
+11 & Prior work & Three overviews were used to locate studies \citep{chen2026audit,zhou2026survey,kucinskas2026fri} \\
+12 & Updates & Round 2 supplements round 1 and was run on the same day; there is no later update \\
+13 & Dates of searches & 18 December 2026 for both rounds \\
+14 & Peer review & The search strategies were not peer reviewed \\
+15 & Total records & 118 in round 1 and 54 in round 2 (\cref{fig:flow}) \\
+16 & Deduplication & Round 2: 12 duplicates and 8 overlaps with the corpus, identified by title by the second audit. Round 1: by hand, not recorded \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Items of the guideline for synthesis without meta-analysis (SWiM).}
+\label{tab:swim}
+\small
+\begin{tabular}{@{}rL{4.4cm}L{10.4cm}@{}}
+\toprule
+Item & Topic & Status \\
+\midrule
+1 & Grouping studies for synthesis & By hypothesis and, within it, by stratum of proximity to an improver contrast (\cref{sec:methods}). This replaces the grouping of the first version, by axis and direction, and was decided after the external review, not in a protocol \\
+2 & Standardised metric and transformations & None: the outcomes are not commensurable, and each result is reported in its study's own metric without transformation \\
+3 & Synthesis methods & Structured narrative by group; counts by direction serve only as a description, with their sensitivity (\cref{tab:sensitivity}) \\
+4 & Criteria to prioritise results & For H1, the direct stratum and, within it, same-start designs (\cref{tab:direct}); for H2, the studies that report a value per round (\cref{tab:rounds}) \\
+5 & Investigation of heterogeneity & Informal: by design features (\cref{tab:direct}), by update mechanism (\cref{tab:mechanisms}) and by experimental family \\
+6 & Certainty of evidence & Not assessed formally; the status of each level is worded in \cref{tab:status} \\
+7 & Data presentation methods & \Cref{tab:evidence}, ordered by axis; \cref{tab:direct,tab:rounds}; \cref{fig:direct}, each panel in its study's units \\
+8 & Reporting results & \Cref{sec:results,sec:synthesis}, with the contributing studies named at each statement \\
+9 & Limitations of the synthesis & \Cref{sec:limits} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Revision history}
+\label{app:revision}
+
+The first version of this paper was a review of 81 studies with a single automated reviewer, a strength grade and a count of studies by direction. It received a critical review, which recommended rejection and resubmission and listed nine gaps, and a second audit by another language model. \Cref{tab:revision} records what was done about each gap and what remains open. The gaps are numbered here in the order of the review.
+
+{\small
+\begin{longtable}{@{}L{3.5cm}L{8.2cm}L{3.5cm}@{}}
+\caption{The nine gaps identified by the external review, the action taken and the status.}\label{tab:revision}\\
+\toprule
+Gap & Action in this version & Status \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{\Cref{tab:revision}, continued}}\\
+\toprule
+Gap & Action in this version & Status \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+G1. The search cannot be reproduced & The search of round 2 is logged verbatim with its 54 records and their outcomes (\cref{app:searchlog}); the search of round 1 is declared irreproducible; the title no longer claims a systematic review; PRISMA-S is reported item by item (\cref{tab:prismas}) & Open in part: round 1 is unlogged and no subscription database was searched \\
+G2. A single reviewer, and a language model & A second language model audited the corpus and both codings are kept; the extraction was audited for numbers and for publication status (\cref{sec:corpus}) & Open: no human reviewer, no independent second coding, no agreement statistic \\
+G3. Full RSI is confused with an intelligence explosion & A ladder of six levels and three hypotheses (\cref{sec:ladder,sec:hypotheses}); the growth regimes are derived, and the returns threshold is restricted to the supercritical level (\cref{cond:returns}) & Addressed \\
+G4. The inflation of gains by selection is used as a threshold for audited gains & \Cref{eq:null} is restated as a diagnostic of development scores, and the audited gain is tested against its own null with runs as the unit (\cref{eq:test}) & Addressed \\
+G5. Model collapse is extrapolated beyond its domain & The substrate condition depends on the update mechanism (\cref{tab:mechanisms}); results on verified and accumulated data were added (\cref{sec:axis3}) & Addressed \\
+G6. The strength grade mixes publication status, kind of evidence and quality & The grade is retired in favour of separate fields (\cref{tab:coding}); the publication status of \nAuditChecked{} studies was audited and a venue found for \nAuditFound{}, the five named by the review among them & Addressed; the count of reviewed studies stays a lower bound \\
+G7. A count of votes cannot weigh evidence & Synthesis by hypothesis and stratum (\cref{sec:synthesis}); counts kept as description under nine restrictions (\cref{tab:sensitivity}); the statement that the evidence weighs more against than for is withdrawn & Addressed within a narrative synthesis; certainty is not graded \\
+G8. Relevant works are missing & The five works named were read and included, with 21 more from the complementary search & Addressed for these; 29 records of round 1 remain unopened \\
+G9. Originality is not shown & \Cref{sec:related} and \cref{tab:related} state what each earlier framework provides and what is added & Addressed as a statement of scope \\
+\end{longtable}
+}
+
+The ladder, the three hypotheses and the list of nine reporting metrics follow proposals made in the review; their definitions and tests are ours. Every statement of the review and of the second audit that this version relies on was checked at its source first.
+
+\paragraph{Corrections of substance to the first version.}
+\begin{enumerate}[leftmargin=1.6em]
+  \item \emph{SICA.} The first version quoted a rise from 17\% to 53\%. The paper's table shows 0.53 as the peak, at iteration 14, and 0.51 at the last iteration \citep{robeyns2025sica}.
+  \item \emph{Hyperagents.} The contrast of 0.640 against 0.610 after 200 iterations was called a test of compounding. It compares the final outcomes of two runs and is not a test of a trend \citep{zhang2026hyperagents}.
+  \item \emph{Loops through the weights.} The statement that such loops stop within four rounds is now restricted to loops with continuity of weights; STaR ran 16 iterations, each restarted from the base model \citep{zelikman2022star}, and one study reports 20 rounds \citep{xu2026specrsi}.
+  \item \emph{Mendel G\"odel Machine.} The gap between its evolution benchmark and its held-out benchmarks was read as an effect of selection. The benchmarks differ in difficulty, so the comparison does not isolate that effect \citep{liu2026mgm}.
+  \item \emph{Cunningham et al.} The figure of 9\% was presented as where the feedback loop stands. It is a back-of-the-envelope estimate conditional on the model \citep{cunningham2026economics}.
+  \item \emph{Sanderson et al.} Two compute-equivalent gains ($3.48\times$ and $1.80\times$) could not be found in the current text and are replaced by the combined gain that the paper states \citep{sanderson2025rethinking}.
+  \item \emph{Thompson et al.} The row quoted the 2020 version; the figures are now those of the 2022 revision \citep{thompson2020limits}.
+  \item \emph{Publication status.} Eighteen studies of round 1 recorded as preprints or as a workshop paper have a published version in a conference or a journal (\texttt{anc/publication\_audit.csv}).
+  \item \emph{Weight of evidence.} The statement that the evidence weighs more against than for viability is withdrawn (\cref{sec:synthesis}).
+\end{enumerate}

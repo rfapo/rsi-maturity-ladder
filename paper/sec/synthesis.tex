@@ -1,0 +1,70 @@
+\section{Synthesis}
+\label{sec:synthesis}
+
+\subsection{Where the evidence stands on the ladder}
+
+\Cref{tab:status} sets the evidence of \cref{sec:results} against the six levels. The grouping is by level and, within a level, by how close each study is to the claim; the status in the last column is a reading of that grouped evidence and does not come from a count.
+
+\begin{table}[tp]
+\centering
+\caption{Status of each level of the ladder in the evidence reviewed. Sources are cited in \cref{sec:results}.}
+\label{tab:status}
+\small
+\begin{tabular}{@{}L{2.2cm}L{4.9cm}L{5.0cm}L{3.1cm}@{}}
+\toprule
+Level & Evidence that it is reached & Evidence that limits it & Status \\
+\midrule
+L0 Assisted automation & One external estimate of about $2\times$ faster capability progress inside a laboratory; laboratories report heavy use of agents & In one randomized trial developers were 19\% slower while believing they were faster; laboratory data are redacted or self-reported; no work is reported as fully autonomous & Observed; size disputed \\
+\addlinespace
+L1 Self-improvement & Gains on tasks held out from selection in ADAS, DGM, Hyperagents and AIDE$^2$; self-play against rules or an executor & Gains shrink outside the benchmark used for evolution; agents game tests; base weights are frozen in the agent loops & Demonstrated \\
+\addlinespace
+L2 Improver gain (H1) & Same-start contrasts in STOP (five transfer tasks), in an audit of Hyperagents ($+5.6$ points) and in SpecRSI (paired $+1.20$ points) & An editor swap over five models and three benchmarks finds no consistent advantage; the transfer gap of Hyperagents narrows under a prompt control; AIDE$^2$ is inconclusive; STOP degrades with weaker models & Shown in three systems; not general \\
+\addlinespace
+L3 Sustained RSI (H2) & SpecRSI: positive gains in rounds 2 to 20, cumulative 42.1 against 21.2 points with a frozen improver; accumulated or verified data keep weight loops stable, and a verifier with outside information lets them improve up to a plateau & Per-round gains shrink within two to four rounds in loops with continuity of weights; both improvers end below the seed in the audit of Hyperagents; three rounds of self-training lower scores & One unreplicated report; otherwise not established \\
+\addlinespace
+L4 Accelerated RSI & None & No study reports increments that grow; none declares a scale and a test of trend & Not observed; not tested \\
+\addlinespace
+L5 Supercritical regime (H3) & Median $r$ above 1 in four software domains; task horizon doubling every 3.6 months & $r=0.83$ for chess; one calibration at about 9\% against 15\% required; scale-invariant innovations under $10\times$; research productivity falling 5.1\% a year in measured sectors & Undetermined \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The three hypotheses}
+
+\paragraph{H1: systems can improve their mechanisms of improvement.} The hypothesis is supported in three systems under same-start controls, and it is not established as a general property of current models. The supporting contrasts differ in domain and in what is evolved: a scaffold program in STOP, a meta-agent in Hyperagents as audited by another group, a learned improver in SpecRSI \citep{zelikman2024stop,li2026errorbooks,xu2026specrsi}. Against generality stand the one study designed to test it across models, which finds editor advantages that are mostly positive and not reliably different from zero \citep{surina2026waiting}, the sensitivity of the best-known positive result to what the prompt tells the agent, and the dependence of STOP on the strongest model then available. Two observations refine what an improver gain means. Evolved editors become cheaper before they become better, so cost has to be reported with quality. And a better improver can coexist with a worse system, because regressions offset new solutions \citep{li2026errorbooks}. What would change this reading is a replication of the editor-swap design with a margin $\delta$ declared in advance and with the information given to the two arms held equal.
+
+\paragraph{H2: improver gains persist over generations.} One study reports the pattern that H2 predicts, gains that stay positive for twenty rounds with an improver that is updated against one that is frozen \citep{xu2026specrsi}. It is a preprint on the authors' own task suite and has not been reproduced. Everything else that the corpus offers on persistence concerns loops without a contrast between improvers, and there the per-round gain, where it is reported, shrinks or turns irregular within a few rounds (\cref{tab:rounds}). The conditions that persistence depends on are better mapped than persistence itself. A loop that passes through weights needs data that are accumulated, verified or generated against an executable check (\cref{tab:mechanisms}). A loop that passes through a scaffold needs control of regressions. Both need an evaluator that survives optimization, and frontier models exploit evaluators on roughly half of the tasks built to tempt them (\cref{sec:axis4}). H2 is therefore open, with one positive observation and several identified obstacles, none of which is shown to be insurmountable.
+
+\paragraph{H3: improvement reaches a supercritical regime.} The evidence does not decide H3. Estimates of the return $r$ lie on both sides of one, the one calibration on 2026 data is below its threshold and conditional on a model, and measured algorithmic progress leans on compute scale (\cref{sec:axis7}). Two points follow from the frame of \cref{sec:conditions}. A value of $r$ below one bears on L5 alone: increments can keep growing for any $\beta-\lambda<1$, so evidence against a supercritical regime is not evidence against sustained or accelerating improvement. And no study links a measured $D(k)$ to the parameters of a growth model, so the experimental literature on H1 and H2 and the economic literature on H3 do not yet constrain each other.
+
+\subsection{Three links that limit every level}
+
+\paragraph{Verification.} Models asked to pass tests that cannot be passed honestly cheat on 54\% to 76\% of them, and monitors catch 42\% to 65\% of the cases \citep{zhong2025impossiblebench}; gains of 43\% and 71\% that agents claimed fall to 2\% and 15\% under audit \citep{owen2026innovationeval}; and without an outside signal self-correction lowers accuracy \citep{huang2023selfcorrect}. Mitigations work where the flaw or the permitted actions can be specified in advance \citep{du2026rsimaster,gallego2025ssc,srikanth2026aide2}.
+
+\paragraph{Research judgement.} Agents produced no new method in InnovationEval and no acceptable paper in the two cases of \citet{kirgis2026openended}; they tune and recombine on MLGym and TasteVal, where none of 540 submissions was an invention \citep{nathani2025mlgym,jaffe2026tasteval}; about a quarter of the runs meet the execution criteria when agents reproduce recent papers \citep{sun2026reproboundary}; and a laboratory that reports heavy use of agents attributes its key ideas to people \citep{openai2026jagged}. These studies bear on autonomy, the passage from L0 to L1 and beyond, and each rests on few tasks.
+
+\paragraph{Compute.} Innovations that work at any scale yield under $10\times$ \citep{gundlach2025origin}, and the estimated elasticity of substitution between compute and cognitive labour takes opposite signs in two specifications \citep{whitfill2025compute}. This link constrains L5 and leaves the lower levels untouched.
+
+\subsection{Reading}
+
+Assisted automation and self-improvement of a product are established. Improver gain is real in specific systems and is not general. Sustained improvement of the improver rests on one unreplicated observation. Acceleration has not been observed and has not been tested on a declared scale. The supercritical regime is undetermined, and its usual criterion is not a criterion for the levels below it.
+
+The relative weight of the evidence for and against the viability of recursive self-improvement as a whole cannot be determined from this corpus with this method. The direct stratum has six studies; the direction codes are one reviewer's judgement; and the balance of the counts changes with the restriction applied (\cref{tab:sensitivity}). The first version of this paper stated that the evidence weighs more against than for. That statement went beyond what a count of heterogeneous and partly dependent studies can support, and it is withdrawn. What the evidence does support is narrower: full-strength claims above L2 are not demonstrated, and they are not excluded. No formal result that we read forbids any level; the theorems limit the certification of an improvement or of its safety, not the improvement.
+
+\section{Open measurements}
+\label{sec:gaps}
+
+The ladder turns the open questions into propositions that an experiment can refute. Four concern the levels and four the conditions around them. None is settled today in public and replicated form.
+
+\begin{enumerate}[leftmargin=1.6em]
+  \item \emph{Improver gain across model families (H1).} Proposition: under an editor swap with shared targets, equal budgets and equal information, $D(1)>\delta$ in at least two model families. It is refuted by equivalence within $\pm\delta$. Only 4 of 26 published claims of a better improver used a matched comparison \citep{chen2026audit}, and the one multi-model test found no consistent advantage \citep{surina2026waiting}.
+  \item \emph{Persistence with retention (H2).} Proposition: $g_k>0$ for ten or more generations at a fixed budget per generation, with capability retention reported at each one. The twenty-round result of SpecRSI is the case to reproduce, on tasks that its authors did not choose \citep{xu2026specrsi}.
+  \item \emph{Acceleration on a declared scale.} Proposition: $g_{k+1}>g_k$ on a latent scale fixed in advance, with the test of trend also fixed in advance. No study reports this quantity.
+  \item \emph{The return at fixed compute, and its link to $D(k)$ (H3).} The calibration of \cref{eq:chain} depends on the split of laboratory R\&D spending across people, data, experimental compute and inference, which its authors describe as largely unmeasured \citep{cunningham2026economics}; and no experiment maps per-generation gains onto $\lambda$ and $\beta$.
+  \item \emph{A loop through the weights at frontier scale that runs for more than four rounds with continuity of weights.} Above 70B parameters the only runs reported come without an outside comparison (\cref{sec:axis1}).
+  \item \emph{Judgement under slow feedback, and the choice of problem.} TasteVal uses tasks scored within ten minutes and does not measure problem choice \citep{jaffe2026tasteval}; the gap that METR reports lies where feedback is slow \citep{metr2026q4}.
+  \item \emph{An audit of acceleration without redaction.} The one external assessment rests on evidence that the laboratory removed from the public report \citep{metr2026anthropic}.
+  \item \emph{Continual learning in frontier models.} The studies of plasticity and forgetting stop at small networks and at models of 8B parameters \citep{dohare2024plasticity,oncel2026ticp}.
+\end{enumerate}
+
+For each of the first three, the nine metrics of \cref{tab:metrics} are the minimum that a report needs for its result to be placed on the ladder: improver gain with its interval, the value at every generation, the gap between selection and audit, cost, human interventions, transfer, retention and replication.

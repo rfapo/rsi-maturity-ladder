@@ -1,0 +1,91 @@
+{
+ "generated_utc": "2026-12-18T21:28:26Z",
+ "groups": {
+  "corpus": {
+   "total": 107,
+   "retrieved": 95,
+   "missing": [
+    {
+     "key": "metr2026q4",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "owen2026innovationeval",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "metr2026anthropic",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "anthropic2026index",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "openai2026jagged",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "kirkpatrick2017ewc",
+     "outcome": "not_pdf (landing page or html)"
+    },
+    {
+     "key": "liu2024lost",
+     "outcome": "http_error_403"
+    },
+    {
+     "key": "besiroglu2024returns",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "eth2025sie",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "davidson2025quick",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "jones2026rsi",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    },
+    {
+     "key": "yampolskiy2015limits",
+     "outcome": "manual_required (web source, no OA location in OpenAlex)"
+    }
+   ]
+  },
+  "round1_not_retrieved": {
+   "total": 29,
+   "retrieved": 25,
+   "missing": [
+    {
+     "key": "r1_chan_et_al_2026",
+     "outcome": "unresolved_identity"
+    },
+    {
+     "key": "r1_trammell_and_korinek_2023",
+     "outcome": "http_error_403"
+    },
+    {
+     "key": "r1_davidson_2023",
+     "outcome": "unresolved_identity"
+    },
+    {
+     "key": "r1_halperin_et_al_2024",
+     "outcome": "unresolved_identity"
+    }
+   ]
+  },
+  "round2_not_retrieved": {
+   "total": 1,
+   "retrieved": 0,
+   "missing": [
+    {
+     "key": "r2_record43_openreview",
+     "outcome": "http_error_403"
+    }
+   ]
+  }
+ }
+}

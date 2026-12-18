@@ -1,0 +1,9 @@
+record,stage,reason,identifier
+"Aghion, Jones and Jones (2017), Artificial Intelligence and Economic Growth, NBER Working Paper 23928",excluded after opening,only the abstract was accessible,doi:10.3386/w23928
+"Nordhaus (2015), Are We Approaching an Economic Singularity?, NBER Working Paper 21547",excluded after opening,only the abstract was accessible,doi:10.3386/w21547
+"Zhou et al. (2026), From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement",excluded after opening,"secondary source, used to locate studies",arXiv:2610.14625
+"Kucinskas, Merrill and Rosenberg (2026), How Close Is Recursive Self-Improvement? A Review of the Evidence",excluded after opening,"secondary source, used to locate studies",https://forecastingresearch.org/research/recursive-self-improvement
+"Josephson (2025), How fast can algorithms advance capabilities?",excluded after opening,"secondary source, used to locate studies",https://epoch.ai/gradient-updates/how-fast-can-algorithms-advance-capabilities
+"Chollet (2017), essay","screened out, not read in full",essay without data or a formal model,
+"Narayanan and Kapoor (2025), essay","screened out, not read in full",essay without data or a formal model,
+"AI 2027 (2025), scenario","screened out, not read in full",narrative scenario,

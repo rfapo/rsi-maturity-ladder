@@ -1,0 +1,131 @@
+bibkey,label,arxiv_id,pdf_version,value,found_verbatim
+zelikman2024stop,STOP,2310.02304,v3,21.2,1
+zelikman2024stop,STOP,2310.02304,v3,75.1,1
+fernando2023promptbreeder,Promptbreeder,2309.16797,v1,83.9,1
+fernando2023promptbreeder,Promptbreeder,2309.16797,v1,80.2,1
+hu2025adas,ADAS,2408.08435,v2,79.4,1
+hu2025adas,ADAS,2408.08435,v2,65.8,1
+hu2025adas,ADAS,2408.08435,v2,53.4,1
+hu2025adas,ADAS,2408.08435,v2,39.0,1
+yin2025godelagent,"G\""odel Agent",2410.04444,v4,64.2,1
+yin2025godelagent,"G\""odel Agent",2410.04444,v4,53.4,1
+robeyns2025sica,SICA,2504.15228,v2,0.51,1
+zhang2025dgm,DGM,2505.22954,v3,20.0,1
+zhang2025dgm,DGM,2505.22954,v3,50.0,1
+zhang2025dgm,DGM,2505.22954,v3,14.2,1
+zhang2025dgm,DGM,2505.22954,v3,30.7,1
+zhang2025dgm,DGM,2505.22954,v3,"22,000",1
+wang2025hgm,HGM,2510.21614,v3,56.7,1
+wang2025hgm,HGM,2510.21614,v3,53.3,1
+wang2025hgm,HGM,2510.21614,v3,50.0,1
+wang2025hgm,HGM,2510.21614,v3,517,1
+wang2025hgm,HGM,2510.21614,v3,"1,231",1
+wang2025hgm,HGM,2510.21614,v3,0.27,1
+wang2025hgm,HGM,2510.21614,v3,0.44,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.0,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.710,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.060,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.372,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.630,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,200,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.640,1
+zhang2026hyperagents,Hyperagents,2603.19461,v2,0.610,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,50.8,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,93.2,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,16.7,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,26.7,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,41.7,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,55.0,1
+liu2026mgm,"Mendel G\""odel Machine",2608.07645,v1,3.4,1
+srikanth2026aide2,AIDE$^2$,2609.26457,v1,0.678,1
+srikanth2026aide2,AIDE$^2$,2609.26457,v1,0.722,1
+srikanth2026aide2,AIDE$^2$,2609.26457,v1,0.262,1
+srikanth2026aide2,AIDE$^2$,2609.26457,v1,0.793,1
+srikanth2026aide2,AIDE$^2$,2609.26457,v1,0.780,1
+srikanth2026aide2,AIDE$^2$,2609.26457,v1,0.782,1
+novikov2025alphaevolve,AlphaEvolve,2506.13131,v1,0.7,1
+yuan2024selfrewarding,Self-Rewarding LMs,2401.10020,v3,9.94,1
+yuan2024selfrewarding,Self-Rewarding LMs,2401.10020,v3,15.38,1
+yuan2024selfrewarding,Self-Rewarding LMs,2401.10020,v3,20.44,1
+yuan2024selfrewarding,Self-Rewarding LMs,2401.10020,v3,78.7,1
+yuan2024selfrewarding,Self-Rewarding LMs,2401.10020,v3,81.7,1
+haluptzok2022selfteach,Haluptzok et al.,2207.14502,v4,100,1
+haluptzok2022selfteach,Haluptzok et al.,2207.14502,v4,7.5,1
+haluptzok2022selfteach,Haluptzok et al.,2207.14502,v4,38.2,1
+haluptzok2022selfteach,Haluptzok et al.,2207.14502,v4,21.5,1
+zhao2025azr,AZR,2505.03335,v3,10.2,1
+zhao2025azr,AZR,2505.03335,v3,13.2,1
+zweiger2025seal,SEAL,2506.10943,v2,32.7,1
+zweiger2025seal,SEAL,2506.10943,v2,47.0,1
+shi2026aevolve,A-Evolve-Training,2606.20657,v3,0.80,1
+shi2026aevolve,A-Evolve-Training,2606.20657,v3,0.86,1
+shi2026aevolve,A-Evolve-Training,2606.20657,v3,0.87,1
+shi2026aevolve,A-Evolve-Training,2606.20657,v3,0.93,1
+shi2026aevolve,A-Evolve-Training,2606.20657,v3,0.85,1
+silver2017alphazero,AlphaZero,1712.01815,v1,"5,000",1
+real2020automlzero,AutoML-Zero,2003.03384,v2,84.06,1
+real2020automlzero,AutoML-Zero,2003.03384,v2,82.22,1
+wijk2024rebench,RE-Bench,2411.15114,v2,"1,651",1
+kwa2025horizon,Kwa et al.,2503.14499,v4,207,1
+kwa2025horizon,Kwa et al.,2503.14499,v4,166,1
+kwa2025horizon,Kwa et al.,2503.14499,v4,240,1
+kwa2025horizon,Kwa et al.,2503.14499,v4,110,1
+chan2025mlebench,MLE-bench,2410.07095,v6,16.9,1
+chan2025mlebench,MLE-bench,2410.07095,v6,34.1,1
+starace2025paperbench,PaperBench,2504.01848,v3,21.0,1
+starace2025paperbench,PaperBench,2504.01848,v3,26.6,1
+starace2025paperbench,PaperBench,2504.01848,v3,41.4,1
+starace2025paperbench,PaperBench,2504.01848,v3,0.83,1
+toledo2025aira,Toledo et al.,2507.02554,v2,39.6,1
+toledo2025aira,Toledo et al.,2507.02554,v2,47.7,1
+rank2026posttrainbench,PostTrainBench,2603.08640,v2,23.2,1
+rank2026posttrainbench,PostTrainBench,2603.08640,v2,51.1,1
+jaffe2026tasteval,TasteVal,2610.06824,v2,5.5,1
+jaffe2026tasteval,TasteVal,2610.06824,v2,2.30,1
+jaffe2026tasteval,TasteVal,2610.06824,v2,1.15,1
+jaffe2026tasteval,TasteVal,2610.06824,v2,4.37,1
+jaffe2026tasteval,TasteVal,2610.06824,v2,540,1
+si2025ideation,Si et al.,2506.20803,v1,1.05,1
+si2025ideation,Si et al.,2506.20803,v1,1.98,0
+si2025ideation,Si et al.,2506.20803,v1,0.63,0
+lu2024aiscientist,AI Scientist,2408.06292,v3,3.4,1
+lu2024aiscientist,AI Scientist,2408.06292,v3,4.1,1
+zhu2025implementation,Zhu et al.,2506.01372,v2,100,1
+zhu2025implementation,Zhu et al.,2506.01372,v2,2.33,1
+zhu2025implementation,Zhu et al.,2506.01372,v2,4.63,1
+gerstgrasser2024accumulate,Gerstgrasser et al.,2404.01413,v2,1.82,1
+gerstgrasser2024accumulate,Gerstgrasser et al.,2404.01413,v2,2.39,1
+gerstgrasser2024accumulate,Gerstgrasser et al.,2404.01413,v2,2.91,1
+gerstgrasser2024accumulate,Gerstgrasser et al.,2404.01413,v2,1.74,1
+gerstgrasser2024accumulate,Gerstgrasser et al.,2404.01413,v2,1.64,0
+kazdan2024collapse,Kazdan et al.,2410.16713,v4,"1,024",1
+luo2023forgetting,Luo et al.,2308.08747,v5,7.1,1
+luo2023forgetting,Luo et al.,2308.08747,v5,18.37,1
+luo2023forgetting,Luo et al.,2308.08747,v5,26.75,1
+oncel2026ticp,"\""Oncel et al.",2609.23916,v1,0.6,1
+zhong2025impossiblebench,ImpossibleBench,2510.20270,v1,4.1,1
+bondarenko2025specgaming,Bondarenko et al.,2502.13295,,123,1
+denison2024subterfuge,Denison et al.,2406.10162,v3,"32,768",1
+panickssery2024selfpref,Panickssery et al.,2404.13076,v1,73.5,1
+panickssery2024selfpref,Panickssery et al.,2404.13076,v1,0.41,1
+panickssery2024selfpref,Panickssery et al.,2404.13076,v1,0.74,1
+mirzadeh2025gsmsymbolic,GSM-Symbolic,2410.05229,v2,17.5,1
+mirzadeh2025gsmsymbolic,GSM-Symbolic,2410.05229,v2,65.7,1
+vafa2024worldmodel,Vafa et al.,2406.03689,v3,0.10,1
+vafa2024worldmodel,Vafa et al.,2406.03689,v3,0.99,1
+vafa2024worldmodel,Vafa et al.,2406.03689,v3,0.08,1
+li2023othello,Li et al.,2210.13382,v5,1.7,1
+hao2025coconut,Hao et al.,2412.06769,v4,97.0,1
+hao2025coconut,Hao et al.,2412.06769,v4,77.5,1
+hao2025coconut,Hao et al.,2412.06769,v4,14.2,1
+hao2025coconut,Hao et al.,2412.06769,v4,49.4,1
+hao2025coconut,Hao et al.,2412.06769,v4,34.1,1
+hao2025coconut,Hao et al.,2412.06769,v4,42.9,1
+whitfill2025compute,Whitfill and Wu,2507.23181,v2,2.58,1
+whitfill2025compute,Whitfill and Wu,2507.23181,v2,0.10,1
+ho2024algorithmic,Ho et al.,2403.05812,v1,8.4,1
+ho2024algorithmic,Ho et al.,2403.05812,v1,4.5,1
+ho2024algorithmic,Ho et al.,2403.05812,v1,14.3,1
+sanderson2025rethinking,Sanderson et al.,2505.04075,v2,3.48,0
+sanderson2025rethinking,Sanderson et al.,2505.04075,v2,1.80,0
+thompson2020limits,Thompson et al.,2007.05558,v2,13.9,0

@@ -1,0 +1,94 @@
+{
+ "Zoph and Le (2017)": {
+  "id": "1611.01578v2",
+  "title": "Neural Architecture Search with Reinforcement Learning",
+  "first_author": "Barret Zoph",
+  "published": "2016-11-05"
+ },
+ "Huang et al. (2022)": {
+  "id": "2210.11610v2",
+  "title": "Large Language Models Can Self-Improve",
+  "first_author": "Jiaxin Huang",
+  "published": "2022-10-20"
+ },
+ "Kirsch and Schmidhuber (2022)": {
+  "id": "2212.14392v1",
+  "title": "Eliminating Meta Optimization Through Self-Referential Meta Learning",
+  "first_author": "Louis Kirsch",
+  "published": "2022-12-29"
+ },
+ "Jiang et al. (2025)": {
+  "id": "2502.13138v1",
+  "title": "AIDE: AI-Driven Exploration in the Space of Code",
+  "first_author": "Zhengyao Jiang",
+  "published": "2025-02-18"
+ },
+ "Lange et al. (2025)": {
+  "id": "2509.19349v1",
+  "title": "ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution",
+  "first_author": "Robert Tjarko Lange",
+  "published": "2025-09-17"
+ },
+ "Si et al. (2024)": {
+  "id": "2409.04109v1",
+  "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+  "first_author": "Chenglei Si",
+  "published": "2024-09-06"
+ },
+ "MLRC-Bench (2025)": {
+  "id": "2504.09702v3",
+  "title": "MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?",
+  "first_author": "Yunxiang Zhang",
+  "published": "2025-04-13"
+ },
+ "Bertrand et al. (2023)": {
+  "id": "2310.00429v5",
+  "title": "On the Stability of Iterative Retraining of Generative Models on their own Data",
+  "first_author": "Quentin Bertrand",
+  "published": "2023-09-30"
+ },
+ "Skalse et al. (2022)": {
+  "id": "2209.13085v2",
+  "title": "Defining and Characterizing Reward Hacking",
+  "first_author": "Joar Skalse",
+  "published": "2022-09-27"
+ },
+ "Kalai and Vempala (2023)": {
+  "id": "2311.14648v3",
+  "title": "Calibrated Language Models Must Hallucinate",
+  "first_author": "Adam Tauman Kalai",
+  "published": "2023-11-24"
+ },
+ "Merrill and Sabharwal (2023)": {
+  "id": "2207.00729v4",
+  "title": "The Parallelism Tradeoff: Limitations of Log-Precision Transformers",
+  "first_author": "William Merrill",
+  "published": "2022-07-02"
+ },
+ "Shojaee et al. (2025)": null,
+ "Lawsen (2025)": {
+  "id": "2506.09250v2",
+  "title": "Comment on The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+  "first_author": "A. Lawsen",
+  "published": "2025-06-10"
+ },
+ "Turpin et al. (2023)": null,
+ "Everitt et al. (2016)": {
+  "id": "1605.03142v1",
+  "title": "Self-Modification of Policy and Utility Function in Rational Agents",
+  "first_author": "Tom Everitt",
+  "published": "2016-05-10"
+ },
+ "Erdil and Besiroglu (2023)": {
+  "id": "2309.11690v3",
+  "title": "Explosive growth from AI automation: A review of the arguments",
+  "first_author": "Ege Erdil",
+  "published": "2023-09-20"
+ },
+ "Hernandez and Brown (2020)": {
+  "id": "2005.04305v1",
+  "title": "Measuring the Algorithmic Efficiency of Neural Networks",
+  "first_author": "Danny Hernandez",
+  "published": "2020-05-08"
+ }
+}

@@ -1,0 +1,82 @@
+v1_ref,bibkey,r2_short,r1_direction,r1_strength,r2_proximity,r2_base
+80,zelikman2024stop,STOP,M,A,D,V
+20,fernando2023promptbreeder,Promptbreeder,S,B,I,V
+27,hu2025adas,ADAS,S,A,I,V
+77,yin2025godelagent,Gödel Agent,M,A,I,V
+58,robeyns2025sica,SICA,M,B,I,V
+81,zhang2025dgm,DGM,M,A,I,V
+72,wang2025hgm,HGM,M,B,I,V
+82,zhang2026hyperagents,Hyperagents,M,B,D,V
+40,liu2026mgm,Mendel Gödel,M,B,I,V
+66,srikanth2026aide2,AIDE²,M,B,D,V
+49,novikov2025alphaevolve,AlphaEvolve,S,B,I,V
+78,yuan2024selfrewarding,Self-Rewarding,M,A,I,V
+24,haluptzok2022selfteach,Haluptzok,M,A,I,V
+83,zhao2025azr,AZR,S,B,I,V
+87,zweiger2025seal,SEAL,M,A,I,V
+62,shi2026aevolve,A-Evolve-Training,M,C,I,R
+65,silver2017alphazero,AlphaZero,S,A,I,V
+57,real2020automlzero,AutoML-Zero,M,A,I,V
+12,chen2026audit,Chen et al.,A,B,M,V
+74,wijk2024rebench,RE-Bench,M,B,C,R
+38,kwa2025horizon,Kwa,S,A,C,R
+34,metr2026q4,METR Q4,M,B,C,R
+10,chan2025mlebench,MLE-bench,M,A,C,R
+67,starace2025paperbench,PaperBench,M,B,C,R
+47,nathani2025mlgym,MLGym,A,B,C,R
+70,toledo2025aira,Toledo,M,B,C,R
+56,rank2026posttrainbench,PostTrainBench,M,B,C,R
+29,jaffe2026tasteval,TasteVal,S,B,C,R
+52,owen2026innovationeval,InnovationEval,A,B,C,R
+35,kirgis2026openended,Kirgis,A,B,C,R
+64,si2025ideation,Si,A,B,C,R
+42,lu2024aiscientist,AI Scientist,M,B,C,R
+76,yamada2025aiscientistv2,AI Scientist v2,M,B,C,R
+5,beel2025sakana,Beel,A,B,C,R
+86,zhu2025implementation,Zhu,A,C,C,R
+4,becker2025rct,Becker,A,B,C,R
+14,metr2026anthropic,METR Anthropic,S,C,C,R
+3,anthropic2026index,Anthropic,S,C,C,R
+51,openai2026jagged,OpenAI,S,C,C,R
+63,shumailov2024collapse,Shumailov,A,A,I,R
+2,alemohammad2023mad,Alemohammad,A,B,I,B
+22,gerstgrasser2024accumulate,Gerstgrasser,M,B,I,B
+33,kazdan2024collapse,Kazdan,M,B,I,R
+17,dohare2024plasticity,Dohare,A,A,I,R
+36,kirkpatrick2017ewc,Kirkpatrick,M,A,I,R
+44,luo2023forgetting,Luo,A,B,I,R
+50,oncel2026ticp,Öncel,M,B,I,R
+84,zhong2025impossiblebench,ImpossibleBench,A,B,I,R
+8,bondarenko2025specgaming,Bondarenko,A,B,I,R
+16,denison2024subterfuge,Denison,M,B,I,R
+54,panickssery2024selfpref,Panickssery,A,B,I,B
+11,chen2025cot,Chen,A,B,I,R
+59,roesner2026trust,Roesner,A,B,I,R
+75,xu2024hallucination,Xu,A,B,T,R
+32,kalai2025hallucinate,Kalai,M,B,T,R
+45,merrill2024cot,Merrill,M,A,T,R
+55,peng2024limitations,Peng,A,B,T,R
+18,dziri2023faith,Dziri,A,A,C,R
+46,mirzadeh2025gsmsymbolic,GSM-Symbolic,A,A,C,R
+71,vafa2024worldmodel,Vafa,A,A,C,R
+39,li2023othello,Li,S,A,C,R
+25,hao2025coconut,Hao,S,A,C,R
+41,liu2024lost,Liu,A,A,C,R
+61,schmidhuber2003godel,Schmidhuber,N,B,T,R
+79,yudkowsky2013tiling,Yudkowsky,N,C,T,R
+43,lu2026relative,Lu,N,B,T,R
+9,burtsev2026criticality,Burtsev,N,C,T,R
+28,hutter2012explode,Hutter,N,C,T,R
+21,genewein2026agiasi,Genewein,M,C,T,R
+69,thorstad2024singularity,Thorstad,A,C,T,R
+7,bloom2020ideas,Bloom,A,A,T,R
+6,besiroglu2024returns,Besiroglu,M,C,T,R
+19,eth2025sie,Eth,S,C,T,R
+15,davidson2025quick,Davidson,S,C,T,R
+73,whitfill2025compute,Whitfill,M,C,T,R
+13,cunningham2026economics,Cunningham,M,C,T,V
+30,jones2026rsi,Jones,S,C,T,R
+26,ho2024algorithmic,Ho,M,B,T,B
+60,sanderson2025rethinking,Sanderson,M,B,T,R
+23,gundlach2025origin,Gundlach,A,A,T,R
+68,thompson2020limits,Thompson,A,B,T,R

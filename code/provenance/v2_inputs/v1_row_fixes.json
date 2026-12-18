@@ -1,0 +1,26 @@
+{
+ "robeyns2025sica": {
+  "result": "On 50 SWE-bench Verified problems: 0.17 at iteration 0, a peak of 0.53 at iteration 14 and 0.51 at the last iteration (15)",
+  "caveat": "Improver compared: no. Same set used for selection and reporting; not monotone (0.14 at iteration 1); the abstract's ``17\\% to 53\\%'' is the peak"
+ },
+ "thompson2020limits": {
+  "design": "Regression of performance on computing power across 1,527 papers (arXiv version 2, 2022)",
+  "result": "On ImageNet the error scales with computation with an implied polynomial factor of 12.1 (95\\% CI 10.6--14.1); 10.8 (9.5--12.3) in hardware burden"
+ },
+ "cunningham2026economics": {
+  "result": "A back-of-the-envelope estimate of about 9\\% more R\\&D productivity per capability-index point since coding agents, against at least 15\\% for self-sustaining acceleration",
+  "caveat": "A conditional estimate under the model's assumptions, not a measured ceiling; authors see the return rising"
+ },
+ "zhang2026hyperagents": {
+  "caveat": "Improver compared: yes. Transferred hyperagents reach imp@50 $=0.630$ vs.\\ 0.0 for the initial meta-agent; a 200-iteration run from them ends at 0.640 (CI 0.550--0.720) vs.\\ 0.610 (CI 0.510--0.680), not significant, which compares final outcomes and is no test of a trend. Evaluator, data, model and parent selection fixed"
+ },
+ "srikanth2026aide2": {
+  "caveat": "Improver compared: yes. Arms end at 0.780 (evolved agent driving the outer loop) and 0.782 (human-designed agent): inconclusive, no equivalence margin. Gains are non-monotonic"
+ },
+ "liu2026mgm": {
+  "caveat": "Improver compared: no. The evolution and held-out benchmarks differ in difficulty, so the comparison does not isolate the effect of selection; the HGM-evolved agent loses 3.4 points on SWE-bench Pro"
+ },
+ "ho2024algorithmic": {
+  "result": "Effective compute from algorithms doubles every 8.4 months (95\\% CI 4.5--14.3, arXiv version); compute scaling accounts for 60--95\\% of gains"
+ }
+}

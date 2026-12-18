@@ -1,0 +1,108 @@
+id,bibkey,label,round,axis,axis_name,year,source,peer_reviewed,venue,status_v1,stratum_coder2,base_coder2,stratum,hypothesis,direction,strength_v1,evidence_type,family,family_representative,read_mode,numeric_values_checked,numeric_values_verbatim
+1,zelikman2024stop,STOP,1,1,Self-modifying systems,2023,arXiv:2310.02304,yes,COLM 2024,COLM 2024,D,V,D,H1,M,A,E,zelikman2024stop,yes,account; 21 studies also in source text,2,2
+2,fernando2023promptbreeder,Promptbreeder,1,1,Self-modifying systems,2023,arXiv:2309.16797,yes,ICML 2024,preprint,I,V,I,H2,S,B,E,fernando2023promptbreeder,yes,account; 21 studies also in source text,2,2
+3,hu2025adas,ADAS,1,1,Self-modifying systems,2024,arXiv:2408.08435,yes,ICLR 2025,ICLR 2025,I,V,I,H2,S,A,E,hu2025adas,yes,account; 21 studies also in source text,4,4
+4,yin2025godelagent,Gödel Agent,1,1,Self-modifying systems,2024,arXiv:2410.04444,yes,ACL 2025,ACL 2025,I,V,I,H2,M,A,E,yin2025godelagent,yes,account; 21 studies also in source text,2,2
+5,robeyns2025sica,SICA,1,1,Self-modifying systems,2025,arXiv:2504.15228,no,,preprint,I,V,I,H2,M,B,E,robeyns2025sica,yes,account; 21 studies also in source text,1,1
+6,zhang2025dgm,DGM,1,1,Self-modifying systems,2025,arXiv:2505.22954,yes,ICLR 2026,ICLR 2026,I,V,I,H2,M,A,E,dgm,yes,account; 21 studies also in source text,5,5
+7,wang2025hgm,HGM,1,1,Self-modifying systems,2025,arXiv:2510.21614,yes,ICLR 2026,preprint,I,V,I,H2,M,B,E,dgm,no,account; 21 studies also in source text,7,7
+8,zhang2026hyperagents,Hyperagents,1,1,Self-modifying systems,2026,arXiv:2603.19461,no,,preprint,D,V,D,H1,M,B,E,hyperagents,yes,account; 21 studies also in source text,8,8
+9,liu2026mgm,Mendel Gödel Machine,1,1,Self-modifying systems,2026,arXiv:2608.07645,no,,preprint,I,V,I,H2,M,B,E,dgm,no,account; 21 studies also in source text,7,7
+10,srikanth2026aide2,AIDE²,1,1,Self-modifying systems,2026,arXiv:2609.26457,no,,preprint,D,V,D,H1,M,B,E,mlebench,no,account; 21 studies also in source text,6,6
+11,novikov2025alphaevolve,AlphaEvolve,1,1,Self-modifying systems,2025,arXiv:2506.13131,no,,white paper,I,V,I,H2,S,B,E,novikov2025alphaevolve,yes,account; 21 studies also in source text,1,1
+12,yuan2024selfrewarding,Self-Rewarding LMs,1,1,Self-modifying systems,2024,arXiv:2401.10020,yes,ICML 2024,ICML 2024,I,V,I,H2,M,A,E,yuan2024selfrewarding,yes,account; 21 studies also in source text,5,5
+13,haluptzok2022selfteach,Haluptzok et al.,1,1,Self-modifying systems,2022,arXiv:2207.14502,yes,ICLR 2023,ICLR 2023,I,V,I,H2,M,A,E,haluptzok2022selfteach,yes,account; 21 studies also in source text,4,4
+14,zhao2025azr,AZR,1,1,Self-modifying systems,2025,arXiv:2505.03335,yes,NeurIPS 2025,preprint,I,V,I,H2,S,B,E,zhao2025azr,yes,account; 21 studies also in source text,2,2
+15,zweiger2025seal,SEAL,1,1,Self-modifying systems,2025,arXiv:2506.10943,yes,NeurIPS 2025,NeurIPS 2025,I,V,I,H2,M,A,E,zweiger2025seal,yes,account; 21 studies also in source text,2,2
+16,shi2026aevolve,A-Evolve-Training,1,1,Self-modifying systems,2026,arXiv:2606.20657,no,,technical report,I,R,I,H2,M,C,E,shi2026aevolve,yes,account; 21 studies also in source text,5,5
+17,silver2017alphazero,AlphaZero,1,1,Self-modifying systems,2017,arXiv:1712.01815,yes,Science 2018,preprint; Science 2018,I,V,I,H2,S,A,E,silver2017alphazero,yes,account; 21 studies also in source text,1,1
+18,real2020automlzero,AutoML-Zero,1,1,Self-modifying systems,2020,arXiv:2003.03384,yes,ICML 2020,ICML 2020,I,V,I,H2,M,A,E,real2020automlzero,yes,account; 21 studies also in source text,2,2
+19,chen2026audit,"Chen, Zhu and Zheng",1,1,Self-modifying systems,2026,arXiv:2610.27610,no,,preprint,M,V,M,H1,A,B,X,chen2026audit,yes,account; 21 studies also in source text,,
+20,wijk2024rebench,RE-Bench,1,2,AI R&D capability and observed acceleration,2024,arXiv:2411.15114,yes,ICML 2025,preprint,C,R,C,context,M,B,E,wijk2024rebench,yes,account; 21 studies also in source text,1,1
+21,kwa2025horizon,Kwa et al.,1,2,AI R&D capability and observed acceleration,2025,arXiv:2503.14499,yes,NeurIPS 2025,NeurIPS 2025,C,R,C,context,S,A,E,metrhorizon,yes,account; 21 studies also in source text,4,4
+22,metr2026q4,METR Q4 2026 update,1,2,AI R&D capability and observed acceleration,2026,web,no,,report,C,R,C,context,M,B,E,metrhorizon,no,account; 21 studies also in source text,,
+23,chan2025mlebench,MLE-bench,1,2,AI R&D capability and observed acceleration,2024,arXiv:2410.07095,yes,ICLR 2025,ICLR 2025,C,R,C,context,M,A,E,mlebench,yes,account; 21 studies also in source text,2,2
+24,starace2025paperbench,PaperBench,1,2,AI R&D capability and observed acceleration,2025,arXiv:2504.01848,yes,ICML 2025,preprint,C,R,C,context,M,B,E,starace2025paperbench,yes,account; 21 studies also in source text,4,4
+25,nathani2025mlgym,MLGym,1,2,AI R&D capability and observed acceleration,2025,arXiv:2502.14499,yes,COLM 2025,preprint,C,R,C,context,A,B,E,nathani2025mlgym,yes,account; 21 studies also in source text,,
+26,toledo2025aira,Toledo et al.,1,2,AI R&D capability and observed acceleration,2025,arXiv:2507.02554,yes,NeurIPS 2025,preprint,C,R,C,context,M,B,E,mlebench,no,account; 21 studies also in source text,2,2
+27,rank2026posttrainbench,PostTrainBench,1,2,AI R&D capability and observed acceleration,2026,arXiv:2603.08640,yes,ICML 2026,preprint,C,R,C,context,M,B,E,posttrainbench,yes,account; 21 studies also in source text,2,2
+28,jaffe2026tasteval,TasteVal,1,2,AI R&D capability and observed acceleration,2026,arXiv:2610.06824,no,,preprint,C,R,C,context,S,B,E,jaffe2026tasteval,yes,account; 21 studies also in source text,5,5
+29,owen2026innovationeval,InnovationEval,1,2,AI R&D capability and observed acceleration,2026,web,no,,report,C,R,C,context,A,B,E,owen2026innovationeval,yes,account; 21 studies also in source text,,
+30,kirgis2026openended,Kirgis et al.,1,2,AI R&D capability and observed acceleration,2026,arXiv:2607.27191,no,,preprint,C,R,C,context,A,B,E,kirgis2026openended,yes,account; 21 studies also in source text,,
+31,si2025ideation,Si et al.,1,2,AI R&D capability and observed acceleration,2025,arXiv:2506.20803,yes,ICLR 2026,preprint,C,R,C,context,A,B,E,si2025ideation,yes,account; 21 studies also in source text,3,1
+32,lu2024aiscientist,AI Scientist,1,2,AI R&D capability and observed acceleration,2024,arXiv:2408.06292,no,,preprint,C,R,C,context,M,B,E,aiscientist,yes,account; 21 studies also in source text,2,2
+33,yamada2025aiscientistv2,AI Scientist-v2,1,2,AI R&D capability and observed acceleration,2025,arXiv:2504.08066,no,,preprint,C,R,C,context,M,B,E,aiscientist,no,account; 21 studies also in source text,,
+34,beel2025sakana,Beel et al.,1,2,AI R&D capability and observed acceleration,2025,arXiv:2502.14297,no,,SIGIR Forum 2025,C,R,C,context,A,B,E,aiscientist,no,account; 21 studies also in source text,,
+35,zhu2025implementation,Zhu et al.,1,2,AI R&D capability and observed acceleration,2025,arXiv:2506.01372,no,,position paper,C,R,C,context,A,C,C,zhu2025implementation,yes,account; 21 studies also in source text,3,3
+36,becker2025rct,Becker et al.,1,2,AI R&D capability and observed acceleration,2025,arXiv:2507.09089,no,,preprint,C,R,C,context,A,B,E,becker2025rct,yes,account; 21 studies also in source text,,
+37,metr2026anthropic,METR assessment of Anthropic,1,2,AI R&D capability and observed acceleration,2026,web,no,,report,C,R,C,context,S,C,R,metr2026anthropic,yes,account; 21 studies also in source text,,
+38,anthropic2026index,Anthropic R&D Automation Index,1,2,AI R&D capability and observed acceleration,2026,web,no,,company report,C,R,C,context,S,C,R,anthropic2026index,yes,account; 21 studies also in source text,,
+39,openai2026jagged,OpenAI acceleration report,1,2,AI R&D capability and observed acceleration,2026,web,no,,company report,C,R,C,context,S,C,R,openai2026jagged,yes,account; 21 studies also in source text,,
+40,shumailov2024collapse,Shumailov et al.,1,3,Data and weight loops,2024,doi:10.1038/s41586-024-07566-y,yes,Nature 2024,Nature 2024,I,R,I,H2,A,A,E,shumailov2024collapse,yes,account; 21 studies also in source text,,
+41,alemohammad2023mad,Alemohammad et al.,1,3,Data and weight loops,2023,arXiv:2307.01850,yes,ICLR 2024,preprint,I,B,I,H2,A,B,E,alemohammad2023mad,yes,account; 21 studies also in source text,,
+42,gerstgrasser2024accumulate,Gerstgrasser et al.,1,3,Data and weight loops,2024,arXiv:2404.01413,yes,COLM 2024,preprint,I,B,I,H2,M,B,E,collapse-linear,yes,account; 21 studies also in source text,5,4
+43,kazdan2024collapse,Kazdan et al.,1,3,Data and weight loops,2024,arXiv:2410.16713,yes,ICML 2025,workshop paper,I,R,I,H2,M,B,E,collapse-linear,no,account; 21 studies also in source text,1,1
+44,dohare2024plasticity,Dohare et al.,1,3,Data and weight loops,2024,doi:10.1038/s41586-024-07711-7,yes,Nature 2024,Nature 2024,I,R,I,H2,A,A,E,dohare2024plasticity,yes,account; 21 studies also in source text,,
+45,kirkpatrick2017ewc,Kirkpatrick et al.,1,3,Data and weight loops,2017,doi:10.1073/pnas.1611835114,yes,PNAS 2017,PNAS 2017,I,R,I,H2,M,A,E,kirkpatrick2017ewc,yes,account; 21 studies also in source text,,
+46,luo2023forgetting,Luo et al.,1,3,Data and weight loops,2023,arXiv:2308.08747,yes,IEEE Trans. Audio Speech Lang. Process. 2025,preprint,I,R,I,H2,A,B,E,luo2023forgetting,yes,account; 21 studies also in source text,3,3
+47,oncel2026ticp,Öncel et al.,1,3,Data and weight loops,2026,arXiv:2609.23916,no,,preprint,I,R,I,H2,M,B,E,oncel2026ticp,yes,account; 21 studies also in source text,1,1
+48,zhong2025impossiblebench,ImpossibleBench,1,4,Verification and reward hacking,2025,arXiv:2510.20270,yes,ICLR 2026,preprint,I,R,I,H2,A,B,E,zhong2025impossiblebench,yes,account; 21 studies also in source text,1,1
+49,bondarenko2025specgaming,Bondarenko et al.,1,4,Verification and reward hacking,2025,arXiv:2502.13295,no,,preprint,I,R,I,H2,A,B,E,bondarenko2025specgaming,yes,account; 21 studies also in source text,1,1
+50,denison2024subterfuge,Denison et al.,1,4,Verification and reward hacking,2024,arXiv:2406.10162,no,,preprint,I,R,I,H2,M,B,E,denison2024subterfuge,yes,account; 21 studies also in source text,1,1
+51,panickssery2024selfpref,Panickssery et al.,1,4,Verification and reward hacking,2024,arXiv:2404.13076,yes,NeurIPS 2024,preprint,I,B,I,H2,A,B,E,panickssery2024selfpref,yes,account; 21 studies also in source text,3,3
+52,chen2025cot,Chen et al.,1,4,Verification and reward hacking,2025,arXiv:2505.05410,no,,preprint,I,R,I,H2,A,B,E,chen2025cot,yes,account; 21 studies also in source text,,
+53,roesner2026trust,Roesner and Kohno,1,4,Verification and reward hacking,2026,arXiv:2609.17817,no,,preprint,I,R,I,H2,A,B,E,roesner2026trust,yes,account; 21 studies also in source text,,
+54,xu2024hallucination,Xu et al.,1,5,Known limits of LLMs,2024,arXiv:2401.11817,no,,preprint,T,R,T,context,A,B,T,xu2024hallucination,yes,account; 21 studies also in source text,,
+55,kalai2025hallucinate,Kalai et al.,1,5,Known limits of LLMs,2025,arXiv:2509.04664,yes,Nature 2026,preprint,T,R,T,context,M,B,T,kalai2025hallucinate,yes,account; 21 studies also in source text,,
+56,merrill2024cot,Merrill and Sabharwal,1,5,Known limits of LLMs,2023,arXiv:2310.07923,yes,ICLR 2024,ICLR 2024,T,R,T,context,M,A,T,merrill2024cot,yes,account; 21 studies also in source text,,
+57,peng2024limitations,Peng et al.,1,5,Known limits of LLMs,2024,arXiv:2402.08164,yes,COLM 2024,preprint,T,R,T,context,A,B,T,peng2024limitations,yes,account; 21 studies also in source text,,
+58,dziri2023faith,Dziri et al.,1,5,Known limits of LLMs,2023,arXiv:2305.18654,yes,NeurIPS 2023,NeurIPS 2023,C,R,C,context,A,A,E,dziri2023faith,yes,account; 21 studies also in source text,,
+59,mirzadeh2025gsmsymbolic,GSM-Symbolic,1,5,Known limits of LLMs,2024,arXiv:2410.05229,yes,ICLR 2025,ICLR 2025,C,R,C,context,A,A,E,mirzadeh2025gsmsymbolic,yes,account; 21 studies also in source text,2,2
+60,vafa2024worldmodel,Vafa et al.,1,5,Known limits of LLMs,2024,arXiv:2406.03689,yes,NeurIPS 2024,NeurIPS 2024,C,R,C,context,A,A,E,vafa2024worldmodel,yes,account; 21 studies also in source text,3,3
+61,li2023othello,Li et al.,1,5,Known limits of LLMs,2022,arXiv:2210.13382,yes,ICLR 2023,ICLR 2023,C,R,C,context,S,A,E,li2023othello,yes,account; 21 studies also in source text,1,1
+62,hao2025coconut,Hao et al.,1,5,Known limits of LLMs,2024,arXiv:2412.06769,yes,COLM 2025,COLM 2025,C,R,C,context,S,A,E,hao2025coconut,yes,account; 21 studies also in source text,6,6
+63,liu2024lost,Liu et al.,1,5,Known limits of LLMs,2024,doi:10.1162/tacl_a_00638,yes,TACL 2024,TACL 2024,C,R,C,context,A,A,E,liu2024lost,yes,account; 21 studies also in source text,,
+64,schmidhuber2003godel,Schmidhuber,1,6,Formal limits,2003,arXiv:cs/0309048,no,,technical report,T,R,T,context,N,B,T,schmidhuber2003godel,yes,account; 21 studies also in source text,,
+65,yudkowsky2013tiling,Yudkowsky and Herreshoff,1,6,Formal limits,2013,web,no,,draft,T,R,T,context,N,C,T,yudkowsky2013tiling,yes,account; 21 studies also in source text,,
+66,lu2026relative,Lu,1,6,Formal limits,2026,arXiv:2605.27381,no,,preprint,T,R,T,context,N,B,T,lu2026relative,yes,account; 21 studies also in source text,,
+67,burtsev2026criticality,Burtsev,1,6,Formal limits,2026,arXiv:2609.00137,no,,preprint,T,R,T,H3,N,C,M,burtsev2026criticality,yes,account; 21 studies also in source text,,
+68,hutter2012explode,Hutter,1,6,Formal limits,2012,arXiv:1202.6177,yes,J. Conscious. Stud. 2012,J. Conscious. Stud. 2012,T,R,T,context,N,C,C,hutter2012explode,yes,account; 21 studies also in source text,,
+69,genewein2026agiasi,Genewein et al.,1,6,Formal limits,2026,arXiv:2606.12683,no,,preprint,T,R,T,context,M,C,C,genewein2026agiasi,yes,account; 21 studies also in source text,,
+70,thorstad2024singularity,Thorstad,1,6,Formal limits,2024,doi:10.1007/s11098-024-02143-5,yes,Philos. Stud. 2024,Philos. Stud. 2024,T,R,T,context,A,C,C,thorstad2024singularity,yes,account; 21 studies also in source text,,
+71,bloom2020ideas,Bloom et al.,1,7,Economics of feedback,2020,doi:10.1257/aer.20180338,yes,Am. Econ. Rev. 2020,Am. Econ. Rev. 2020,T,R,T,H3,A,A,E,bloom2020ideas,yes,account; 21 studies also in source text,,
+72,besiroglu2024returns,"Besiroglu, Erdil and Ho",1,7,Economics of feedback,2024,web,no,,research article,T,R,T,H3,M,C,M,returns,yes,account; 21 studies also in source text,,
+73,eth2025sie,Eth and Davidson,1,7,Economics of feedback,2025,web,no,,report,T,R,T,H3,S,C,M,returns,no,account; 21 studies also in source text,,
+74,davidson2025quick,Davidson and Houlden,1,7,Economics of feedback,2025,web,no,,report,T,R,T,H3,S,C,M,returns,no,account; 21 studies also in source text,,
+75,whitfill2025compute,Whitfill and Wu,1,7,Economics of feedback,2025,arXiv:2507.23181,no,,preprint,T,R,T,H3,M,C,M,whitfill2025compute,yes,account; 21 studies also in source text,2,2
+76,cunningham2026economics,Cunningham et al.,1,7,Economics of feedback,2026,arXiv:2609.15802,no,,preprint,T,V,T,H3,M,C,M,cunningham2026economics,yes,account; 21 studies also in source text,,
+77,jones2026rsi,Jones et al.,1,7,Economics of feedback,2026,web,no,,working paper,T,R,T,H3,S,C,M,jones2026rsi,yes,account; 21 studies also in source text,,
+78,ho2024algorithmic,Ho et al.,1,7,Economics of feedback,2024,arXiv:2403.05812,yes,NeurIPS 2024,preprint,T,B,T,H3,M,B,E,ho2024algorithmic,yes,account; 21 studies also in source text,3,3
+79,sanderson2025rethinking,Sanderson et al.,1,7,Economics of feedback,2025,arXiv:2505.04075,no,,preprint,T,R,T,H3,M,B,E,sanderson2025rethinking,yes,account; 21 studies also in source text,2,0
+80,gundlach2025origin,Gundlach et al.,1,7,Economics of feedback,2025,arXiv:2511.21622,yes,NeurIPS 2026,NeurIPS 2026,T,R,T,H3,A,A,E,gundlach2025origin,yes,account; 21 studies also in source text,,
+81,thompson2020limits,Thompson et al.,1,7,Economics of feedback,2020,arXiv:2007.05558,no,,preprint,T,R,T,H3,A,B,E,thompson2020limits,yes,account; 21 studies also in source text,1,0
+82,surina2026waiting,Surina et al.,2,1,Self-modifying systems,2026,arXiv:2612.06167,no,,,,,D,H1,M,,E,surina,yes,account+text,,
+83,li2026errorbooks,Li et al.,2,1,Self-modifying systems,2026,arXiv:2612.16674,no,,,,,D,H1,M,,E,hyperagents,no,account+text,,
+84,xu2026specrsi,SpecRSI,2,1,Self-modifying systems,2026,arXiv:2610.16491,no,,,,,D,H1,S,,E,specrsi,yes,text,,
+85,lu2026rsiopt,RSI-Opt,2,1,Self-modifying systems,2026,arXiv:2610.32026,no,,,,,I,H2,M,,E,rsiopt,yes,account,,
+86,kim2026metan,Meta^n,2,1,Self-modifying systems,2026,arXiv:2608.24735,yes,NeurIPS 2026 (accepted),,,,I,H2,S,,E,metan,yes,"text (abstract, results, limitations)",,
+87,zelikman2022star,STaR,2,1,Self-modifying systems,2022,arXiv:2203.14465,yes,NeurIPS 2022,,,,I,H2,M,,E,star,yes,account,,
+88,chen2024spin,SPIN,2,1,Self-modifying systems,2024,arXiv:2401.01335,yes,ICML 2024,,,,I,H2,M,,E,spin,yes,account,,
+89,dong2024synpo,SynPO,2,1,Self-modifying systems,2024,arXiv:2410.06961,yes,ICLR 2025,,,,I,H2,M,,E,synpo,yes,account,,
+90,andukuri2024stargate,STaR-GATE,2,1,Self-modifying systems,2024,arXiv:2403.19154,yes,COLM 2024,,,,I,H2,M,,E,stargate,yes,account,,
+91,qu2024rise,RISE,2,1,Self-modifying systems,2024,arXiv:2407.18219,yes,NeurIPS 2024,,,,I,H2,M,,E,rise,yes,account,,
+92,madaan2023selfrefine,Self-Refine,2,1,Self-modifying systems,2023,arXiv:2303.17651,yes,NeurIPS 2023,,,,I,H2,M,,E,selfrefine,yes,account,,
+93,shinn2023reflexion,Reflexion,2,1,Self-modifying systems,2023,arXiv:2303.11366,yes,NeurIPS 2023,,,,I,H2,M,,E,reflexion,yes,account,,
+94,stroganov2026modify,Stroganov,2,1,Self-modifying systems,2026,arXiv:2611.01304,no,,,,,I,H2,M,,E,stroganov,yes,"text (abstract, results on convergence, limitations)",,
+95,du2026rsimaster,RSI-Master,2,2,AI R&D capability and observed acceleration,2026,arXiv:2609.35561,no,,,,,C,context,M,,E,posttrainbench,no,account,,
+96,sun2026reproboundary,ReproBoundary,2,2,AI R&D capability and observed acceleration,2026,arXiv:2612.03381,no,,,,,C,context,A,,E,reproboundary,yes,account,,
+97,fu2025selfverification,Fu et al.,2,3,Data and weight loops,2025,NeurIPS 2025 proceedings,yes,NeurIPS 2025,,,,I,H2,M,,T,fu,yes,account (main text),,
+98,feng2024beyond,Feng et al.,2,3,Data and weight loops,2024,arXiv:2406.07515,yes,ICLR 2025,,,,I,H2,M,,T,feng,yes,account (first part); abstract and main theorem also in source text,,
+99,yi2025escaping,Yi et al.,2,3,Data and weight loops,2025,arXiv:2510.16657,yes,ICLR 2026,,,,I,H2,M,,T,yi,yes,"account (first part); abstract, theorems and experiments also in source text",,
+100,nakamura2026selftraining,Nakamura et al.,2,3,Data and weight loops,2026,ACL Anthology 2026.findings-eacl.213,yes,Findings of EACL 2026,,,,I,H2,A,,E,nakamura,yes,account (whole paper),,
+101,gallego2025ssc,Gallego,2,4,Verification and reward hacking,2025,arXiv:2507.18742,no,,,,,I,H2,M,,E,ssc,yes,account,,
+102,huang2023selfcorrect,Huang et al.,2,5,Known limits of LLMs,2023,arXiv:2310.01798,yes,ICLR 2024,,,,C,context,A,,E,huang,yes,account,,
+103,wu2024proco,Wu et al.,2,5,Known limits of LLMs,2024,arXiv:2405.14092,yes,EMNLP 2024,,,,C,context,S,,E,proco,yes,account,,
+104,stav2026selfcorrection,Stav et al.,2,5,Known limits of LLMs,2026,arXiv:2606.23196,no,,,,,C,context,M,,E,stav,yes,account,,
+105,zhang2026revisions,Zhang,2,5,Known limits of LLMs,2026,arXiv:2609.35832,no,,,,,C,context,M,,E,zhangsc,yes,text (whole paper),,
+106,gumbau2026unverifiability,Gumbau Mezquita,2,6,Formal limits,2026,arXiv:2606.28639,no,,,,,T,context,N,,T,gumbau,yes,"text (introduction, main theorems, discussion and conclusion of version 4)",,
+107,yampolskiy2015limits,Yampolskiy,2,6,Formal limits,2015,AGI-15 proceedings,yes,AGI 2015,,,,T,H3,A,,C,yampolskiy,yes,account (whole paper),,

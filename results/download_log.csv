@@ -1,0 +1,138 @@
+key,group,kind,source,id,url,date_utc,http_status,outcome,bytes,sha256,text_chars
+zelikman2024stop,corpus,arxiv,arXiv:2310.02304,2310.02304,https://export.arxiv.org/pdf/2310.02304,2026-12-18T21:22:10Z,200,downloaded,966894,f1eb66d65763d843,161224
+fernando2023promptbreeder,corpus,arxiv,arXiv:2309.16797,2309.16797,https://export.arxiv.org/pdf/2309.16797,2026-12-18T21:22:11Z,200,downloaded,819158,0e5b44b77d345581,173944
+hu2025adas,corpus,arxiv,arXiv:2408.08435,2408.08435,https://export.arxiv.org/pdf/2408.08435,2026-12-18T21:22:14Z,200,downloaded,801981,32eb1c1a6888e35f,137604
+yin2025godelagent,corpus,arxiv,arXiv:2410.04444,2410.04444,https://export.arxiv.org/pdf/2410.04444,2026-12-18T21:22:17Z,200,downloaded,1151166,4d5c97cb354dc690,108785
+robeyns2025sica,corpus,arxiv,arXiv:2504.15228,2504.15228,https://export.arxiv.org/pdf/2504.15228,2026-12-18T21:22:20Z,200,downloaded,1211610,97781b82ed43a330,72981
+zhang2025dgm,corpus,arxiv,arXiv:2505.22954,2505.22954,https://export.arxiv.org/pdf/2505.22954,2026-12-18T21:22:23Z,200,downloaded,3825399,13ff4abe0c7ad4a7,268747
+wang2025hgm,corpus,arxiv,arXiv:2510.21614,2510.21614,https://export.arxiv.org/pdf/2510.21614,2026-12-18T21:22:26Z,200,downloaded,938853,06cbf326c605e597,103968
+zhang2026hyperagents,corpus,arxiv,arXiv:2603.19461,2603.19461,https://export.arxiv.org/pdf/2603.19461,2026-12-18T21:22:29Z,200,downloaded,8657413,ad3e7ec49f316e0f,255357
+liu2026mgm,corpus,arxiv,arXiv:2608.07645,2608.07645,https://export.arxiv.org/pdf/2608.07645,2026-12-18T21:22:34Z,200,downloaded,3372593,c8f494b920eb09bc,231663
+srikanth2026aide2,corpus,arxiv,arXiv:2609.26457,2609.26457,https://export.arxiv.org/pdf/2609.26457,2026-12-18T21:22:35Z,200,downloaded,737558,8ba79e0ad1028e43,121329
+novikov2025alphaevolve,corpus,arxiv,arXiv:2506.13131,2506.13131,https://export.arxiv.org/pdf/2506.13131,2026-12-18T21:22:38Z,200,downloaded,3525996,eae1f3c56d13ebc4,175413
+yuan2024selfrewarding,corpus,arxiv,arXiv:2401.10020,2401.10020,https://export.arxiv.org/pdf/2401.10020,2026-12-18T21:22:42Z,200,downloaded,1136245,61bed62389be6445,83861
+haluptzok2022selfteach,corpus,arxiv,arXiv:2207.14502,2207.14502,https://export.arxiv.org/pdf/2207.14502,2026-12-18T21:22:44Z,200,downloaded,4620419,89468d46917ef587,77256
+zhao2025azr,corpus,arxiv,arXiv:2505.03335,2505.03335,https://export.arxiv.org/pdf/2505.03335,2026-12-18T21:22:47Z,200,downloaded,5392851,6217ccee964c70e4,307817
+zweiger2025seal,corpus,arxiv,arXiv:2506.10943,2506.10943,https://export.arxiv.org/pdf/2506.10943,2026-12-18T21:22:51Z,200,downloaded,2648670,5864d17cd518e9c4,102281
+shi2026aevolve,corpus,arxiv,arXiv:2606.20657,2606.20657,https://export.arxiv.org/pdf/2606.20657,2026-12-18T21:22:53Z,200,downloaded,1770940,6914910acf4267f2,40225
+silver2017alphazero,corpus,arxiv,arXiv:1712.01815,1712.01815,https://export.arxiv.org/pdf/1712.01815,2026-12-18T21:22:56Z,200,downloaded,636527,26c43408551c22f4,63609
+real2020automlzero,corpus,arxiv,arXiv:2003.03384,2003.03384,https://export.arxiv.org/pdf/2003.03384,2026-12-18T21:22:59Z,200,downloaded,1781766,bc2fa7326dc5c2f5,217773
+chen2026audit,corpus,arxiv,arXiv:2610.27610,2610.27610,https://export.arxiv.org/pdf/2610.27610,2026-12-18T21:23:02Z,200,downloaded,507197,708375580e400aeb,207124
+wijk2024rebench,corpus,arxiv,arXiv:2411.15114,2411.15114,https://export.arxiv.org/pdf/2411.15114,2026-12-18T21:23:05Z,200,downloaded,15256217,9d25c5ea6abfeeb4,157961
+kwa2025horizon,corpus,arxiv,arXiv:2503.14499,2503.14499,https://export.arxiv.org/pdf/2503.14499,2026-12-18T21:23:12Z,200,downloaded,6195770,29216eb3af4daa41,140686
+metr2026q4,corpus,lookup,web,,,2026-12-18T21:23:13Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+chan2025mlebench,corpus,arxiv,arXiv:2410.07095,2410.07095,https://export.arxiv.org/pdf/2410.07095,2026-12-18T21:23:15Z,200,downloaded,817725,1dab9a33edeab25e,116776
+starace2025paperbench,corpus,arxiv,arXiv:2504.01848,2504.01848,https://export.arxiv.org/pdf/2504.01848,2026-12-18T21:23:16Z,200,downloaded,1703363,2f58f1a6581af9d9,156599
+nathani2025mlgym,corpus,arxiv,arXiv:2502.14499,2502.14499,https://export.arxiv.org/pdf/2502.14499,2026-12-18T21:23:19Z,200,downloaded,1811246,c734f3727a85a8cb,143418
+toledo2025aira,corpus,arxiv,arXiv:2507.02554,2507.02554,https://export.arxiv.org/pdf/2507.02554,2026-12-18T21:23:22Z,200,downloaded,2131456,0b3cba7c7f4b8ac0,138807
+rank2026posttrainbench,corpus,arxiv,arXiv:2603.08640,2603.08640,https://export.arxiv.org/pdf/2603.08640,2026-12-18T21:23:25Z,200,downloaded,366334,823f11de21206c9b,103358
+jaffe2026tasteval,corpus,arxiv,arXiv:2610.06824,2610.06824,https://export.arxiv.org/pdf/2610.06824,2026-12-18T21:23:28Z,200,downloaded,1528007,25bd6856362f326e,157069
+owen2026innovationeval,corpus,lookup,web,,,2026-12-18T21:23:31Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+kirgis2026openended,corpus,arxiv,arXiv:2607.27191,2607.27191,https://export.arxiv.org/pdf/2607.27191,2026-12-18T21:23:32Z,200,downloaded,1689738,1498e9169c3c2031,143862
+si2025ideation,corpus,arxiv,arXiv:2506.20803,2506.20803,https://export.arxiv.org/pdf/2506.20803,2026-12-18T21:23:34Z,200,downloaded,8663757,8a790c32c2604322,436912
+lu2024aiscientist,corpus,arxiv,arXiv:2408.06292,2408.06292,https://export.arxiv.org/pdf/2408.06292,2026-12-18T21:23:38Z,200,downloaded,11731143,e911f90b0114d5e3,599491
+yamada2025aiscientistv2,corpus,arxiv,arXiv:2504.08066,2504.08066,https://export.arxiv.org/pdf/2504.08066,2026-12-18T21:23:43Z,200,downloaded,8923691,53bafd3028e3f882,248012
+beel2025sakana,corpus,arxiv,arXiv:2502.14297,2502.14297,https://export.arxiv.org/pdf/2502.14297,2026-12-18T21:23:46Z,200,downloaded,549562,8cb4dcd15be2d46e,68333
+zhu2025implementation,corpus,arxiv,arXiv:2506.01372,2506.01372,https://export.arxiv.org/pdf/2506.01372,2026-12-18T21:23:47Z,200,downloaded,1237492,d3916da5a7b872f2,82993
+becker2025rct,corpus,arxiv,arXiv:2507.09089,2507.09089,https://export.arxiv.org/pdf/2507.09089,2026-12-18T21:23:50Z,200,downloaded,5668559,e34c776c8fd1bf64,164013
+metr2026anthropic,corpus,lookup,web,,,2026-12-18T21:23:54Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+anthropic2026index,corpus,lookup,web,,,2026-12-18T21:23:55Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+openai2026jagged,corpus,lookup,web,,,2026-12-18T21:23:56Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+shumailov2024collapse,corpus,doi,doi:10.1038/s41586-024-07566-y,10.1038/s41586-024-07566-y,https://www.nature.com/articles/s41586-024-07566-y.pdf,2026-12-18T21:23:58Z,200,downloaded,1157018,474c820b5224b6bf,51762
+alemohammad2023mad,corpus,arxiv,arXiv:2307.01850,2307.01850,https://export.arxiv.org/pdf/2307.01850,2026-12-18T21:24:00Z,200,downloaded,26428126,f50c2c79e77371b1,103330
+gerstgrasser2024accumulate,corpus,arxiv,arXiv:2404.01413,2404.01413,https://export.arxiv.org/pdf/2404.01413,2026-12-18T21:24:05Z,200,downloaded,5651490,fd4f45b2625c119f,107145
+kazdan2024collapse,corpus,arxiv,arXiv:2410.16713,2410.16713,https://export.arxiv.org/pdf/2410.16713,2026-12-18T21:24:08Z,200,downloaded,3190217,b0cb69d5bd212624,146387
+dohare2024plasticity,corpus,doi,doi:10.1038/s41586-024-07711-7,10.1038/s41586-024-07711-7,https://www.nature.com/articles/s41586-024-07711-7.pdf,2026-12-18T21:24:10Z,200,downloaded,9163939,273b70522c1c4287,165113
+kirkpatrick2017ewc,corpus,doi,doi:10.1073/pnas.1611835114,10.1073/pnas.1611835114,https://pmc.ncbi.nlm.nih.gov/articles/PMC5380101/,2026-12-18T21:24:16Z,200,not_pdf (landing page or html),0,,0
+luo2023forgetting,corpus,arxiv,arXiv:2308.08747,2308.08747,https://export.arxiv.org/pdf/2308.08747,2026-12-18T21:24:18Z,200,downloaded,2874585,c536df553e61d6ba,56908
+oncel2026ticp,corpus,arxiv,arXiv:2609.23916,2609.23916,https://export.arxiv.org/pdf/2609.23916,2026-12-18T21:24:19Z,200,downloaded,1138208,44f7de97f5787a03,182369
+zhong2025impossiblebench,corpus,arxiv,arXiv:2510.20270,2510.20270,https://export.arxiv.org/pdf/2510.20270,2026-12-18T21:24:22Z,200,downloaded,3611843,93803f181efdc01b,69760
+bondarenko2025specgaming,corpus,arxiv,arXiv:2502.13295,2502.13295,https://export.arxiv.org/pdf/2502.13295,2026-12-18T21:24:25Z,200,downloaded,412705,859fae1a1e7122a1,51436
+denison2024subterfuge,corpus,arxiv,arXiv:2406.10162,2406.10162,https://export.arxiv.org/pdf/2406.10162,2026-12-18T21:24:28Z,200,downloaded,1225363,13d4293ad3146ec3,101755
+panickssery2024selfpref,corpus,arxiv,arXiv:2404.13076,2404.13076,https://export.arxiv.org/pdf/2404.13076,2026-12-18T21:24:31Z,200,downloaded,1132502,e1466f5ade614459,124972
+chen2025cot,corpus,arxiv,arXiv:2505.05410,2505.05410,https://export.arxiv.org/pdf/2505.05410,2026-12-18T21:24:34Z,200,downloaded,6176927,4f2dc9e969c42062,68983
+roesner2026trust,corpus,arxiv,arXiv:2609.17817,2609.17817,https://export.arxiv.org/pdf/2609.17817,2026-12-18T21:24:38Z,200,downloaded,465680,1bfbcd46be7f6f10,155285
+xu2024hallucination,corpus,arxiv,arXiv:2401.11817,2401.11817,https://export.arxiv.org/pdf/2401.11817,2026-12-18T21:24:40Z,200,downloaded,811862,a68efd295e8cd65e,101284
+kalai2025hallucinate,corpus,arxiv,arXiv:2509.04664,2509.04664,https://export.arxiv.org/pdf/2509.04664,2026-12-18T21:24:43Z,200,downloaded,815337,595ff3cc11f7c9d9,126460
+merrill2024cot,corpus,arxiv,arXiv:2310.07923,2310.07923,https://export.arxiv.org/pdf/2310.07923,2026-12-18T21:24:46Z,200,downloaded,279941,4017f54b9b7357d6,70885
+peng2024limitations,corpus,arxiv,arXiv:2402.08164,2402.08164,https://export.arxiv.org/pdf/2402.08164,2026-12-18T21:24:49Z,200,downloaded,230532,75975fb249554f3b,56486
+dziri2023faith,corpus,arxiv,arXiv:2305.18654,2305.18654,https://export.arxiv.org/pdf/2305.18654,2026-12-18T21:24:52Z,200,downloaded,6538552,7c306f6e06e73144,152101
+mirzadeh2025gsmsymbolic,corpus,arxiv,arXiv:2410.05229,2410.05229,https://export.arxiv.org/pdf/2410.05229,2026-12-18T21:24:56Z,200,downloaded,1691998,f882456376c6d89f,152952
+vafa2024worldmodel,corpus,arxiv,arXiv:2406.03689,2406.03689,https://export.arxiv.org/pdf/2406.03689,2026-12-18T21:24:59Z,200,downloaded,11325286,36b330af8f170f6f,96651
+li2023othello,corpus,arxiv,arXiv:2210.13382,2210.13382,https://export.arxiv.org/pdf/2210.13382,2026-12-18T21:25:03Z,200,downloaded,4064326,3a64ec2e9610837e,71694
+hao2025coconut,corpus,arxiv,arXiv:2412.06769,2412.06769,https://export.arxiv.org/pdf/2412.06769,2026-12-18T21:25:05Z,200,downloaded,3211318,27db5069d4361a60,63681
+liu2024lost,corpus,doi,doi:10.1162/tacl_a_00638,10.1162/tacl_a_00638,https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00638/2336043/tacl_a_00638.pdf,2026-12-18T21:25:08Z,403,http_error_403,0,,0
+schmidhuber2003godel,corpus,arxiv,arXiv:cs/0309048,cs/0309048,https://export.arxiv.org/pdf/cs/0309048,2026-12-18T21:25:09Z,200,downloaded,247365,1b9e2aa5504e3c67,96408
+yudkowsky2013tiling,corpus,manual,web,,https://intelligence.org/files/TilingAgentsDraft.pdf,2026-12-18T21:25:10Z,200,downloaded,390743,08d768df43992754,135055
+lu2026relative,corpus,arxiv,arXiv:2605.27381,2605.27381,https://export.arxiv.org/pdf/2605.27381,2026-12-18T21:25:11Z,200,downloaded,679661,5c4546d4eaa2755d,110715
+burtsev2026criticality,corpus,arxiv,arXiv:2609.00137,2609.00137,https://export.arxiv.org/pdf/2609.00137,2026-12-18T21:25:13Z,200,downloaded,757128,8ddf1e2f55f938f0,80427
+hutter2012explode,corpus,arxiv,arXiv:1202.6177,1202.6177,https://export.arxiv.org/pdf/1202.6177,2026-12-18T21:25:16Z,200,downloaded,203372,268aa4b6493c38a8,64406
+genewein2026agiasi,corpus,arxiv,arXiv:2606.12683,2606.12683,https://export.arxiv.org/pdf/2606.12683,2026-12-18T21:25:19Z,200,downloaded,630756,6496f2daa5f837c8,263308
+thorstad2024singularity,corpus,doi,doi:10.1007/s11098-024-02143-5,10.1007/s11098-024-02143-5,https://link.springer.com/content/pdf/10.1007/s11098-024-02143-5.pdf,2026-12-18T21:25:23Z,200,downloaded,804306,547d0f523bccd2d0,82481
+bloom2020ideas,corpus,doi,doi:10.1257/aer.20180338,10.1257/aer.20180338,https://researchonline.lse.ac.uk/id/eprint/104481/1/aer.20180338.pdf,2026-12-18T21:25:26Z,200,downloaded,1183066,ca31bf6aaad115e2,170260
+besiroglu2024returns,corpus,lookup,web,,,2026-12-18T21:25:29Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+eth2025sie,corpus,lookup,web,,,2026-12-18T21:25:30Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+davidson2025quick,corpus,lookup,web,,,2026-12-18T21:25:32Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+whitfill2025compute,corpus,arxiv,arXiv:2507.23181,2507.23181,https://export.arxiv.org/pdf/2507.23181,2026-12-18T21:25:33Z,200,downloaded,2506781,020222b2078716e8,38531
+cunningham2026economics,corpus,arxiv,arXiv:2609.15802,2609.15802,https://export.arxiv.org/pdf/2609.15802,2026-12-18T21:25:34Z,200,downloaded,694940,bbcb1659ca4635bf,119847
+jones2026rsi,corpus,lookup,web,,,2026-12-18T21:25:37Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+ho2024algorithmic,corpus,arxiv,arXiv:2403.05812,2403.05812,https://export.arxiv.org/pdf/2403.05812,2026-12-18T21:25:37Z,200,downloaded,1866238,548cbf81918d9d3a,156175
+sanderson2025rethinking,corpus,arxiv,arXiv:2505.04075,2505.04075,https://export.arxiv.org/pdf/2505.04075,2026-12-18T21:25:40Z,200,downloaded,264160,2bd96615346e0719,86547
+gundlach2025origin,corpus,arxiv,arXiv:2511.21622,2511.21622,https://export.arxiv.org/pdf/2511.21622,2026-12-18T21:25:42Z,200,downloaded,5400317,927ef90dfe8f6d5b,85399
+thompson2020limits,corpus,arxiv,arXiv:2007.05558,2007.05558,https://export.arxiv.org/pdf/2007.05558,2026-12-18T21:25:46Z,200,downloaded,1814629,434bff67e716bd42,139767
+surina2026waiting,corpus,arxiv,arXiv:2612.06167,2612.06167,https://export.arxiv.org/pdf/2612.06167,2026-12-18T21:25:49Z,200,downloaded,2185952,5b168a82b73b8670,138693
+li2026errorbooks,corpus,arxiv,arXiv:2612.16674,2612.16674,https://export.arxiv.org/pdf/2612.16674,2026-12-18T21:25:52Z,200,downloaded,632963,9aca47885e966a6d,90460
+xu2026specrsi,corpus,arxiv,arXiv:2610.16491,2610.16491,https://export.arxiv.org/pdf/2610.16491,2026-12-18T21:25:55Z,200,downloaded,1711798,aa0a6bcbd9965653,112554
+lu2026rsiopt,corpus,arxiv,arXiv:2610.32026,2610.32026,https://export.arxiv.org/pdf/2610.32026,2026-12-18T21:25:58Z,200,downloaded,679346,90da3d040ce363f3,70541
+kim2026metan,corpus,arxiv,arXiv:2608.24735,2608.24735,https://export.arxiv.org/pdf/2608.24735,2026-12-18T21:26:01Z,200,downloaded,894191,297b37c95d484511,128864
+zelikman2022star,corpus,arxiv,arXiv:2203.14465,2203.14465,https://export.arxiv.org/pdf/2203.14465,2026-12-18T21:26:04Z,200,downloaded,771851,d22a472fce263175,127537
+chen2024spin,corpus,arxiv,arXiv:2401.01335,2401.01335,https://export.arxiv.org/pdf/2401.01335,2026-12-18T21:26:07Z,200,downloaded,1432128,796c894bd81eedeb,137801
+dong2024synpo,corpus,arxiv,arXiv:2410.06961,2410.06961,https://export.arxiv.org/pdf/2410.06961,2026-12-18T21:26:10Z,200,downloaded,798947,836985037568df10,90239
+andukuri2024stargate,corpus,arxiv,arXiv:2403.19154,2403.19154,https://export.arxiv.org/pdf/2403.19154,2026-12-18T21:26:13Z,200,downloaded,985510,82535c714db52ba5,70968
+qu2024rise,corpus,arxiv,arXiv:2407.18219,2407.18219,https://export.arxiv.org/pdf/2407.18219,2026-12-18T21:26:16Z,200,downloaded,4684689,21870776f1d07c49,122544
+madaan2023selfrefine,corpus,arxiv,arXiv:2303.17651,2303.17651,https://export.arxiv.org/pdf/2303.17651,2026-12-18T21:26:20Z,200,downloaded,2014949,81e44592314d8021,148935
+shinn2023reflexion,corpus,arxiv,arXiv:2303.11366,2303.11366,https://export.arxiv.org/pdf/2303.11366,2026-12-18T21:26:22Z,200,downloaded,591097,6059b6f89fea9959,74211
+stroganov2026modify,corpus,arxiv,arXiv:2611.01304,2611.01304,https://export.arxiv.org/pdf/2611.01304,2026-12-18T21:26:25Z,200,downloaded,2698729,34b5401e540ec582,154234
+du2026rsimaster,corpus,arxiv,arXiv:2609.35561,2609.35561,https://export.arxiv.org/pdf/2609.35561,2026-12-18T21:26:28Z,200,downloaded,1433047,051f79591dbe2298,110020
+sun2026reproboundary,corpus,arxiv,arXiv:2612.03381,2612.03381,https://export.arxiv.org/pdf/2612.03381,2026-12-18T21:26:31Z,200,downloaded,401311,64fb9630ce03d729,129214
+fu2025selfverification,corpus,lookup,NeurIPS 2025 proceedings,W7196997688,https://proceedings.neurips.cc/paper_files/paper/2025/file/3380e8116452e0efbf36f35d95e88c94-Paper-Conference.pdf,2026-12-18T21:26:34Z,200,downloaded,502613,d724a853b34d98c9,244928
+feng2024beyond,corpus,arxiv,arXiv:2406.07515,2406.07515,https://export.arxiv.org/pdf/2406.07515,2026-12-18T21:26:37Z,200,downloaded,2299269,997ec67f3de46063,115728
+yi2025escaping,corpus,arxiv,arXiv:2510.16657,2510.16657,https://export.arxiv.org/pdf/2510.16657,2026-12-18T21:26:38Z,200,downloaded,1649039,fd976c6218443ae8,132188
+nakamura2026selftraining,corpus,acl,ACL Anthology 2026.findings-eacl.213,2026.findings-eacl.213,https://aclanthology.org/2026.findings-eacl.213.pdf,2026-12-18T21:26:41Z,200,downloaded,323360,b9fd588bd409e9ce,38597
+gallego2025ssc,corpus,arxiv,arXiv:2507.18742,2507.18742,https://export.arxiv.org/pdf/2507.18742,2026-12-18T21:26:42Z,200,downloaded,292939,045de3123c795c65,41528
+huang2023selfcorrect,corpus,arxiv,arXiv:2310.01798,2310.01798,https://export.arxiv.org/pdf/2310.01798,2026-12-18T21:26:43Z,200,downloaded,385585,15e1731e255ec6b2,66739
+wu2024proco,corpus,arxiv,arXiv:2405.14092,2405.14092,https://export.arxiv.org/pdf/2405.14092,2026-12-18T21:26:46Z,200,downloaded,720706,56fd623d96f0261f,114964
+stav2026selfcorrection,corpus,arxiv,arXiv:2606.23196,2606.23196,https://export.arxiv.org/pdf/2606.23196,2026-12-18T21:26:50Z,200,downloaded,369761,4eeeb5523b800f99,96518
+zhang2026revisions,corpus,arxiv,arXiv:2609.35832,2609.35832,https://export.arxiv.org/pdf/2609.35832,2026-12-18T21:26:53Z,200,downloaded,1340757,68385fa430723ff2,86635
+gumbau2026unverifiability,corpus,arxiv,arXiv:2606.28639,2606.28639,https://export.arxiv.org/pdf/2606.28639,2026-12-18T21:26:56Z,200,downloaded,702404,a967b2fab2ba2190,123695
+yampolskiy2015limits,corpus,lookup,AGI-15 proceedings,,,2026-12-18T21:26:59Z,,"manual_required (web source, no OA location in OpenAlex)",0,,0
+r1_zoph_and_le_2017,round1_not_retrieved,arxiv,Zoph and Le (2017),1611.01578,https://export.arxiv.org/pdf/1611.01578,2026-12-18T21:27:00Z,200,downloaded,733204,1a661851f7c735bc,53799
+r1_huang_et_al_2022,round1_not_retrieved,arxiv,Huang et al. (2022),2210.11610,https://export.arxiv.org/pdf/2210.11610,2026-12-18T21:27:02Z,200,downloaded,544319,a17d3b26831f8c5a,91026
+r1_kirsch_and_schmidhuber_2022,round1_not_retrieved,arxiv,Kirsch and Schmidhuber (2022),2212.14392,https://export.arxiv.org/pdf/2212.14392,2026-12-18T21:27:05Z,200,downloaded,418672,2138faaffe6c640a,48122
+r1_jiang_et_al_2025,round1_not_retrieved,arxiv,Jiang et al. (2025),2502.13138,https://export.arxiv.org/pdf/2502.13138,2026-12-18T21:27:08Z,200,downloaded,648632,5fc52573eab9c8cb,63540
+r1_lange_et_al_2025,round1_not_retrieved,arxiv,Lange et al. (2025),2509.19349,https://export.arxiv.org/pdf/2509.19349,2026-12-18T21:27:11Z,200,downloaded,3983855,ee287343c5324012,250481
+r1_romera_paredes_et_al_2023,round1_not_retrieved,manual,Romera-Paredes et al. (2023),10.1038/s41586-023-06924-6,https://www.nature.com/articles/s41586-023-06924-6.pdf,2026-12-18T21:27:14Z,200,downloaded,2034181,ed64cc4af49a8010,102878
+r1_huang_et_al_2023,round1_not_retrieved,arxiv,Huang et al. (2023),2310.01798v2,https://export.arxiv.org/pdf/2310.01798v2,2026-12-18T21:27:16Z,200,downloaded,385585,15e1731e255ec6b2,66739
+r1_si_et_al_2024,round1_not_retrieved,arxiv,Si et al. (2024),2409.04109,https://export.arxiv.org/pdf/2409.04109,2026-12-18T21:27:17Z,200,downloaded,942188,fc1d14afd403c19b,267747
+r1_chan_et_al_2026,round1_not_retrieved,unresolved,Chan et al. (2026),,,2026-12-18T21:27:21Z,,unresolved_identity,0,,0
+r1_mlrc_bench_2025,round1_not_retrieved,arxiv,MLRC-Bench (2025),2504.09702,https://export.arxiv.org/pdf/2504.09702,2026-12-18T21:27:21Z,200,downloaded,2304207,51439da5b513aff3,192633
+r1_bertrand_et_al_2023,round1_not_retrieved,arxiv,Bertrand et al. (2023),2310.00429,https://export.arxiv.org/pdf/2310.00429,2026-12-18T21:27:23Z,200,downloaded,4184311,8f4f8deb93445d7e,103388
+r1_skalse_et_al_2022,round1_not_retrieved,arxiv,Skalse et al. (2022),2209.13085,https://export.arxiv.org/pdf/2209.13085,2026-12-18T21:27:27Z,200,downloaded,849540,d9a8567f6d5bc9fa,91905
+r1_pan_et_al_2024,round1_not_retrieved,arxiv,Pan et al. (2024),2402.06627v3,https://export.arxiv.org/pdf/2402.06627v3,2026-12-18T21:27:29Z,200,downloaded,965928,449c65784f71c5a1,227062
+r1_kalai_and_vempala_2023,round1_not_retrieved,arxiv,Kalai and Vempala (2023),2311.14648,https://export.arxiv.org/pdf/2311.14648,2026-12-18T21:27:32Z,200,downloaded,609911,a481ef538d58b39f,97187
+r1_merrill_and_sabharwal_2023,round1_not_retrieved,arxiv,Merrill and Sabharwal (2023),2207.00729,https://export.arxiv.org/pdf/2207.00729,2026-12-18T21:27:35Z,200,downloaded,470391,f0d4a82729a0284d,83428
+r1_shojaee_et_al_2025,round1_not_retrieved,arxiv,Shojaee et al. (2025),2506.06941v3,https://export.arxiv.org/pdf/2506.06941v3,2026-12-18T21:27:38Z,200,downloaded,14678934,b114f0f23c664c7d,148482
+r1_lawsen_2025,round1_not_retrieved,arxiv,Lawsen (2025),2506.09250,https://export.arxiv.org/pdf/2506.09250,2026-12-18T21:27:42Z,200,downloaded,224297,7ebd48537a5086c2,16132
+r1_turpin_et_al_2023,round1_not_retrieved,arxiv,Turpin et al. (2023),2305.04388v2,https://export.arxiv.org/pdf/2305.04388v2,2026-12-18T21:27:44Z,200,downloaded,836076,f68cfafe59e7acef,207338
+r1_yampolskiy_2015,round1_not_retrieved,arxiv,Yampolskiy (2015),1502.06512v1,https://export.arxiv.org/pdf/1502.06512v1,2026-12-18T21:27:47Z,200,downloaded,321493,168385405bbcc222,63213
+r1_everitt_et_al_2016,round1_not_retrieved,arxiv,Everitt et al. (2016),1605.03142,https://export.arxiv.org/pdf/1605.03142,2026-12-18T21:27:50Z,200,downloaded,524252,1b7a3c091bd2c02b,58717
+r1_fallenstein_and_soares_2014,round1_not_retrieved,manual,Fallenstein and Soares (2014),,https://intelligence.org/files/ProblemsSelfReference.pdf,2026-12-18T21:27:53Z,200,downloaded,282671,1f095742d7ae4b1b,37845
+r1_chalmers_2010,round1_not_retrieved,manual,Chalmers (2010),,https://consc.net/papers/singularity.pdf,2026-12-18T21:27:54Z,200,downloaded,225549,09c6dc1467f04ff3,166115
+r1_good_1965,round1_not_retrieved,oa,Good (1965),W1586718744,https://vtechworks.lib.vt.edu/bitstreams/a5e423ee-54e0-4eec-aeca-32b73f851af5/download,2026-12-18T21:27:55Z,200,downloaded,1140973,b411d0bb494359d1,8903
+r1_yudkowsky_2013,round1_not_retrieved,manual,Yudkowsky (2013),,https://intelligence.org/files/IEM.pdf,2026-12-18T21:27:58Z,200,downloaded,769885,1fbf547c811aadb7,280081
+r1_erdil_and_besiroglu_2023,round1_not_retrieved,arxiv,Erdil and Besiroglu (2023),2309.11690,https://export.arxiv.org/pdf/2309.11690,2026-12-18T21:27:58Z,200,downloaded,745446,608ae42670aa67df,140457
+r1_trammell_and_korinek_2023,round1_not_retrieved,manual,Trammell and Korinek (2023),10.3386/w31815,https://www.nber.org/system/files/working_papers/w31815/w31815.pdf,2026-12-18T21:27:59Z,403,http_error_403,0,,0
+r1_hernandez_and_brown_2020,round1_not_retrieved,arxiv,Hernandez and Brown (2020),2005.04305,https://export.arxiv.org/pdf/2005.04305,2026-12-18T21:27:59Z,200,downloaded,792070,fa6e166c32a9cd26,72134
+r1_davidson_2023,round1_not_retrieved,unresolved,Davidson (2023),,,2026-12-18T21:28:02Z,,unresolved_identity,0,,0
+r1_halperin_et_al_2024,round1_not_retrieved,unresolved,Halperin et al. (2024),,,2026-12-18T21:28:02Z,,unresolved_identity,0,,0
+r2_record43_openreview,round2_not_retrieved,openreview,OpenReview EEc4Pn2GSa,EEc4Pn2GSa,https://openreview.net/pdf?id=EEc4Pn2GSa,2026-12-18T21:28:02Z,403,http_error_403,0,,0

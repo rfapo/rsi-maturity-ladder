@@ -1,0 +1,731 @@
+[
+ {
+  "v1_ref": 80,
+  "bibkey": "zelikman2024stop",
+  "r2_short": "STOP",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "D",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 20,
+  "bibkey": "fernando2023promptbreeder",
+  "r2_short": "Promptbreeder",
+  "r1_direction": "S",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 27,
+  "bibkey": "hu2025adas",
+  "r2_short": "ADAS",
+  "r1_direction": "S",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 77,
+  "bibkey": "yin2025godelagent",
+  "r2_short": "G\u00f6del Agent",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 58,
+  "bibkey": "robeyns2025sica",
+  "r2_short": "SICA",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 81,
+  "bibkey": "zhang2025dgm",
+  "r2_short": "DGM",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 72,
+  "bibkey": "wang2025hgm",
+  "r2_short": "HGM",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 82,
+  "bibkey": "zhang2026hyperagents",
+  "r2_short": "Hyperagents",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "D",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 40,
+  "bibkey": "liu2026mgm",
+  "r2_short": "Mendel G\u00f6del",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 66,
+  "bibkey": "srikanth2026aide2",
+  "r2_short": "AIDE\u00b2",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "D",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 49,
+  "bibkey": "novikov2025alphaevolve",
+  "r2_short": "AlphaEvolve",
+  "r1_direction": "S",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 78,
+  "bibkey": "yuan2024selfrewarding",
+  "r2_short": "Self-Rewarding",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 24,
+  "bibkey": "haluptzok2022selfteach",
+  "r2_short": "Haluptzok",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 83,
+  "bibkey": "zhao2025azr",
+  "r2_short": "AZR",
+  "r1_direction": "S",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 87,
+  "bibkey": "zweiger2025seal",
+  "r2_short": "SEAL",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 62,
+  "bibkey": "shi2026aevolve",
+  "r2_short": "A-Evolve-Training",
+  "r1_direction": "M",
+  "r1_strength": "C",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 65,
+  "bibkey": "silver2017alphazero",
+  "r2_short": "AlphaZero",
+  "r1_direction": "S",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 57,
+  "bibkey": "real2020automlzero",
+  "r2_short": "AutoML-Zero",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 12,
+  "bibkey": "chen2026audit",
+  "r2_short": "Chen et al.",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "M",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 74,
+  "bibkey": "wijk2024rebench",
+  "r2_short": "RE-Bench",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 38,
+  "bibkey": "kwa2025horizon",
+  "r2_short": "Kwa",
+  "r1_direction": "S",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 34,
+  "bibkey": "metr2026q4",
+  "r2_short": "METR Q4",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 10,
+  "bibkey": "chan2025mlebench",
+  "r2_short": "MLE-bench",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 67,
+  "bibkey": "starace2025paperbench",
+  "r2_short": "PaperBench",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 47,
+  "bibkey": "nathani2025mlgym",
+  "r2_short": "MLGym",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 70,
+  "bibkey": "toledo2025aira",
+  "r2_short": "Toledo",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 56,
+  "bibkey": "rank2026posttrainbench",
+  "r2_short": "PostTrainBench",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 29,
+  "bibkey": "jaffe2026tasteval",
+  "r2_short": "TasteVal",
+  "r1_direction": "S",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 52,
+  "bibkey": "owen2026innovationeval",
+  "r2_short": "InnovationEval",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 35,
+  "bibkey": "kirgis2026openended",
+  "r2_short": "Kirgis",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 64,
+  "bibkey": "si2025ideation",
+  "r2_short": "Si",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 42,
+  "bibkey": "lu2024aiscientist",
+  "r2_short": "AI Scientist",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 76,
+  "bibkey": "yamada2025aiscientistv2",
+  "r2_short": "AI Scientist v2",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 5,
+  "bibkey": "beel2025sakana",
+  "r2_short": "Beel",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 86,
+  "bibkey": "zhu2025implementation",
+  "r2_short": "Zhu",
+  "r1_direction": "A",
+  "r1_strength": "C",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 4,
+  "bibkey": "becker2025rct",
+  "r2_short": "Becker",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 14,
+  "bibkey": "metr2026anthropic",
+  "r2_short": "METR Anthropic",
+  "r1_direction": "S",
+  "r1_strength": "C",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 3,
+  "bibkey": "anthropic2026index",
+  "r2_short": "Anthropic",
+  "r1_direction": "S",
+  "r1_strength": "C",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 51,
+  "bibkey": "openai2026jagged",
+  "r2_short": "OpenAI",
+  "r1_direction": "S",
+  "r1_strength": "C",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 63,
+  "bibkey": "shumailov2024collapse",
+  "r2_short": "Shumailov",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 2,
+  "bibkey": "alemohammad2023mad",
+  "r2_short": "Alemohammad",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "B"
+ },
+ {
+  "v1_ref": 22,
+  "bibkey": "gerstgrasser2024accumulate",
+  "r2_short": "Gerstgrasser",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "B"
+ },
+ {
+  "v1_ref": 33,
+  "bibkey": "kazdan2024collapse",
+  "r2_short": "Kazdan",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 17,
+  "bibkey": "dohare2024plasticity",
+  "r2_short": "Dohare",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 36,
+  "bibkey": "kirkpatrick2017ewc",
+  "r2_short": "Kirkpatrick",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 44,
+  "bibkey": "luo2023forgetting",
+  "r2_short": "Luo",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 50,
+  "bibkey": "oncel2026ticp",
+  "r2_short": "\u00d6ncel",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 84,
+  "bibkey": "zhong2025impossiblebench",
+  "r2_short": "ImpossibleBench",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 8,
+  "bibkey": "bondarenko2025specgaming",
+  "r2_short": "Bondarenko",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 16,
+  "bibkey": "denison2024subterfuge",
+  "r2_short": "Denison",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 54,
+  "bibkey": "panickssery2024selfpref",
+  "r2_short": "Panickssery",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "B"
+ },
+ {
+  "v1_ref": 11,
+  "bibkey": "chen2025cot",
+  "r2_short": "Chen",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 59,
+  "bibkey": "roesner2026trust",
+  "r2_short": "Roesner",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "I",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 75,
+  "bibkey": "xu2024hallucination",
+  "r2_short": "Xu",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 32,
+  "bibkey": "kalai2025hallucinate",
+  "r2_short": "Kalai",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 45,
+  "bibkey": "merrill2024cot",
+  "r2_short": "Merrill",
+  "r1_direction": "M",
+  "r1_strength": "A",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 55,
+  "bibkey": "peng2024limitations",
+  "r2_short": "Peng",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 18,
+  "bibkey": "dziri2023faith",
+  "r2_short": "Dziri",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 46,
+  "bibkey": "mirzadeh2025gsmsymbolic",
+  "r2_short": "GSM-Symbolic",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 71,
+  "bibkey": "vafa2024worldmodel",
+  "r2_short": "Vafa",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 39,
+  "bibkey": "li2023othello",
+  "r2_short": "Li",
+  "r1_direction": "S",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 25,
+  "bibkey": "hao2025coconut",
+  "r2_short": "Hao",
+  "r1_direction": "S",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 41,
+  "bibkey": "liu2024lost",
+  "r2_short": "Liu",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "C",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 61,
+  "bibkey": "schmidhuber2003godel",
+  "r2_short": "Schmidhuber",
+  "r1_direction": "N",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 79,
+  "bibkey": "yudkowsky2013tiling",
+  "r2_short": "Yudkowsky",
+  "r1_direction": "N",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 43,
+  "bibkey": "lu2026relative",
+  "r2_short": "Lu",
+  "r1_direction": "N",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 9,
+  "bibkey": "burtsev2026criticality",
+  "r2_short": "Burtsev",
+  "r1_direction": "N",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 28,
+  "bibkey": "hutter2012explode",
+  "r2_short": "Hutter",
+  "r1_direction": "N",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 21,
+  "bibkey": "genewein2026agiasi",
+  "r2_short": "Genewein",
+  "r1_direction": "M",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 69,
+  "bibkey": "thorstad2024singularity",
+  "r2_short": "Thorstad",
+  "r1_direction": "A",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 7,
+  "bibkey": "bloom2020ideas",
+  "r2_short": "Bloom",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 6,
+  "bibkey": "besiroglu2024returns",
+  "r2_short": "Besiroglu",
+  "r1_direction": "M",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 19,
+  "bibkey": "eth2025sie",
+  "r2_short": "Eth",
+  "r1_direction": "S",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 15,
+  "bibkey": "davidson2025quick",
+  "r2_short": "Davidson",
+  "r1_direction": "S",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 73,
+  "bibkey": "whitfill2025compute",
+  "r2_short": "Whitfill",
+  "r1_direction": "M",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 13,
+  "bibkey": "cunningham2026economics",
+  "r2_short": "Cunningham",
+  "r1_direction": "M",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "V"
+ },
+ {
+  "v1_ref": 30,
+  "bibkey": "jones2026rsi",
+  "r2_short": "Jones",
+  "r1_direction": "S",
+  "r1_strength": "C",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 26,
+  "bibkey": "ho2024algorithmic",
+  "r2_short": "Ho",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "B"
+ },
+ {
+  "v1_ref": 60,
+  "bibkey": "sanderson2025rethinking",
+  "r2_short": "Sanderson",
+  "r1_direction": "M",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 23,
+  "bibkey": "gundlach2025origin",
+  "r2_short": "Gundlach",
+  "r1_direction": "A",
+  "r1_strength": "A",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ },
+ {
+  "v1_ref": 68,
+  "bibkey": "thompson2020limits",
+  "r2_short": "Thompson",
+  "r1_direction": "A",
+  "r1_strength": "B",
+  "r2_proximity": "T",
+  "r2_base": "R"
+ }
+]

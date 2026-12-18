@@ -1,0 +1,96 @@
+% On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review (version 2)
+% Compile with: pdflatex main && bibtex main && pdflatex main && pdflatex main
+\documentclass[11pt]{article}
+\pdfoutput=1
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs,array,longtable,tabularx}
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
+\usepackage{enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage[capitalise,noabbrev,nameinlink]{cleveref}
+
+% ---- counts generated from data/studies.csv (do not edit by hand)
+\input{tables/numbers}
+
+% ---- author block: edit here
+\newcommand{\paperauthor}{Rodrigo Paiva}
+\newcommand{\paperaffil}{CESAR School, Recife, Brazil}
+\newcommand{\paperemail}{rfapo@cesar.school}
+
+% ---- environments and helpers
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{condition}{Condition}
+\crefname{condition}{Condition}{Conditions}
+\crefname{definition}{Definition}{Definitions}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\makeatletter
+\newcommand{\tabinput}[1]{\@@input #1 }% expandable \input, safe before \bottomrule
+\makeatother
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\E}{\mathbb{E}}
+\setlist{itemsep=2pt,topsep=4pt,parsep=0pt}
+\setlength{\bibsep}{3pt plus 1pt}
+\emergencystretch=1.2em
+% ---- float placement: let large tables and figures sit at the top of a page
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+
+% ---- drawing styles shared by the two diagrams
+\definecolor{boxfill}{HTML}{EEF4FC}
+\definecolor{boxline}{HTML}{3A4A5E}
+\definecolor{softgrey}{HTML}{6B6B6B}
+\tikzset{
+  every picture/.style={font=\sffamily\footnotesize},
+  blk/.style={draw=boxline, fill=boxfill, rounded corners=2pt, line width=0.6pt, align=center, inner sep=5pt},
+  res/.style={draw=boxline, fill=white, rounded corners=2pt, line width=0.6pt, align=center, inner sep=5pt},
+  flow/.style={-{Stealth[length=5pt,width=4pt]}, line width=0.8pt, draw=boxline},
+  rec/.style={-{Stealth[length=5.5pt,width=4.5pt]}, line width=1.1pt, draw=boxline, dash pattern=on 5pt off 3pt},
+  axmark/.style={circle, fill=boxline, text=white, inner sep=0.8pt, minimum size=11pt, font=\sffamily\scriptsize\bfseries},
+  lab/.style={font=\sffamily\scriptsize, text=softgrey, align=center, inner sep=1.5pt},
+}
+
+\title{\bfseries On the Viability of Recursive Self-Improvement in AI:\\[2pt] A Maturity Ladder and a Structured Evidence Review}
+\author{\paperauthor\\[2pt] {\normalsize \paperaffil}\\ {\normalsize\texttt{\paperemail}}}
+\date{18 December 2026 (version 2)}
+\hypersetup{pdftitle={On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review}, pdfauthor={\paperauthor}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Recursive self-improvement (RSI), in which an AI system improves its own ability to improve, is invoked both as the mechanism of an intelligence explosion and as a near-term engineering programme. Claims made under that name differ in strength, and evidence for the weaker ones is often read as evidence for the stronger. We propose a maturity ladder of six levels, from assisted automation (L0) to a supercritical regime (L5). Each level is defined by one measurable quantity, the gain of an evolved improver over its predecessor from the same start under the same budget, and by a statistical test. We then place \nIncl{} primary studies on the ladder. They were read and coded in two rounds by a large language model and audited by a second one that saw the first coding; no person screened or extracted independently, so this is a structured evidence review and not a systematic one. Assisted automation and self-improvement of a product are established. An improver that beats its predecessor has been shown under same-start controls in three systems, while the one multi-model test found no consistent advantage. Gains that persist across generations rest on a single unreplicated report of twenty rounds. Acceleration has not been tested on a declared scale, and a supercritical regime is undetermined. The returns threshold of growth models is a criterion for that last level only: below it, increments can still grow. No formal result that we read forbids any level. Only \nStrD{} studies compare improvers directly, and the balance of the rest changes with how the corpus is restricted, so the relative weight of evidence for and against viability cannot be determined. We give nine reporting metrics and eight open measurements stated as refutable propositions.
+\end{abstract}
+
+\noindent\textbf{Keywords:} recursive self-improvement; self-improving agents; AI R\&D automation; model collapse; reward hacking; intelligence explosion; evidence review; maturity model.
+
+\input{sec/intro}
+\input{sec/framing}
+\input{sec/methods}
+\input{sec/results}
+\input{sec/synthesis}
+\input{sec/closing}
+
+\bibliographystyle{abbrvnat}
+\bibliography{refs}
+
+\appendix
+\input{sec/appendix}
+
+\end{document}

@@ -1,0 +1,341 @@
+\section{Definitions and formal frame}
+\label{sec:framing}
+
+\subsection{Objects and outcomes}
+\label{sec:objects}
+
+A self-improvement loop has four objects. An \emph{artefact} $s$ is the thing being improved: a prompt, the code of an agent, a set of weights or a training recipe. An \emph{improver} $I$ is a procedure that takes an artefact and a budget $B$ and returns a successor $I(s,B)$. An \emph{evaluator} $u$ scores artefacts on tasks held out from the loop's own selection and graded independently of it. A \emph{generation} is one pass of the loop that may also replace the improver: $I_0$ is the improver the loop starts with and $I_k$ the one in use after $k$ generations. The loop is \emph{recursive} when $I_k$ is itself a product of the loop.
+
+Three outcomes of an edit must be kept apart, because they can move in different directions within one experiment. The \emph{quality} of the edit is $u(I(s,B)) - u(s)$. Its \emph{cost} is the compute, tokens or time that it consumes. \emph{Retention} is the share of items solved before the edit that remain solved after it. An evolved editor can become cheaper without becoming better \citep{surina2026waiting}, and it can find more new solutions while still breaking old ones \citep{li2026errorbooks}.
+
+\subsection{A maturity ladder}
+\label{sec:ladder}
+
+The first version of this paper used two definitions, partial and full RSI, and treated returns above a growth threshold as necessary for the second. An external review showed that this folds several distinct phenomena into one and proposed the six levels of \cref{tab:ladder}. We adopt them and attach an observable test to each. The tests rest on one quantity. For a fixed set $\mathcal{S}$ of starting artefacts and a fixed budget $B$, let
+\begin{equation}
+  D(k) \;=\; \E_{s\in\mathcal{S}}\big[\,u(I_k(s,B)) - u(I_0(s,B))\,\big],
+  \qquad
+  g_k \;=\; D(k) - D(k-1),
+  \label{eq:D}
+\end{equation}
+so that $D(k)$ is the audited gain of the improver of generation $k$ over the initial improver, applied to the same artefacts under the same budget, and $g_k$ is the increment that generation $k$ contributes, with $D(0)=0$.
+
+\begin{table}[t]
+\centering
+\caption{Maturity ladder for recursive self-improvement. The levels were proposed in an external review of the first version of this paper; the tests are ours. $D(k)$ and $g_k$ are defined in \cref{eq:D}; $\delta$ is a minimal difference of interest, and the horizon $K$, the budget and the scale of $u$ are declared before the experiment.}
+\label{tab:ladder}
+\small
+\begin{tabular}{@{}L{0.7cm}L{3.1cm}L{5.4cm}L{6.0cm}@{}}
+\toprule
+ & Level & Property & Observation that establishes it \\
+\midrule
+L0 & Assisted automation & AI raises the productivity of AI R\&D while people choose problems, approve changes and audit results & Measured uplift on R\&D work with people in the loop \\
+L1 & Self-improvement & A system produces a successor of itself that performs better & $u(I_0(s_0,B)) > u(s_0)$ on tasks held out from selection, in independent runs \\
+L2 & Improver gain & The mechanism of improvement becomes more effective & $D(k) > \delta$ for some $k \ge 1$, from the same start and budget \\
+L3 & Sustained RSI & Recursive improvement persists across generations & $g_k > 0$ for every $k \le K$ under a controlled budget \\
+L4 & Accelerated RSI & The capacity to improve grows at a rising rate & $g_{k+1} > g_k$ over the horizon, on the declared scale \\
+L5 & Supercritical regime & Feedback exceeds a critical value within a specified dynamic model & An estimated feedback parameter above the model's threshold, such as $r>1$ in \cref{eq:regimes} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Four remarks fix how the ladder is used. First, the levels are a taxonomy and are not proved to be nested: a growth model can be fitted, and a claim at L5 made, without any contrast between improvers, and an audit of 90 self-described RSI studies found that a better product (L1) is routinely reported as a better improver (L2) \citep{chen2026audit}. Second, the ladder refines the ladder of claims in that audit, whose rungs are product, accumulation, repeatability, improver gain and compounding. Product is L1, improver gain is L2, and compounding is split here into persistence (L3), acceleration (L4) and a model-based regime (L5), because the evidence bears on the three differently. Third, acceleration depends on the scale of $u$. A score bounded at 100\% must show shrinking increments near the ceiling whatever the underlying capability does, so a claim at L3 or L4 has to name its scale, and a latent scale such as a task horizon is preferable to raw accuracy. Fourth, four descriptors are reported beside the level and are not part of it: the degree of autonomy, the compute consumed, the object that the loop modifies, and the independence of the evaluator. The intelligence explosion of the earlier literature is L5 sustained across the whole of AI R\&D; it is not a further level.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \tikzset{rung/.style={blk, text width=6.9cm, align=left, anchor=west, inner sep=4.5pt},
+           hyp/.style={fill=boxline, text=white, rounded corners=2pt, font=\sffamily\scriptsize\bfseries, inner sep=2.2pt},
+           stat/.style={font=\sffamily\scriptsize, align=left, anchor=west, text width=5.3cm, inner sep=1pt},
+           sfull/.style={draw=boxline, fill=boxline, minimum size=6.5pt, inner sep=0pt},
+           spart/.style={draw=boxline, fill=boxfill, minimum size=6.5pt, inner sep=0pt, path picture={\fill[boxline] (path picture bounding box.south west) rectangle (path picture bounding box.north);}},
+           snone/.style={draw=boxline, fill=white, minimum size=6.5pt, inner sep=0pt}}
+  \node[rung] (L0) at (0.0,0.00) {\textbf{L0\enspace Assisted automation}\\[1pt]{\scriptsize AI speeds up R\&D; people choose, approve and audit}};
+  \node[rung] (L1) at (0.5,1.08) {\textbf{L1\enspace Self-improvement}\\[1pt]{\scriptsize a successor scores higher on held-out tasks}};
+  \node[rung] (L2) at (1.0,2.16) {\textbf{L2\enspace Improver gain}\\[1pt]{\scriptsize $D(k) > \delta$ from the same start and budget}};
+  \node[rung] (L3) at (1.5,3.24) {\textbf{L3\enspace Sustained RSI}\\[1pt]{\scriptsize $g_k > 0$ in every generation up to $K$}};
+  \node[rung] (L4) at (2.0,4.32) {\textbf{L4\enspace Accelerated RSI}\\[1pt]{\scriptsize $g_{k+1} > g_k$ on a declared scale}};
+  \node[rung] (L5) at (2.5,5.40) {\textbf{L5\enspace Supercritical regime}\\[1pt]{\scriptsize feedback above threshold in a specified model}};
+  \foreach \l/\h in {L2/H1, L3/H2, L5/H3} { \node[hyp, anchor=east] at ($(\l.west)+(-0.12,0)$) {\h}; }
+  \foreach \l/\s/\t in {
+     L0/spart/{Observed inside laboratories; one external estimate near $2\times$, one trial with a slowdown},
+     L1/sfull/{Demonstrated repeatedly on tasks held out from selection},
+     L2/spart/{Shown in same-start contrasts in three systems; not consistent across models; sensitive to controls},
+     L3/spart/{One unreplicated report over 20 rounds; loops through the weights show shrinking gains},
+     L4/snone/{No study reports increments that grow},
+     L5/snone/{Undetermined: estimates of $r$ on both sides of 1}} {
+    \node[\s] (m\l) at (10.55,0 |- \l) {};
+    \node[stat] at ($(m\l.east)+(0.15,0)$) {\t};
+    \draw[softgrey, line width=0.4pt, dash pattern=on 1.5pt off 1.5pt] (\l.east) -- (m\l.west);
+  }
+  \node[sfull] (k1) at (0.15,-1.05) {}; \node[lab, anchor=west] at ($(k1.east)+(0.08,0)$) {demonstrated};
+  \node[spart] (k2) at (3.0,-1.05) {}; \node[lab, anchor=west] at ($(k2.east)+(0.08,0)$) {observed in part or under dispute};
+  \node[snone] (k3) at (8.3,-1.05) {}; \node[lab, anchor=west] at ($(k3.east)+(0.08,0)$) {not established};
+\end{tikzpicture}
+\caption{The maturity ladder and where the evidence reviewed here stands on it. Each step gives the level and its test (\cref{tab:ladder}); the right-hand column summarizes \cref{sec:synthesis}. H1, H2 and H3 mark the levels at which the three hypotheses of \cref{sec:hypotheses} are decided. The status of each level is a reading of the evidence by level and stratum; it does not come from a count of studies.}
+\label{fig:ladder}
+\end{figure}
+
+\subsection{Three hypotheses}
+\label{sec:hypotheses}
+
+The question whether RSI is viable divides into three hypotheses that can be true or false independently, so that the answer does not hang on one definition.
+\begin{description}[leftmargin=2.4em, labelwidth=1.9em, labelsep=0.5em, itemsep=1pt]
+  \item[H1] Systems based on LLMs can improve their own mechanisms of improvement (L2).
+  \item[H2] Such improvement can persist over successive generations under a controlled budget (L3).
+  \item[H3] Such improvement can produce a regime of supercritical growth (L5).
+\end{description}
+L4 is the observable signature that separates H2 from H3 on a given scale. Evidence for H1 is not evidence for H2, and neither bears on H3 without a model that links per-generation gains to the dynamics of research inputs.
+
+\subsection{Anatomy of the loop}
+
+\Cref{fig:loop} shows the parts that any self-improvement loop contains and the places where the seven axes of this review bear on it. Two loops should be kept apart. In the \emph{inner} loop an improver edits a scaffold (prompts, tools, agent code, memory) around a foundation model whose weights do not change. In the \emph{outer} loop the weights themselves are retrained, which brings in data, compute and a training procedure. The recursion that defines RSI is the dashed link: the improved system must itself become the improver.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % core loop
+  \node[blk, text width=3.3cm] (imp) at (2.3,4.9) {\textbf{Improver}\\[1pt] {\scriptsize meta-agent, search or training procedure}};
+  \node[blk, minimum width=5.2cm, minimum height=2.9cm] (sys) at (8.6,4.75) {};
+  \node[font=\sffamily\footnotesize\bfseries] at (8.6,5.87) {System being improved};
+  \node[res, minimum width=4.6cm] (scaf) at (8.6,5.08) {\scriptsize scaffold: prompts, tools, agent code};
+  \node[res, minimum width=4.6cm] (wts) at (8.6,4.02) {\scriptsize foundation-model weights};
+  \node[blk, text width=3.4cm] (eval) at (8.6,1.2) {\textbf{Evaluator}\\[1pt] {\scriptsize benchmark, tests or judge}};
+  \node[blk, text width=3.3cm] (sel) at (2.3,1.2) {\textbf{Selection and archive}\\[1pt] {\scriptsize keep, discard, branch}};
+  % outside inputs
+  \node[res, text width=2.6cm] (data) at (14.4,5.65) {\textbf{Data}\\[1pt] {\scriptsize real and synthetic}};
+  \node[res, text width=2.6cm] (comp) at (14.4,3.3) {\textbf{Compute}\\[1pt] {\scriptsize experiments, training}};
+  \node[res, text width=2.6cm] (hum) at (14.4,1.2) {\textbf{People}\\[1pt] {\scriptsize set tasks, tests, budgets}};
+  % loop arrows
+  \draw[flow] (imp.east) -- node[lab, above=1pt] {proposes\\changes} (sys.west |- imp.east);
+  \draw[flow] (sys.south) -- node[lab, right=2pt] {candidates} (eval.north);
+  \draw[flow] (eval.west) -- node[lab, above=1pt] {scores} (sel.east);
+  \draw[flow] (sel.north) -- node[lab, right=2pt] {survivors seed\\the next step} (imp.south);
+  \draw[rec] (sys.north) .. controls +(0,1.35) and +(0,1.35) .. node[lab, above=2pt, text=black] {recursion: the improved system becomes the improver} (imp.north);
+  % outside arrows
+  \draw[flow] (data.west) -- ($(sys.east)+(0,-0.55)$);
+  \draw[flow] ($(comp.west)+(0,0.12)$) -- ($(sys.east)+(0,-1.05)$);
+  \draw[flow] ($(comp.west)+(0,-0.2)$) -- ($(eval.north east)+(-0.1,0)$);
+  \draw[flow] (hum.west) -- node[lab, above=1pt] {define} (eval.east);
+  % axis markers
+  \node[axmark] at ($(imp.east)!0.5!(sys.west |- imp.east)+(0,-0.33)$) {1};
+  \node[axmark] at ($(imp.north west)+(0.05,-0.05)$) {2};
+  \node[axmark] at ($(data.west)!0.5!($(sys.east)+(0,-0.55)$)+(0.12,-0.36)$) {3};
+  \node[axmark] at ($(eval.west)!0.5!(sel.east)+(0,-0.33)$) {4};
+  \node[axmark] at ($(wts.west)+(0.02,0)$) {5};
+  \node[axmark] at ($(sel.north west)+(0.05,-0.05)$) {6};
+  \node[axmark] at ($(comp.north west)+(0.05,-0.05)$) {7};
+  % legend
+  \foreach \i/\t/\x/\y in {1/Self-modifying systems/0.55/-0.45, 2/AI R\&D capability/4.75/-0.45, 3/Data and weight loops/8.6/-0.45, 4/Verification/12.75/-0.45,
+                           5/Known limits of LLMs/0.55/-1.05, 6/Formal limits/4.75/-1.05, 7/Economics of feedback/8.6/-1.05} {
+    \node[axmark] (m\i) at (\x,\y) {\i};
+    \node[anchor=west, font=\sffamily\scriptsize, inner sep=2pt] at ($(m\i.east)+(0.05,0)$) {\t};
+  }
+\end{tikzpicture}
+\caption{Anatomy of a self-improvement loop and the places where each evidence axis bears on it. An improver proposes changes to a system, shown here as a scaffold around the weights of a foundation model; an evaluator scores the candidates; selection keeps the survivors, which seed the next step. The loop is recursive only if the improved system takes over as improver (dashed). Data, compute and people enter from outside. Numbered markers locate the seven axes of the review. In the scaffold-level systems of \cref{tab:axis1} the weights stay frozen and people supply the evaluator and the budget.}
+\label{fig:loop}
+\end{figure}
+
+\subsection{Four conditions on a claim}
+\label{sec:conditions}
+
+The first version stated four conditions as necessary for a single notion of full RSI. Two of them were wrong as stated, and the other two were stated too broadly. They are restated here as conditions on a \emph{claim} at a given level: what has to hold for an observation to count as evidence at that level. They are assembled from results in the literature and are not theorems of ours. Several sources use the same letters for different quantities; we keep their symbols and add subscripts where they would collide.
+
+\begin{condition}[Identified improver gain; levels L2 to L4]
+\label{cond:improver}
+The gain $D(k)$ of \cref{eq:D} is measured by applying an earlier and a later improver to the same starting artefacts under the same budget, with successors scored by the evaluator $u$.
+\end{condition}
+
+The comparison cannot be read off a single run of the loop. When the improver is a deterministic function of the system state, the record of one run is equally consistent with an improver that has no effect, so the contrast between improvers is not identified \citep[Proposition~3]{chen2026audit}. Three quantities in the literature approximate $D$. The improvement@$k$ metric of \citet{zhang2026hyperagents}, defined there in words, is in our notation the test-score gain from the starting agent to the best agent, chosen by validation score, that a given agent-generation algorithm produces within $k$ iterations. \citet{surina2026waiting} define the edit gain of editor $A$ on target $B$ and the advantage of editor $A$ over editor $C$ on that target,
+\begin{equation}
+  g(B;A) \;=\; r\big(B^{[A]}\big) - r(B),
+  \qquad
+  e(B;A,C) \;=\; g(B;A) - g(B;C),
+  \label{eq:editor}
+\end{equation}
+where $r$ is mean reward on validation tasks and $B^{[A]}$ is $B$ after an edit by $A$; with $C$ the initial editor and the targets fixed, the mean of $e$ over targets estimates $D$, up to the difference between validation reward and a held-out evaluator. The clade-metaproductivity of \citet{wang2025hgm} scores an agent $a$ in a search tree $\mathcal{T}$ by the utility of the best agent that its descendants eventually yield,
+\begin{equation}
+  \begin{gathered}
+  \mathrm{CMP}_{\pi}(\mathcal{T}, a) \;=\; \E_{\mathcal{T}_B \sim p_{\pi}(\cdot \mid \mathcal{T}, a)}\Big[\, U\big(\operatorname*{arg\,max}_{a' \in C(\mathcal{T}_B, a)} \mathrm{Score}_{\pi}(a')\big) \Big],\\[4pt]
+  \widehat{\mathrm{CMP}}(a) \;=\; \frac{n^{C}_{\mathrm{success}}(a)}{n^{C}_{\mathrm{success}}(a) + n^{C}_{\mathrm{failure}}(a)},
+  \end{gathered}
+  \label{eq:cmp}
+\end{equation}
+where $C(\mathcal{T}_B, a)$ is the clade of $a$ in the final archive $\mathcal{T}_B$ and the estimator pools passed and failed tests over that clade. Under idealized assumptions a true CMP oracle suffices to implement a G\"odel machine in the coding-agent setting \citep[Theorem~1]{wang2025hgm}.
+
+\begin{condition}[Verification independent of selection; levels L1 to L4]
+\label{cond:verify}
+The gain is measured on tasks held out from selection and graded independently of the loop's own judge, and it is tested against its own sampling distribution.
+\end{condition}
+
+Selection on a noisy evaluator manufactures gains. Consider a loop that scores an initial system and $N$ proposals on a fixed development set and accepts a proposal whenever its development score beats the incumbent's. If no proposal is truly better, development errors are independent with a continuous distribution and variance $\sigma_{\mathrm{dev}}^2$, and the audit error has zero mean given the system, then \citep[Proposition~1]{chen2026audit}
+\begin{equation}
+  \begin{gathered}
+  \E[\text{accepted proposals}] = \sum_{i=2}^{N+1} \frac{1}{i},
+  \qquad
+  \E[\text{audited gain}] = 0,\\
+  \E[\text{reported gain}] = \sigma_{\mathrm{dev}}\, m_{N+1} \quad \text{(Gaussian errors)},
+  \end{gathered}
+  \label{eq:null}
+\end{equation}
+where $m_n$ is the expected maximum of $n$ standard normal draws. A loop that improves nothing therefore reports $1.98\,\sigma_{\mathrm{dev}}$ after 25 proposals and $3.24\,\sigma_{\mathrm{dev}}$ after 1{,}000 (our evaluation of \cref{eq:null}; \cref{fig:gap}a).
+
+\Cref{eq:null} is a diagnostic of bias in the \emph{development} score. It is not a threshold that an \emph{audited} gain has to exceed, as the first version of this paper wrongly required: under the same null the expected audited gain is zero, so an audited gain smaller than $\sigma_{\mathrm{dev}}\,m_{N+1}$ can be real and significant. The audited gain is tested against its own null. One admissible analysis takes the paired differences $d_{rj}$ between the two arms on held-out task $j$ in independent run $r$, with $R$ runs and $m$ tasks, and treats runs as the unit of replication:
+\begin{equation}
+  \hat{D} = \frac{1}{R}\sum_{r=1}^{R} \bar{d}_{r},
+  \qquad
+  \bar{d}_{r} = \frac{1}{m}\sum_{j=1}^{m} d_{rj},
+  \qquad
+  \mathrm{se}\big(\hat{D}\big) = \Big[\frac{1}{R(R-1)}\sum_{r=1}^{R}\big(\bar{d}_{r}-\hat{D}\big)^{2}\Big]^{1/2},
+  \label{eq:test}
+\end{equation}
+rejecting $D \le \delta$ when $(\hat{D}-\delta)/\mathrm{se}(\hat{D})$ exceeds the $t_{R-1}$ quantile. Three cautions apply. Descendants of one search are not independent replicates. The margin $\delta$ is declared in advance. And a difference that is not significant does not establish equivalence, which needs a margin and a test of its own. Independence of the grader matters for a separate reason. If the development error of a candidate $c$ is $e(c) = b(c) + \varepsilon(c)$ and the audit error is $\alpha(c) = \lambda_{a}\, b(c) + \xi(c)$ with $\E[\xi \mid S] = 0$, the audited gain overstates the true gain by exactly $\lambda_{a}\,\E[b(S_{\mathrm{final}}) - b(s_0)]$ \citep[Proposition~2]{chen2026audit}: an auditor that shares the development judge's bias inherits the inflation.
+
+\begin{condition}[A substrate that is stable under the loop's own update mechanism; level L3]
+\label{cond:substrate}
+Repeating the update that the loop applies does not erode the artefact. What this requires depends on what the recursion passes through.
+\end{condition}
+
+The first version required a signal from outside the loop at every generation. That is the requirement of one mechanism, training each generation only on the outputs of the previous one, and it does not extend to the others (\cref{tab:mechanisms}). Two results fix the reference points for that mechanism. In the Gaussian model of \citet{shumailov2024collapse}, generation $n$ fits a Gaussian $\mathcal{N}(\mu_n, \Sigma_n)$ by unbiased estimators to a fixed-size sample drawn from the fit of generation $n-1$, starting from data distributed as $\mathcal{D}_0$. Then
+\begin{equation}
+  \Sigma_n \longrightarrow 0 \;\;\text{almost surely}
+  \qquad\text{and}\qquad
+  \E\big[W_2^2\big(\mathcal{N}(\mu_n, \Sigma_n),\, \mathcal{D}_0\big)\big] \longrightarrow \infty
+  \qquad (n \to \infty),
+  \label{eq:collapse}
+\end{equation}
+with $W_2$ the Wasserstein-2 distance \citep[Theorem~3.1]{shumailov2024collapse}. For ridgeless linear regression in dimension $d$ with $T \ge d+2$ Gaussian samples added per iteration and label-noise variance $\sigma_{\varepsilon}^2$, the test error after $n$ model-fitting iterations is \citep[Theorem~2 and Eq.~4]{gerstgrasser2024accumulate}
+\begin{equation}
+  E^{\mathrm{replace}}_{\mathrm{test}}(n) = \frac{\sigma_{\varepsilon}^{2}\, d}{T-d-1}\; n,
+  \qquad
+  E^{\mathrm{accumulate}}_{\mathrm{test}}(n) = \frac{\sigma_{\varepsilon}^{2}\, d}{T-d-1} \sum_{i=1}^{n} \frac{1}{i^{2}} \;\le\; \frac{\sigma_{\varepsilon}^{2}\, d}{T-d-1}\cdot\frac{\pi^{2}}{6},
+  \label{eq:accumulate}
+\end{equation}
+depending on whether each iteration's data replace the previous data or accumulate with them. Accumulation caps the error at $\pi^2/6 \approx 1.64$ times that of the first iteration. Both results hold under their assumptions of estimation and recursive sampling; neither is a statement about loops that leave the weights untouched, about self-play against an executable verifier, or about search over programs.
+
+\begin{table}[t]
+\centering
+\caption{\Cref{cond:substrate} by update mechanism: what the recursion passes through, the results that govern it, and what they imply. Sources and numbers are in \cref{sec:axis1,sec:axis3}.}
+\label{tab:mechanisms}
+\small
+\begin{tabular}{@{}L{4.0cm}L{6.0cm}L{5.2cm}@{}}
+\toprule
+Update mechanism & Governing results in the corpus & Implication for stability \\
+\midrule
+Weights frozen; scaffold, prompt or memory edited & None of the collapse results applies; limits are those of the base model and of verification \citep{zelikman2024stop,surina2026waiting} & No data pass through the loop; stability is a question of regressions (\cref{sec:axis1}) \\
+Weights retrained only on the previous generation's outputs & \Cref{eq:collapse}; error linear in the number of iterations (\cref{eq:accumulate}); error can grow exponentially \citep{fu2025selfverification} & Degrades \\
+Outputs accumulated with the original real data & \Cref{eq:accumulate}; \citep{kazdan2024collapse} & Error bounded; no gain shown \\
+Outputs filtered by a verifier before retraining & Error bounded for any number of generations given enough filtered candidates \citep{fu2025selfverification}; in one round, a transition set by generator error and verifier strength \citep{feng2024beyond}; convergence to the verifier's own knowledge \citep{yi2025escaping} & Bounded, and can improve up to a ceiling set by the verifier; the verifier is the outside signal \\
+Self-play or reinforcement learning against rules, an executor or ground-truth answers & \citep{silver2017alphazero,zhao2025azr,haluptzok2022selfteach,zelikman2022star} & Improves while the verifier stays correct and informative \\
+Search over algorithms scored by execution & \citep{real2020automlzero,novikov2025alphaevolve} & Bounded by the evaluator that people write \\
+Any sequential update of weights & Loss of plasticity and forgetting \citep{dohare2024plasticity,kirkpatrick2017ewc,luo2023forgetting,oncel2026ticp} & A cost per update, untested at frontier scale \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{condition}[Supercritical returns; level L5 only]
+\label{cond:returns}
+Within a specified dynamic model of research inputs and outputs, the estimated feedback exceeds the model's critical value.
+\end{condition}
+
+The standard model is the law of motion for ideas used throughout this literature,
+\begin{equation}
+  \frac{1}{A(t)}\frac{\dd A(t)}{\dd t} \;=\; \theta\, A(t)^{-\beta}\, E(t)^{\lambda},
+  \label{eq:law}
+\end{equation}
+where $A$ is the level of software, $E$ research effort, $\lambda$ the returns to effort at a point in time and $\beta$ the rate at which ideas get harder to find; the returns parameter is $r = \lambda/\beta$ \citep{besiroglu2024returns}. If AI supplies the research effort on a fixed stock of compute $c$, then $E = cA$ and \cref{eq:law} becomes $\dot{A} = \theta c^{\lambda} A^{1-\gamma}$ with $\gamma = \beta-\lambda$. Integrating from $A(0)=A_0$,
+\begin{equation}
+  A(t) =
+  \begin{cases}
+    \big[A_0^{\,\gamma} + \gamma\,\theta c^{\lambda}\, t\big]^{1/\gamma}, & \gamma \neq 0,\\[3pt]
+    A_0 \exp(\theta c^{\lambda} t), & \gamma = 0.
+  \end{cases}
+  \label{eq:regimes}
+\end{equation}
+The model has two thresholds, not one (\cref{fig:returns}a). For $\gamma<0$, that is $r>1$, the solution diverges at the finite time $t^{*} = A_0^{\,\gamma}/(|\gamma|\,\theta c^{\lambda})$ and the growth rate $\dot{A}/A$ rises. At $\gamma=0$ growth is exponential. For $0<\gamma<1$ growth is polynomial of degree $1/\gamma>1$: the growth rate falls, yet the increment $\dot{A}$ rises without bound. At $\gamma=1$ growth is linear, and for $\gamma>1$ the increments shrink while the level still grows without limit. In terms of the ladder, the model assumes L3 for any positive $\theta$, places L4 on the linear scale at $\beta-\lambda<1$, and places L5 at $\lambda>\beta$. The condition $r>1$ is therefore a criterion for the supercritical regime and not for recursive self-improvement as such. Evidence that $r$ is below one argues against L5 and leaves L3 and L4 open. Three refinements bring the criterion closer to what can be measured.
+
+\emph{Compute share.} \citet{jones2026rsi} let the research input combine AI-augmented compute and human researchers, $R_t = F(Q_t K_t, L_t)$, and obtain for the growth rate $g_Q$ of capability
+\begin{equation}
+  \frac{\dd \ln g_{Q}}{\dd t} \;=\; \lambda\, g_{\kappa} + \big(\lambda\, s_{K} - \beta\big)\, g_{Q},
+  \label{eq:jones}
+\end{equation}
+where $s_K$ is the compute elasticity of the research input and $g_\kappa$ the growth of actual inputs. Growth is explosive when $\lambda s_K > \beta$. When progress is uneven across research tasks, the long-run condition becomes $\lambda \vartheta > \beta$, with $\vartheta$ (their $\theta$) the productivity exponent of the weakest-link task.
+
+\emph{Substitution between compute and cognitive labour.} \citet{whitfill2025compute} write $\dot{A} = \theta A^{\phi} F(K_{\mathrm{res}}, L)^{\lambda}$ with $F$ a CES aggregate of research compute and effective labour with elasticity of substitution $\sigma_{KL}$. If $\sigma_{KL} > 1$ a software-only explosion requires $\phi + \lambda > 1$, which is $r>1$ with $\phi = 1-\beta$. If $\sigma_{KL} < 1$ compute is a binding bottleneck and an explosion requires $\phi > 1$.
+
+\emph{A chain of measurable elasticities.} \citet{cunningham2026economics} express self-sustaining acceleration as a product around the loop,
+\begin{equation}
+  \rho \cdot \varepsilon_{R,C} \cdot \varepsilon_{C,A} \;>\; 1,
+  \label{eq:chain}
+\end{equation}
+where $\rho$ stands for their first factor, the return of algorithmic efficiency to research effort, $\varepsilon_{R,C}$ is the elasticity of research effort to capabilities and $\varepsilon_{C,A}$ that of capabilities to algorithmic efficiency. A fourth formulation, by \citet{burtsev2026criticality}, defines a recursive reproduction number $\mathcal{R}_{AI} = \chi a / \sigma_{h}$, the ratio of realized recursive gain (closure $\chi$ times gain $a$) to the hardening of the research frontier $\sigma_h$, with amplification when $\mathcal{R}_{AI} > 1$.
+
+\Cref{tab:conditions} summarizes the four conditions, the levels to which each applies and the evidence axes that inform it.
+
+\begin{table}[t]
+\centering
+\caption{The four conditions on a claim, the levels to which each applies, and the axes of evidence that inform it.}
+\label{tab:conditions}
+\small
+\begin{tabular}{@{}L{0.5cm}L{3.2cm}L{1.6cm}L{5.5cm}L{2.2cm}L{1.3cm}@{}}
+\toprule
+ & Condition & Levels & Formal core & Main sources & Axes \\
+\midrule
+1 & Identified improver gain & L2--L4 & $D(k)$ from the same start and budget (\cref{eq:D}); not identified from one run & \citep{chen2026audit,surina2026waiting,wang2025hgm} & 1 \\
+2 & Verification independent of selection & L1--L4 & Held-out, independently graded tasks; audited gain tested against its own null (\cref{eq:test}); \cref{eq:null} as a diagnostic of selection bias & \citep{chen2026audit} & 4, 5 \\
+3 & Stable substrate & L3 & By mechanism (\cref{tab:mechanisms}): replacement degrades, accumulation and verification bound the error, an executable verifier allows gain & \citep{shumailov2024collapse,gerstgrasser2024accumulate,fu2025selfverification} & 1, 3 \\
+4 & Supercritical returns & L5 & $\lambda>\beta$ in \cref{eq:regimes}; with a compute share, $\lambda s_K > \beta$ (\cref{eq:jones}) & \citep{besiroglu2024returns,jones2026rsi,whitfill2025compute,cunningham2026economics} & 6, 7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Metrics for reporting}
+\label{sec:metrics}
+
+The ladder says what has to be observed; \cref{tab:metrics} says what has to be reported for an observation to be placed on it. The nine metrics were proposed in the external review. The definitions are ours and use only the quantities introduced above. No study in the corpus reports all nine, and \cref{sec:gaps} returns to the ones that are missing most often.
+
+\begin{table}[t]
+\centering
+\caption{Nine metrics for reporting a self-improvement experiment. $C_k$ is the resource cost (tokens, compute, time) of an edit by $I_k$ plus the amortized cost of producing $I_k$; $\Delta_{\mathrm{dev}}$ and $\Delta_{\mathrm{audit}}$ are the gains on the tasks used for selection and on independent tasks.}
+\label{tab:metrics}
+\small
+\begin{tabular}{@{}L{3.6cm}L{8.6cm}L{3.0cm}@{}}
+\toprule
+Metric & Operational definition & Informs \\
+\midrule
+Improver gain & $D(k)$ of \cref{eq:D}, as a paired mean difference with its interval (\cref{eq:test}) & L2 \\
+Cumulative improvement & $u(s_K)-u(s_0)$ on the audited evaluator after $K$ generations of the whole loop, with the value at each generation & L1, L3 \\
+Recursive acceleration & $g_{k+1}-g_k$ on the declared scale, with a test of trend fixed in advance & L4 \\
+Generalization gap & $\Delta_{\mathrm{dev}}-\Delta_{\mathrm{audit}}$ & \Cref{cond:verify} \\
+Compute-normalized gain & $D(k)/C_k$, and the cost per edit on its own & L2 to L5 \\
+Human intervention rate & Human decisions per generation: choice of problem, selection of runs, repairs, approvals & Autonomy; L0 against L1 \\
+Cross-domain transfer & $D(k)$ on a domain not used to evolve $I_k$ & L2 \\
+Capability retention & Share of items solved by $s_{k-1}$ that $s_k$ still solves & L3 \\
+Independent replication rate & Share of the claims reproduced by a group other than the authors & Every level \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Relation to earlier frameworks}
+\label{sec:related}
+
+Each element of this frame has a source, and the contribution is the assembly and the tests, not a new theorem (\cref{tab:related}). The distinction between a better product and a better improver, the null loop and the non-identification result are from \citet{chen2026audit}, who audit the evaluation evidence of 90 studies. The editor-swap design that measures $D(k)$ directly is from \citet{surina2026waiting}, and the separation of gains from regressions is from \citet{li2026errorbooks}. The growth thresholds are those of the economics literature \citep{besiroglu2024returns,jones2026rsi,cunningham2026economics}. What a reader does not obtain from those sources separately is, first, a single ladder on which persistence, acceleration and the supercritical regime are distinct levels with distinct tests; second, the mapping of the growth model onto that ladder, which shows that estimates of $r$ speak to L5 alone (\cref{eq:regimes}); third, a substrate condition that depends on the update mechanism (\cref{tab:mechanisms}); and fourth, the placement of every study of the corpus on a stratum of proximity to an improver contrast (\cref{sec:methods}), which keeps direct evidence on H1 apart from context. We make these claims of novelty to the best of our knowledge of a literature that was searched as \cref{sec:methods} describes, and no further.
+
+\begin{table}[t]
+\centering
+\caption{What earlier frameworks provide and what is added here.}
+\label{tab:related}
+\small
+\begin{tabular}{@{}L{3.5cm}L{5.9cm}L{5.8cm}@{}}
+\toprule
+Source & Provides & Does not provide \\
+\midrule
+Audit of RSI claims \citep{chen2026audit} & Ladder of claims from product to compounding; null loop; non-identification from one run; audit of 90 studies & Separate tests for persistence, acceleration and a supercritical regime; substrate and growth conditions \\
+Hyperagents \citep{zhang2026hyperagents} & A system whose meta-level is editable; the improvement@$k$ metric; one transfer contrast & A matched-control design; criteria beyond one contrast \\
+Editor swap \citep{surina2026waiting} & A design that estimates improver gain on shared targets; a trajectory criterion & Levels above improver gain; loops through weights \\
+Two-ledger audit \citep{li2026errorbooks} & Gains and regressions measured separately; a repair method & Persistence beyond three meta-generations \\
+Growth models \citep{besiroglu2024returns,jones2026rsi,cunningham2026economics} & Thresholds for explosive growth and their calibration & A link from per-generation contrasts to the model's parameters \\
+This paper & One ladder with a test per level; growth thresholds mapped to levels; a mechanism-dependent substrate condition; nine reporting metrics; an evidence map by stratum & New experiments; independent human verification of the extraction (\cref{sec:limits}) \\
+\bottomrule
+\end{tabular}
+\end{table}

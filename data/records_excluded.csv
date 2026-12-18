@@ -1,0 +1,22 @@
+round,record,stage,reason,identifier
+1,"Aghion, Jones and Jones (2017), Artificial Intelligence and Economic Growth, NBER Working Paper 23928",excluded after opening,only the abstract was accessible,doi:10.3386/w23928
+1,"Nordhaus (2015), Are We Approaching an Economic Singularity?, NBER Working Paper 21547",excluded after opening,only the abstract was accessible,doi:10.3386/w21547
+1,"Zhou et al. (2026), From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement",excluded after opening,"secondary source, used to locate studies",arXiv:2610.14625
+1,"Kucinskas, Merrill and Rosenberg (2026), How Close Is Recursive Self-Improvement? A Review of the Evidence",excluded after opening,"secondary source, used to locate studies",https://forecastingresearch.org/research/recursive-self-improvement
+1,"Josephson (2025), How fast can algorithms advance capabilities?",excluded after opening,"secondary source, used to locate studies",https://epoch.ai/gradient-updates/how-fast-can-algorithms-advance-capabilities
+1,"Chollet (2017), essay","screened out, not read in full",essay without data or a formal model,
+1,"Narayanan and Kapoor (2025), essay","screened out, not read in full",essay without data or a formal model,
+1,"AI 2027 (2025), scenario","screened out, not read in full",narrative scenario,
+2,"Search-log record 11: Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation",excluded after reading,secondary source (survey of embodied systems),https://papervantage.com/papers/29538
+2,"Search-log record 25: When, Where, and How Experience Becomes Structure: Mechanisms for Recursive Self-Improvement in LLM Agents",excluded after reading,secondary source (survey),https://www.alphaxiv.org/abs/2611.recursive-self-improvement-llm-agents.pdf#page=24
+2,Search-log record 65: CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,excluded after reading,"benchmark of computational reproducibility, not specific to AI R&D",https://arxiv.org/abs/2409.11363
+2,Search-log record 94: Growing Recursive Self-Improvers,excluded after reading,conceptual proposal without results,https://www.iiim.is/wp/wp-content/uploads/2014/05/AGI16_growing_recursive_self-improvers.pdf#page=1
+2,Search-log record 86: Investigating reward tampering in language models \ Anthropic,same study as one included,"web page of the study by Denison et al. (arXiv:2406.10162), already in the corpus",https://www.anthropic.com/research/reward-tampering
+2,Search-log record 43: Published as a conference paper at ICLR 2026,not retrieved,the page could not be fetched in two attempts,https://openreview.net/pdf?id=EEc4Pn2GSa#page=1
+2,Search-log record 12: Recursive self-improvement / FDE field guide,excluded on sight by the second audit,guide,https://study.subhadipmitra.com/downloads/rsi_fde_field_guide
+2,Search-log record 13: A Survey on AI for AI: When the Improver Becomes the Improvee,excluded on sight by the second audit,secondary review,https://www.preprints.org/manuscript/202609.0591/v1
+2,Search-log record 75: How Close Is Recursive Self-Improvement? A Review of the Evidence – Forecasting Research Institute,excluded on sight by the second audit,"secondary review, already used in round 1 to locate studies",https://forecastingresearch.org/research/recursive-self-improvement
+2,Search-log record 35: OpenAI quietly changed the name of one of its teams as RSI concerns mount,excluded on sight by the second audit,news,https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12
+2,Search-log record 74: AI Bubble Or Boom? Why The Answer May Lie In Token Economics.,excluded on sight by the second audit,news,https://www.investors.com/news/technology/ai-stocks-artificial-intelligence-tokens-ai-bubble-boom/
+2,Search-log record 76: AI feedback loops and the conditions for explosive growth / CEPR,excluded on sight by the second audit,commentary,https://cepr.org/voxeu/columns/ai-feedback-loops-and-conditions-explosive-growth
+2,Search-log record 66: ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences / Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2,excluded on sight by the second audit,outside AI R&D,https://doi.org/10.1145/3770855.3819003

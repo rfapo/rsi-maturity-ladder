@@ -1,0 +1,22 @@
+# third-party papers: rebuilt with `make corpus`, never committed
+corpus/
+
+# build artefacts
+build/
+.verify/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# LaTeX intermediates
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/main.pdf
+
+# macOS
+.DS_Store

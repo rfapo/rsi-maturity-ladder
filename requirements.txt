@@ -1,0 +1,4 @@
+# The retrieval agent and the test suite use only the Python 3.10+ standard
+# library. External (non-Python) requirement: pdftotext from poppler, for
+# text extraction (`brew install poppler` / `apt install poppler-utils`).
+pytest>=8

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "11",
+  "triage": "P",
+  "title": "Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation",
+  "url": "https://papervantage.com/papers/29538"
+ },
+ {
+  "id": "12",
+  "triage": "X",
+  "title": "Recursive self-improvement / FDE field guide",
+  "url": "https://study.subhadipmitra.com/downloads/rsi_fde_field_guide"
+ },
+ {
+  "id": "13",
+  "triage": "X",
+  "title": "A Survey on AI for AI: When the Improver Becomes the Improvee",
+  "url": "https://www.preprints.org/manuscript/202609.0591/v1"
+ },
+ {
+  "id": "14",
+  "triage": "P",
+  "title": "Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems",
+  "url": "https://pith.science/paper/2610.16491"
+ },
+ {
+  "id": "15",
+  "triage": "O12",
+  "title": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",
+  "url": "https://arxiv.org/abs/2610.27610"
+ },
+ {
+  "id": "16",
+  "triage": "D24",
+  "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+  "url": "https://borowiecki.dev/pdf/2612.16674#page=1"
+ },
+ {
+  "id": "21",
+  "triage": "O66",
+  "title": "Recursive self-improvement of AI research agents",
+  "url": "https://arxiv.org/abs/2609.26457"
+ },
+ {
+  "id": "22",
+  "triage": "P",
+  "title": "RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training",
+  "url": "https://arxiv.org/abs/2610.32026"
+ },
+ {
+  "id": "23",
+  "triage": "P",
+  "title": "Meta$^n$: Recursive Self-Improvement through Emergent Depth",
+  "url": "https://arxiv.org/abs/2608.24735"
+ },
+ {
+  "id": "24",
+  "triage": "P",
+  "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+  "url": "https://arxiv.org/abs/2612.16674"
+ },
+ {
+  "id": "25",
+  "triage": "P",
+  "title": "When, Where, and How Experience Becomes Structure: Mechanisms for Recursive Self-Improvement in LLM Agents",
+  "url": "https://www.alphaxiv.org/abs/2611.recursive-self-improvement-llm-agents.pdf#page=24"
+ },
+ {
+  "id": "26",
+  "triage": "D23",
+  "title": "Meta$^n$: Recursive Self-Improvement through Emergent Depth",
+  "url": "https://paperlayer.ai/abs/2608.24735v1"
+ },
+ {
+  "id": "31",
+  "triage": "D21",
+  "title": "Recursive self-improvement of AI research agents",
+  "url": "https://arxiv.org/abs/2609.26457"
+ },
+ {
+  "id": "32",
+  "triage": "O13",
+  "title": "The Economics of Recursive Self-Improvement",
+  "url": "https://arxiv.org/abs/2609.15802"
+ },
+ {
+  "id": "33",
+  "triage": "O30",
+  "title": "Recursive Self-Improvement and the Pace of AI Progress",
+  "url": "https://web.stanford.edu/~chadj/rsi.pdf#page=1"
+ },
+ {
+  "id": "34",
+  "triage": "P",
+  "title": "Waiting for G\u00f6del: Do Self-Improving Agents Improve at Improving?",
+  "url": "https://arxiv.org/abs/2612.06167"
+ },
+ {
+  "id": "35",
+  "triage": "X",
+  "title": "OpenAI quietly changed the name of one of its teams as RSI concerns mount",
+  "url": "https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12"
+ },
+ {
+  "id": "36",
+  "triage": "P",
+  "title": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+  "url": "https://arxiv.org/abs/2609.35561"
+ },
+ {
+  "id": "41",
+  "triage": "P",
+  "title": "Self-Boosting Large Language Models with Synthetic Preference Data",
+  "url": "https://arxiv.org/abs/2410.06961"
+ },
+ {
+  "id": "42",
+  "triage": "P",
+  "title": "When LLMs Modify Themselves: Convergence, Values, and Stopping in Iterative Self-Improvement",
+  "url": "https://arxiv.org/abs/2611.01304"
+ },
+ {
+  "id": "43",
+  "triage": "P",
+  "title": "Published as a conference paper at ICLR 2026",
+  "url": "https://openreview.net/pdf?id=EEc4Pn2GSa#page=1"
+ },
+ {
+  "id": "44",
+  "triage": "P",
+  "title": "Demystifying Mixed Outcomes of Self-Training:",
+  "url": "https://aclanthology.org/2026.findings-eacl.213.pdf#page=1"
+ },
+ {
+  "id": "45",
+  "triage": "P",
+  "title": "STaR-GATE: Teaching Language Models to Ask Clarifying Questions",
+  "url": "https://arxiv.org/abs/2403.19154"
+ },
+ {
+  "id": "46",
+  "triage": "P",
+  "title": "Recursive Introspection: Teaching LLM Agents How to Self-Improve",
+  "url": "https://openreview.net/pdf?id=g5wp1F3Dsr#page=5"
+ },
+ {
+  "id": "51",
+  "triage": "O33",
+  "title": "Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World",
+  "url": "https://arxiv.org/abs/2410.16713"
+ },
+ {
+  "id": "52",
+  "triage": "P",
+  "title": "Self-Verification Provably Prevents Model Collapse in Recursive Synthetic Training",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html"
+ },
+ {
+  "id": "53",
+  "triage": "O22",
+  "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+  "url": "https://arxiv.org/abs/2404.01413"
+ },
+ {
+  "id": "54",
+  "triage": "P",
+  "title": "Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification",
+  "url": "https://arxiv.org/abs/2406.07515"
+ },
+ {
+  "id": "55",
+  "triage": "P",
+  "title": "Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence",
+  "url": "https://arxiv.org/abs/2510.16657"
+ },
+ {
+  "id": "56",
+  "triage": "D53",
+  "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+  "url": "https://openreview.net/pdf/c24f30d84a2a8e887926826f0051dc4b6c0e3760.pdf#page=1"
+ },
+ {
+  "id": "61",
+  "triage": "O67",
+  "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "id": "62",
+  "triage": "P",
+  "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+  "url": "https://arxiv.org/abs/2612.03381"
+ },
+ {
+  "id": "63",
+  "triage": "O35",
+  "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies",
+  "url": "https://arxiv.org/abs/2607.27191"
+ },
+ {
+  "id": "64",
+  "triage": "D61",
+  "title": "PaperBench: Evaluating AI\u2019s Ability to Replicate AI Research",
+  "url": "https://cdn.openai.com/papers/22265bac-3191-44e5-b057-7aaacd8e90cd/paperbench.pdf#page=1"
+ },
+ {
+  "id": "65",
+  "triage": "P",
+  "title": "CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark",
+  "url": "https://arxiv.org/abs/2409.11363"
+ },
+ {
+  "id": "66",
+  "triage": "X",
+  "title": "ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences / Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+  "url": "https://doi.org/10.1145/3770855.3819003"
+ },
+ {
+  "id": "71",
+  "triage": "D32",
+  "title": "The Economics of Recursive Self-Improvement",
+  "url": "https://arxiv.org/abs/2609.15802"
+ },
+ {
+  "id": "72",
+  "triage": "D32",
+  "title": "The Economics of Recursive Self-Improvement - Stanford Digital Economy Lab",
+  "url": "https://digitaleconomy.stanford.edu/publication/the-economics-of-recursive-self-improvement/"
+ },
+ {
+  "id": "73",
+  "triage": "D33",
+  "title": "Recursive Self-Improvement and the Pace of AI Progress",
+  "url": "https://web.stanford.edu/~chadj/rsi.pdf#page=1"
+ },
+ {
+  "id": "74",
+  "triage": "X",
+  "title": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+  "url": "https://www.investors.com/news/technology/ai-stocks-artificial-intelligence-tokens-ai-bubble-boom/"
+ },
+ {
+  "id": "75",
+  "triage": "X",
+  "title": "How Close Is Recursive Self-Improvement? A Review of the Evidence \u2013 Forecasting Research Institute",
+  "url": "https://forecastingresearch.org/research/recursive-self-improvement"
+ },
+ {
+  "id": "76",
+  "triage": "X",
+  "title": "AI feedback loops and the conditions for explosive growth / CEPR",
+  "url": "https://cepr.org/voxeu/columns/ai-feedback-loops-and-conditions-explosive-growth"
+ },
+ {
+  "id": "81",
+  "triage": "P",
+  "title": "Specification Self-Correction: Mitigating In-Context Reward Hacking Through Test-Time Refinement",
+  "url": "https://arxiv.org/abs/2507.18742"
+ },
+ {
+  "id": "82",
+  "triage": "P",
+  "title": "When Should LLMs Trust Their Own Revisions? A Risk-Aware Study of Intrinsic Self-Correction",
+  "url": "https://arxiv.org/abs/2609.35832"
+ },
+ {
+  "id": "83",
+  "triage": "P",
+  "title": "Large Language Models Can Self-Correct with Key Condition Verification",
+  "url": "https://arxiv.org/abs/2405.14092"
+ },
+ {
+  "id": "84",
+  "triage": "P",
+  "title": "When Does Intrinsic Self-Correction Help? A Task-Sensitive Analysis",
+  "url": "https://arxiv.org/abs/2606.23196"
+ },
+ {
+  "id": "85",
+  "triage": "D81",
+  "title": "Specification Self-Correction: Mitigating In-Context Reward Hacking Through Test-Time Refinement",
+  "url": "https://www.alphaxiv.org/abs/2507.18742"
+ },
+ {
+  "id": "86",
+  "triage": "P",
+  "title": "Investigating reward tampering in language models \\ Anthropic",
+  "url": "https://www.anthropic.com/research/reward-tampering"
+ },
+ {
+  "id": "91",
+  "triage": "D46",
+  "title": "Recursive Introspection: Teaching Language Model Agents How to Self-Improve",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/639d992f819c2b40387d4d5170b8ffd7-Paper-Conference.pdf#page=1"
+ },
+ {
+  "id": "92",
+  "triage": "P",
+  "title": "Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems",
+  "url": "https://borowiecki.dev/abs/2606.28639"
+ },
+ {
+  "id": "93",
+  "triage": "P",
+  "title": "On the Limits of Recursively Self-Improving AGI",
+  "url": "https://agi-conf.org/2015/wp-content/uploads/2015/07/agi15_yampolskiy_limits.pdf#page=1"
+ },
+ {
+  "id": "94",
+  "triage": "P",
+  "title": "Growing Recursive Self-Improvers",
+  "url": "https://www.iiim.is/wp/wp-content/uploads/2014/05/AGI16_growing_recursive_self-improvers.pdf#page=1"
+ },
+ {
+  "id": "95",
+  "triage": "D92",
+  "title": "Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems",
+  "url": "https://borowiecki.dev/pdf/2606.28639#page=1"
+ },
+ {
+  "id": "96",
+  "triage": "D92",
+  "title": "Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems",
+  "url": "https://borowiecki.dev/pdf/2606.28639#page=4"
+ }
+]

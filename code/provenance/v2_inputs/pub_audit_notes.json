@@ -1,0 +1,7 @@
+{
+ "thompson2020limits": "record names a published version at the Ninth Workshop on Computing within Limits (2023); workshops are not counted",
+ "kalai2025hallucinate": "journal version under another title: Evaluating large language models for accuracy incentivizes hallucinations, Nature 653, 1047-1051, doi:10.1038/s41586-026-10549-w (Crossref: resolves, same four authors, no retraction notice)",
+ "luo2023forgetting": "journal version doi:10.1109/taslpro.2025.3606231 (Crossref: title and first author match)",
+ "andukuri2024stargate": "record lists two published locations (COLM 2024 and COLM 2025); the earlier is taken",
+ "rank2026posttrainbench": "record names the Proceedings of the 43rd International Conference on Machine Learning"
+}

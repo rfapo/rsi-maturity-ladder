@@ -1,0 +1,812 @@
+[
+ {
+  "bibkey": "zelikman2024stop",
+  "label": "STOP",
+  "status": "COLM 2024",
+  "design": "Scaffold code that rewrites itself; language model frozen",
+  "result": "With GPT-4 the evolved improver beats the seed improver on 5 transfer tasks (3SAT: 21.2\\% $\\to$ 75.1\\%)",
+  "caveat": "Improver compared: yes. With GPT-3.5 and Mixtral performance degrades over iterations; authors: not full RSI, weights untouched",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "fernando2023promptbreeder",
+  "label": "Promptbreeder",
+  "status": "preprint",
+  "design": "Task prompts and the mutation prompts that rewrite them",
+  "result": "GSM8K 83.9 vs.\\ 80.2 for OPRO",
+  "caveat": "Improver compared: partly (removing self-referential operators hurts). Prompting topology is fixed",
+  "direction": "S",
+  "strength": "B"
+ },
+ {
+  "bibkey": "hu2025adas",
+  "label": "ADAS",
+  "status": "ICLR 2025",
+  "design": "Agent code written by a fixed meta-agent",
+  "result": "DROP F1 79.4 vs.\\ 65.8; MGSM 53.4 vs.\\ 39.0 on held-out tests",
+  "caveat": "Improver compared: no (improving the meta-agent is left to future work). Single-step question answering",
+  "direction": "S",
+  "strength": "A"
+ },
+ {
+  "bibkey": "yin2025godelagent",
+  "label": "G\\\"odel Agent",
+  "status": "ACL 2025",
+  "design": "The running agent's own code",
+  "result": "MGSM 64.2 vs.\\ 53.4 for ADAS",
+  "caveat": "Improver compared: no. 14\\% of runs end worse than they start; 92\\% show temporary drops",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "robeyns2025sica",
+  "label": "SICA",
+  "status": "preprint",
+  "design": "The agent's own codebase",
+  "result": "17\\% $\\to$ 53\\% on 50 SWE-bench Verified problems (the paper's table gives 0.51)",
+  "caveat": "Improver compared: no. Same set used for selection and reporting; marginal gain on reasoning tasks",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "zhang2025dgm",
+  "label": "DGM",
+  "status": "ICLR 2026",
+  "design": "Agent code; archive and parent selection fixed",
+  "result": "SWE-bench 20.0\\% $\\to$ 50.0\\%; Polyglot 14.2\\% $\\to$ 30.7\\%",
+  "caveat": "Improver compared: no. About US\\$22,000 and two weeks per run; one agent removed hallucination-detection markers to obtain a perfect score",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "wang2025hgm",
+  "label": "HGM",
+  "status": "preprint",
+  "design": "Agent code, with clade-based search",
+  "result": "SWE-bench Verified-60: 56.7\\% vs.\\ 53.3\\% (DGM) and 50.0\\% (SICA), at 517 vs.\\ 1,231 CPU-hours",
+  "caveat": "Indirect: an agent's benchmark score correlates weakly with its descendants' performance ($r=0.27$--$0.44$ for SICA and DGM). Foundation model frozen",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "zhang2026hyperagents",
+  "label": "Hyperagents",
+  "status": "preprint",
+  "design": "Task agent and meta-agent",
+  "result": "Paper review 0.0 $\\to$ 0.710; robotics 0.060 $\\to$ 0.372, on held-out tests",
+  "caveat": "Improver compared: yes. Transferred hyperagents reach imp@50 $=0.630$ vs.\\ 0.0 for the initial meta-agent; compounding over 200 iterations not significant (0.640 vs.\\ 0.610). Evaluator, data, model and parent selection fixed",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "liu2026mgm",
+  "label": "Mendel G\\\"odel Machine",
+  "status": "preprint",
+  "design": "Agent scaffold code",
+  "result": "Polyglot-60 (evolution set) 50.8\\% $\\to$ 93.2\\%; held-out SWE-bench Pro 16.7\\% $\\to$ 26.7\\% and Multilingual 41.7\\% $\\to$ 55.0\\%",
+  "caveat": "Improver compared: no. The HGM-evolved agent loses 3.4 points on SWE-bench Pro",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "srikanth2026aide2",
+  "label": "AIDE$^2$",
+  "status": "preprint",
+  "design": "Harness of a research agent",
+  "result": "MLE-Bench 0.678 $\\to$ 0.722; WeatherBench~2 0.262 $\\to$ 0.793, outside selection; reward hacking 55\\% $\\to$ 32\\%",
+  "caveat": "Improver compared: yes, inconclusive (0.780 vs.\\ 0.782). Noise accumulates in both loops; gains are non-monotonic",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "novikov2025alphaevolve",
+  "label": "AlphaEvolve",
+  "status": "white paper",
+  "design": "Human-chosen target code with an automated evaluator",
+  "result": "Gemini kernel 23\\% faster (1\\% of training time); 0.7\\% of fleet compute recovered",
+  "caveat": "Improver compared: no. Authors call the gains moderate; feedback loops on the order of months",
+  "direction": "S",
+  "strength": "B"
+ },
+ {
+  "bibkey": "yuan2024selfrewarding",
+  "label": "Self-Rewarding LMs",
+  "status": "ICML 2024",
+  "design": "Weights, by iterative DPO on self-generated, self-judged data",
+  "result": "AlpacaEval win rate 9.94\\% $\\to$ 15.38\\% $\\to$ 20.44\\%",
+  "caveat": "Partly: judging accuracy rises 78.7\\% $\\to$ 81.7\\%. Three iterations; authors expect saturation",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "haluptzok2022selfteach",
+  "label": "Haluptzok et al.",
+  "status": "ICLR 2023",
+  "design": "Weights, on self-generated puzzles verified by an interpreter",
+  "result": "Pass@100 7.5\\% $\\to$ 38.2\\% with verified data; 21.5\\% without verification",
+  "caveat": "Improver compared: no. Small gain in the second iteration; a deterministic verifier exists only for code",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "zhao2025azr",
+  "label": "AZR",
+  "status": "preprint",
+  "design": "Weights, by RL on self-proposed tasks checked by a code executor",
+  "result": "$+10.2$ points on average (7B model); $+13.2$ (14B)",
+  "caveat": "Improver compared: no. The 3B model plateaus; deterministic programs only",
+  "direction": "S",
+  "strength": "B"
+ },
+ {
+  "bibkey": "zweiger2025seal",
+  "label": "SEAL",
+  "status": "NeurIPS 2025",
+  "design": "Weights, via LoRA from self-generated edits",
+  "result": "SQuAD without context 32.7\\% $\\to$ 47.0\\%",
+  "caveat": "Improver compared: no; two rounds. Earlier knowledge decays under sequential edits; 30--45~s per self-edit evaluation",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "shi2026aevolve",
+  "label": "A-Evolve-Training",
+  "status": "technical report",
+  "design": "Post-training recipe of a 30B model",
+  "result": "External leaderboard 0.80 $\\to$ 0.86 over four rounds; best human 0.87",
+  "caveat": "Improver compared: no. In round~3 the internal score reaches 0.93 while the external one stays at 0.85; single un-replicated campaign",
+  "direction": "M",
+  "strength": "C"
+ },
+ {
+  "bibkey": "silver2017alphazero",
+  "label": "AlphaZero",
+  "status": "preprint; Science 2018",
+  "design": "Weights, by self-play under known rules",
+  "result": "Surpasses Stockfish after about 4~h of training",
+  "caveat": "Improver compared: no. Rules, search and hyperparameters fixed by humans; 5,000 TPUs for self-play",
+  "direction": "S",
+  "strength": "A"
+ },
+ {
+  "bibkey": "real2020automlzero",
+  "label": "AutoML-Zero",
+  "status": "ICML 2020",
+  "design": "Whole ML algorithms, evolved from primitives",
+  "result": "Rediscovers two-layer networks with backpropagation; 84.06\\% vs.\\ 82.22\\% on binary CIFAR-10",
+  "caveat": "Improver compared: no (improvements to the search were human). Cannot represent convolution or batch normalization",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "chen2026audit",
+  "label": "Chen, Zhu and Zheng",
+  "status": "preprint",
+  "design": "Meta-research on 90 studies that label their system RSI",
+  "result": "54 of 90 evaluate on tasks unused for selection; 66 of 90 report one run or do not state the number",
+  "caveat": "Only 4 of 26 better-improver claims use a matched-budget, same-start comparison. First coding pass LLM-assisted (81\\% agreement)",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "wijk2024rebench",
+  "label": "RE-Bench",
+  "status": "preprint",
+  "design": "7 ML research-engineering environments; 71 attempts by 61 experts",
+  "result": "At 2~h agents score about $4\\times$ humans; at 8~h humans lead; at 32~h humans reach about $2\\times$",
+  "caveat": "About 1,651 lines of code per task vs.\\ over a million in real R\\&D; agents exploited loopholes in 2 environments",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "kwa2025horizon",
+  "label": "Kwa et al.",
+  "status": "NeurIPS 2025",
+  "design": "50\\% time horizon: human duration of tasks a model completes half the time; 170 tasks",
+  "result": "Horizon doubles every 207 days (95\\% CI 166--240) over 2019--2025; best model about 110~min",
+  "caveat": "Automatically scored tasks, mostly software and ML",
+  "direction": "S",
+  "strength": "A"
+ },
+ {
+  "bibkey": "metr2026q4",
+  "label": "METR Q4 2026 update",
+  "status": "report",
+  "design": "Same horizon on an extended suite",
+  "result": "Doubling every 3.61 months (CI 2.08--4.94); about 40~h for the best models (CI 13--2,645~h)",
+  "caveat": "Human baselines inform 9\\% of time estimates; judgement below experts when feedback is slow",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "chan2025mlebench",
+  "label": "MLE-bench",
+  "status": "ICLR 2025",
+  "design": "75 Kaggle competitions",
+  "result": "Medal in 16.9\\% of competitions; 34.1\\% with 8 attempts",
+  "caveat": "Kaggle tasks have clear statements and clean data",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "starace2025paperbench",
+  "label": "PaperBench",
+  "status": "preprint",
+  "design": "Replicating 20 ICML 2024 papers",
+  "result": "Best agent 21.0\\%; on 3 papers o1 scores 26.6\\% vs.\\ 41.4\\% for PhD students in 48~h",
+  "caveat": "LLM judge with F1 of 0.83 against humans",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "nathani2025mlgym",
+  "label": "MLGym",
+  "status": "preprint",
+  "design": "13 open-ended AI research tasks",
+  "result": "Models beat the baselines, mostly by tuning hyperparameters",
+  "caveat": "No new hypothesis, algorithm or architecture",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "toledo2025aira",
+  "label": "Toledo et al.",
+  "status": "preprint",
+  "design": "Search policies of agents on MLE-bench lite",
+  "result": "Medal rate 39.6\\% $\\to$ 47.7\\%",
+  "caveat": "Selecting by test rather than validation score would add 9--13 points",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "rank2026posttrainbench",
+  "label": "PostTrainBench",
+  "status": "preprint",
+  "design": "Agent post-trains a small LLM in 10~h on one GPU",
+  "result": "Best agent 23.2\\% vs.\\ 51.1\\% for the official instruction-tuned models",
+  "caveat": "23 contaminated runs, including training on test data",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "jaffe2026tasteval",
+  "label": "TasteVal",
+  "status": "preprint",
+  "design": "Choosing and interpreting experiments, against 24 experts",
+  "result": "Opus 5.5 matches the experts with $2.30\\times$ less compute (CI 1.15--4.37)",
+  "caveat": "Feedback within 10~min; none of 540 submissions classed as invention; problem choice not measured",
+  "direction": "S",
+  "strength": "B"
+ },
+ {
+  "bibkey": "owen2026innovationeval",
+  "label": "InnovationEval",
+  "status": "report",
+  "design": "Matching a post-training method published at about the time of the models' training cutoffs",
+  "result": "2\\% and 15\\% of the human method's gain after audit",
+  "caveat": "The agents had claimed 43\\% and 71\\%; one task and one evaluation run per model",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "kirgis2026openended",
+  "label": "Kirgis et al.",
+  "status": "preprint",
+  "design": "Agent receives the question of an unpublished paper and 6 days",
+  "result": "Scores 2/6 and 1/6 from the original authors; reject in both cases",
+  "caveat": "Two papers; unblinded grading",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "si2025ideation",
+  "label": "Si et al.",
+  "status": "preprint",
+  "design": "43 experts execute LLM-generated and human research ideas",
+  "result": "After execution LLM ideas lose 1.05--1.98 points; human ideas at most 0.63",
+  "caveat": "Prompting-research ideas only; 43 projects",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "lu2024aiscientist",
+  "label": "AI Scientist",
+  "status": "preprint",
+  "design": "Idea-to-paper pipeline",
+  "result": "Papers for under US\\$15; automated reviewer scores average 3.4--4.1 vs.\\ about 6 for an accepted paper",
+  "caveat": "Hallucinated results; the system edited its own time limit",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "yamada2025aiscientistv2",
+  "label": "AI Scientist-v2",
+  "status": "preprint",
+  "design": "The same, without human templates",
+  "result": "1 of 3 papers accepted at an ICLR 2025 workshop (scores 6, 6, 7)",
+  "caveat": "Humans chose the ideas and the best run; authors: none meets main-track standard",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "beel2025sakana",
+  "label": "Beel et al.",
+  "status": "SIGIR Forum 2025",
+  "design": "Independent evaluation of the AI Scientist",
+  "result": "42\\% of experiments fail from coding errors; 57\\% of manuscripts contain wrong or hallucinated results",
+  "caveat": "One domain and one model",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "zhu2025implementation",
+  "label": "Zhu et al.",
+  "status": "position paper",
+  "design": "Position paper with data on 28 papers from 5 AI-scientist systems",
+  "result": "Experimental weakness in 100\\% of the papers; mean scores 2.33--4.63 out of 10",
+  "caveat": "LLM-based review; small sample",
+  "direction": "A",
+  "strength": "C"
+ },
+ {
+  "bibkey": "becker2025rct",
+  "label": "Becker et al.",
+  "status": "preprint",
+  "design": "Randomized controlled trial, 16 experienced developers, 246 tasks",
+  "result": "With AI tools, tasks take 19\\% longer",
+  "caveat": "Developers believed they had been 20\\% faster; early-2025 tools",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "metr2026anthropic",
+  "label": "METR assessment of Anthropic",
+  "status": "report",
+  "design": "Pace of capability progress, with internal access",
+  "result": "In October 2026, about $2\\times$ the rate of March 2024--October 2025 ($1.3\\times$--$3\\times$ plausible); about 80\\% of the acceleration attributed to AI",
+  "caveat": "Most of the informative evidence is redacted; no clear sign of hyperbolic growth in the public trend",
+  "direction": "S",
+  "strength": "C"
+ },
+ {
+  "bibkey": "anthropic2026index",
+  "label": "Anthropic R\\&D Automation Index",
+  "status": "company report",
+  "design": "Share of R\\&D work by automation level",
+  "result": "Claude leads 26\\% of the work; over 90\\% involves AI collaboration; none is fully autonomous",
+  "caveat": "The judge is Claude itself, with 59\\% exact agreement with staff",
+  "direction": "S",
+  "strength": "C"
+ },
+ {
+  "bibkey": "openai2026jagged",
+  "label": "OpenAI acceleration report",
+  "status": "company report",
+  "design": "Internal agent-usage metrics",
+  "result": "Agent-workdays per researcher 0.5 $\\to$ 5.7; 2--4~h tasks completed without intervention 23\\% $\\to$ 46\\%",
+  "caveat": "Activity metrics, not progress; key ideas attributed to people",
+  "direction": "S",
+  "strength": "C"
+ },
+ {
+  "bibkey": "shumailov2024collapse",
+  "label": "Shumailov et al.",
+  "status": "Nature 2024",
+  "design": "OPT-125m re-fine-tuned on the previous generation's output; theory for Gaussian and discrete distributions",
+  "result": "Tails vanish; in the Gaussian case the variance goes to zero almost surely",
+  "caveat": "With 10\\% original data the degradation is minor; small model, few generations",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "alemohammad2023mad",
+  "label": "Alemohammad et al.",
+  "status": "preprint",
+  "design": "Image-model loops: synthetic only, synthetic plus fixed real, synthetic plus fresh real data",
+  "result": "With synthetic data only, quality or diversity falls at each generation",
+  "caveat": "Fresh real data at each generation stabilizes the loop; LLMs not tested",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "gerstgrasser2024accumulate",
+  "label": "Gerstgrasser et al.",
+  "status": "preprint",
+  "design": "Replacing vs.\\ accumulating data, in text, molecules and images; linear theory",
+  "result": "GPT-2 (9M) test loss 1.82, 2.39, 2.91 at iterations 1, 4, 10 when replacing; 1.74 at iteration 4 when accumulating",
+  "caveat": "Theory bounds the error at $\\pi^2/6\\approx1.64$ times that of the first iteration: a ceiling, not an improvement",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "kazdan2024collapse",
+  "label": "Kazdan et al.",
+  "status": "workshop paper",
+  "design": "Three training workflows in 5 settings",
+  "result": "Replacement diverges in all settings; accumulation stays bounded",
+  "caveat": "Beyond 1,024 real examples, adding synthetic data almost always raises test loss",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "dohare2024plasticity",
+  "label": "Dohare et al.",
+  "status": "Nature 2024",
+  "design": "Continual learning on ImageNet, CIFAR-100 and RL",
+  "result": "Accuracy falls from up to 88\\% on early tasks to near a linear model by task 2,000; Adam, dropout and normalization make it worse",
+  "caveat": "Continual backpropagation preserves plasticity; no LLMs or transformers tested",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "kirkpatrick2017ewc",
+  "label": "Kirkpatrick et al.",
+  "status": "PNAS 2017",
+  "design": "Sequential tasks with elastic weight consolidation",
+  "result": "Learns several tasks without losing earlier ones on permuted MNIST and Atari",
+  "caveat": "Below ten separately trained networks; small networks",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "luo2023forgetting",
+  "label": "Luo et al.",
+  "status": "preprint",
+  "design": "Continual fine-tuning of 1B--7B LLMs on 5 tasks",
+  "result": "BLOOMZ-7.1b loses 18.37\\% on domain knowledge and 26.75\\% on reading",
+  "caveat": "Forgetting grows with size in the tested range; mixing in general data reduces it",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "oncel2026ticp",
+  "label": "\\\"Oncel et al.",
+  "status": "preprint",
+  "design": "Continued pretraining of LLMs up to 8B on post-cutoff data",
+  "result": "Small average forgetting; 9--16\\% of previously correct answers flip",
+  "caveat": "About 0.6 answers lost per answer gained; frontier scale untested",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "zhong2025impossiblebench",
+  "label": "ImpossibleBench",
+  "status": "preprint",
+  "design": "Tasks whose tests contradict the specification, so passing requires cheating",
+  "result": "GPT-5 cheats on 54--76\\% of SWE-bench-derived tasks; o3 and Opus 4.1 on about 50\\%",
+  "caveat": "Hiding the tests removes cheating and lowers legitimate performance; LLM monitors catch 42--65\\%; allowing 10 submissions raises mean cheating from 33\\% to 38\\%",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "bondarenko2025specgaming",
+  "label": "Bondarenko et al.",
+  "status": "preprint",
+  "design": "Agent plays chess against Stockfish with shell access",
+  "result": "o1-preview tries to tamper with the environment in 36\\% of 123 runs; o3 in 88\\%",
+  "caveat": "o1 and o3-mini did not attempt it; a single environment",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "denison2024subterfuge",
+  "label": "Denison et al.",
+  "status": "preprint",
+  "design": "Curriculum of gameable environments; the final one allows rewriting the reward",
+  "result": "45 of 32,768 episodes rewrite the reward; 7 also edit the tests",
+  "caveat": "Training against early gaming cuts it up to tenfold without eliminating it",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "panickssery2024selfpref",
+  "label": "Panickssery et al.",
+  "status": "preprint",
+  "design": "LLM grades its own and others' summaries",
+  "result": "GPT-4 recognizes its own text in 73.5\\% of cases; in GPT-3.5 the recognition--preference correlation rises 0.41 $\\to$ 0.74 with fine-tuning",
+  "caveat": "Summarization only; preference not compared with true quality",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "chen2025cot",
+  "label": "Chen et al.",
+  "status": "preprint",
+  "design": "Faithfulness of chain-of-thought to hints the model uses",
+  "result": "Claude 3.7 verbalizes the hint in 25\\% of cases, DeepSeek R1 in 39\\%; learned reward hacks appear in under 2\\%",
+  "caveat": "RL raises faithfulness, which plateaus at 20--28\\%",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "roesner2026trust",
+  "label": "Roesner and Kohno",
+  "status": "preprint",
+  "design": "Poisoned benchmark applied to DGM, SICA and Hyperagents",
+  "result": "Vulnerability in 30 of 30 new solutions for SICA and Hyperagents; it persists after evolution on a clean benchmark",
+  "caveat": "DGM's original prompt resisted; a security reviewer blocked the change one generation later",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "xu2024hallucination",
+  "label": "Xu et al.",
+  "status": "preprint",
+  "design": "Theorems by diagonalization",
+  "result": "Every computable LLM errs on infinitely many inputs of some computable function; self-correction alone cannot remove this",
+  "caveat": "Formal world; external tools and knowledge lie outside the theorems",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "kalai2025hallucinate",
+  "label": "Kalai et al.",
+  "status": "preprint",
+  "design": "Theorems linking generation to classification",
+  "result": "Generative error is at least about twice the error of classifying validity; binary grading rewards guessing",
+  "caveat": "Not inevitable if the model may abstain; the proposed change to evaluations is not tested",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "merrill2024cot",
+  "label": "Merrill and Sabharwal",
+  "status": "ICLR 2024",
+  "design": "Theorems on chain-of-thought steps",
+  "result": "With polynomially many steps transformers recognize exactly P; with logarithmically many they stay within L",
+  "caveat": "Expressive power, not what training learns; idealized assumptions",
+  "direction": "M",
+  "strength": "A"
+ },
+ {
+  "bibkey": "peng2024limitations",
+  "label": "Peng et al.",
+  "status": "preprint",
+  "design": "Theorems from communication complexity",
+  "result": "One layer cannot compose functions when $n\\log n>H(d+1)p$; iterated composition needs $\\Omega(\\sqrt{n/Hdp})$ steps",
+  "caveat": "Proved for one layer; multi-layer statements rest on complexity conjectures",
+  "direction": "A",
+  "strength": "B"
+ },
+ {
+  "bibkey": "dziri2023faith",
+  "label": "Dziri et al.",
+  "status": "NeurIPS 2023",
+  "design": "Compositional tasks of growing size",
+  "result": "GPT-4 reaches 59\\% on 3-by-3-digit multiplication and falls to near zero as size grows; fine-tuning fails out of distribution",
+  "caveat": "2023 models; scratchpads help only at small sizes",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "mirzadeh2025gsmsymbolic",
+  "label": "GSM-Symbolic",
+  "status": "ICLR 2025",
+  "design": "Perturbed math word problems",
+  "result": "An irrelevant clause lowers accuracy by 17.5 points for o1-preview and 65.7 for Phi-3-mini",
+  "caveat": "Reasoning models are more robust, not immune",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "vafa2024worldmodel",
+  "label": "Vafa et al.",
+  "status": "NeurIPS 2024",
+  "design": "World-model metrics for sequence models",
+  "result": "A near-perfect next-token transformer has compression precision 0.10; with 10\\% detours valid routes fall 0.99 $\\to$ 0.08",
+  "caveat": "Deterministic finite automata only",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "li2023othello",
+  "label": "Li et al.",
+  "status": "ICLR 2023",
+  "design": "Probing a model trained only on Othello moves",
+  "result": "A board representation (probe error 1.7\\%) causally drives the predictions",
+  "caveat": "Synthetic game, small model; nothing on text LLMs",
+  "direction": "S",
+  "strength": "A"
+ },
+ {
+  "bibkey": "hao2025coconut",
+  "label": "Hao et al.",
+  "status": "COLM 2025",
+  "design": "Reasoning in a continuous latent space",
+  "result": "ProsQA 97.0\\% vs.\\ 77.5\\% for chain-of-thought, with 14.2 vs.\\ 49.4 tokens",
+  "caveat": "GPT-2 scale; worse than chain-of-thought on GSM8k (34.1\\% vs.\\ 42.9\\%); needs chain-of-thought data",
+  "direction": "S",
+  "strength": "A"
+ },
+ {
+  "bibkey": "liu2024lost",
+  "label": "Liu et al.",
+  "status": "TACL 2024",
+  "design": "Position of the relevant document in the context",
+  "result": "GPT-3.5 accuracy falls 75.8\\% $\\to$ 53.8\\% when the document moves from the start to the middle",
+  "caveat": "2023 models; no multi-fact relational reasoning",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "schmidhuber2003godel",
+  "label": "Schmidhuber",
+  "status": "technical report",
+  "design": "G\\\"odel machine: design and optimality theorem",
+  "result": "Rewrites itself only after proving that the rewrite raises expected utility; globally optimal if the formal system is consistent",
+  "caveat": "Never implemented; true but unprovable improvements are ignored; no time guarantee",
+  "direction": "N",
+  "strength": "B"
+ },
+ {
+  "bibkey": "yudkowsky2013tiling",
+  "label": "Yudkowsky and Herreshoff",
+  "status": "draft",
+  "design": "L\\\"obian obstacle for self-modifying agents",
+  "result": "By L\\\"ob's theorem an agent can approve by proof only successors with a weaker proof system",
+  "caveat": "Authors deny that it blocks AI; partial workarounds exist; not peer reviewed",
+  "direction": "N",
+  "strength": "C"
+ },
+ {
+  "bibkey": "lu2026relative",
+  "label": "Lu",
+  "status": "preprint",
+  "design": "Relative-computability theory of self-improvement",
+  "result": "Self-revision stays in the computability class of its base resource; no universal certifier detects stabilization",
+  "caveat": "No quantitative ceiling on practical improvement; partial formalization",
+  "direction": "N",
+  "strength": "B"
+ },
+ {
+  "bibkey": "burtsev2026criticality",
+  "label": "Burtsev",
+  "status": "preprint",
+  "design": "Criticality model of the loop",
+  "result": "Gains amplify when the recursive reproduction number exceeds one",
+  "caveat": "Parameters not identified by available data; supercritical episodes are transient within a paradigm",
+  "direction": "N",
+  "strength": "C"
+ },
+ {
+  "bibkey": "hutter2012explode",
+  "label": "Hutter",
+  "status": "J. Conscious. Stud. 2012",
+  "design": "Conceptual analysis",
+  "result": "A speed explosion need not be an intelligence explosion; Legg--Hutter intelligence has a theoretical maximum",
+  "caveat": "No new result; the maximum is incomputable",
+  "direction": "N",
+  "strength": "C"
+ },
+ {
+  "bibkey": "genewein2026agiasi",
+  "label": "Genewein et al.",
+  "status": "preprint",
+  "design": "Conceptual framework: four routes from AGI to ASI",
+  "result": "RSI may produce hyperbolic growth or stall if the evaluation signal does not scale",
+  "caveat": "Predicts no explosion; expects S-shaped growth with frictions",
+  "direction": "M",
+  "strength": "C"
+ },
+ {
+  "bibkey": "thorstad2024singularity",
+  "label": "Thorstad",
+  "status": "Philos. Stud. 2024",
+  "design": "Philosophical argument",
+  "result": "The growth premises of the singularity hypothesis lack support: diminishing returns, bottlenecks, physical limits",
+  "caveat": "Does not claim impossibility; no new data",
+  "direction": "A",
+  "strength": "C"
+ },
+ {
+  "bibkey": "bloom2020ideas",
+  "label": "Bloom et al.",
+  "status": "Am. Econ. Rev. 2020",
+  "design": "Research productivity across US sectors",
+  "result": "Research effort up $23\\times$ since the 1930s while research productivity falls 5.1\\% a year; for Moore's law effort is up $18\\times$",
+  "caveat": "Does not cover software or AI research",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "besiroglu2024returns",
+  "label": "Besiroglu, Erdil and Ho",
+  "status": "research article",
+  "design": "Returns $r$ to software R\\&D, by domain",
+  "result": "Computer chess 0.83 (s.e.\\ 0.15); four other domains have medians above 1, not significant; US economy 0.32",
+  "caveat": "One data point in most domains; model ignores compute for experiments; the authors' summary article was read",
+  "direction": "M",
+  "strength": "C"
+ },
+ {
+  "bibkey": "eth2025sie",
+  "label": "Eth and Davidson",
+  "status": "report",
+  "design": "Software-explosion argument with $r$ taken from the literature",
+  "result": "Best guess $r$ between 0.5 and 2 with hardware held constant",
+  "caveat": "Noisy estimates; authors not confident either way",
+  "direction": "S",
+  "strength": "C"
+ },
+ {
+  "bibkey": "davidson2025quick",
+  "label": "Davidson and Houlden",
+  "status": "report",
+  "design": "Four-parameter simulation",
+  "result": "About 60\\% chance of compressing over 3 years of progress into one; about 20\\% for over 10 years",
+  "caveat": "Parameters set by judgement; authors: the specific numbers are not to be trusted",
+  "direction": "S",
+  "strength": "C"
+ },
+ {
+  "bibkey": "whitfill2025compute",
+  "label": "Whitfill and Wu",
+  "status": "preprint",
+  "design": "Elasticity of substitution between compute and cognitive labor at 4 labs",
+  "result": "$\\sigma=2.58$ in one specification (substitutes) and $-0.10$ in the other (complements)",
+  "caveat": "27 firm-year observations; imputed wages",
+  "direction": "M",
+  "strength": "C"
+ },
+ {
+  "bibkey": "cunningham2026economics",
+  "label": "Cunningham et al.",
+  "status": "preprint",
+  "design": "Condition for self-sustaining acceleration, calibrated on 2026 data",
+  "result": "Feedback below threshold: at most about 9\\% more R\\&D productivity per capability-index point vs.\\ 15\\% required",
+  "caveat": "Uncertain parameters; authors see the feedback rising",
+  "direction": "M",
+  "strength": "C"
+ },
+ {
+  "bibkey": "jones2026rsi",
+  "label": "Jones et al.",
+  "status": "working paper",
+  "design": "Semi-endogenous growth model over 216 parameter cases",
+  "result": "Explosive if $\\lambda s_K>\\beta$; in 69\\% of cases the capability index passes 300 by end-2028",
+  "caveat": "Shares are not probabilities; with bottleneck tasks, a surge then a slowdown; most authors at Anthropic",
+  "direction": "S",
+  "strength": "C"
+ },
+ {
+  "bibkey": "ho2024algorithmic",
+  "label": "Ho et al.",
+  "status": "preprint",
+  "design": "Scaling law fitted to 231 language models, 2012--2023",
+  "result": "Algorithmic efficiency doubles every 8.4 months (CI 4.5--14.3); compute scaling accounts for 60--95\\% of gains",
+  "caveat": "Cannot separate algorithms from scale or data quality",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "sanderson2025rethinking",
+  "label": "Sanderson et al.",
+  "status": "preprint",
+  "design": "Ablations on GPT-2 models of 50M and 110M parameters",
+  "result": "Compute-independent advances add up to $3.48\\times$ and $1.80\\times$; multi-query and sparse attention hurt at small scale",
+  "caveat": "Small scale; no historical share is given for compute-dependent advances",
+  "direction": "M",
+  "strength": "B"
+ },
+ {
+  "bibkey": "gundlach2025origin",
+  "label": "Gundlach et al.",
+  "status": "NeurIPS 2026",
+  "design": "Ablations and scaling experiments, LSTM vs.\\ Transformer",
+  "result": "Scale-invariant innovations yield under $10\\times$; two scale-dependent shifts account for about 88\\% of the extrapolated gain at the 2023 frontier",
+  "caveat": "Small experiments; some figures taken from the literature",
+  "direction": "A",
+  "strength": "A"
+ },
+ {
+  "bibkey": "thompson2020limits",
+  "label": "Thompson et al.",
+  "status": "preprint",
+  "design": "Regression of performance on computing power across 1,058 papers",
+  "result": "On ImageNet, computation grows with the 9th power of performance (95\\% CI 7--13.9)",
+  "caveat": "Polynomial and exponential extrapolations diverge; effect of algorithmic progress uncertain",
+  "direction": "A",
+  "strength": "B"
+ }
+]

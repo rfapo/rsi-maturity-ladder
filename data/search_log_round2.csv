@@ -1,0 +1,55 @@
+id,title_as_returned,url,triage_second_audit,outcome_this_revision,detail
+11,"Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation",https://papervantage.com/papers/29538,P,excluded,secondary source (survey of embodied systems)
+12,Recursive self-improvement / FDE field guide,https://study.subhadipmitra.com/downloads/rsi_fde_field_guide,X,excluded by the second audit,guide
+13,A Survey on AI for AI: When the Improver Becomes the Improvee,https://www.preprints.org/manuscript/202609.0591/v1,X,excluded by the second audit,secondary review
+14,"Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems",https://pith.science/paper/2610.16491,P,included,xu2026specrsi
+15,"Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",https://arxiv.org/abs/2610.27610,O12,already in the corpus,chen2026audit
+16,"Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",https://borowiecki.dev/pdf/2612.16674#page=1,D24,duplicate,24
+21,Recursive self-improvement of AI research agents,https://arxiv.org/abs/2609.26457,O66,already in the corpus,srikanth2026aide2
+22,RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training,https://arxiv.org/abs/2610.32026,P,included,lu2026rsiopt
+23,Meta$^n$: Recursive Self-Improvement through Emergent Depth,https://arxiv.org/abs/2608.24735,P,included,kim2026metan
+24,"Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",https://arxiv.org/abs/2612.16674,P,included,li2026errorbooks
+25,"When, Where, and How Experience Becomes Structure: Mechanisms for Recursive Self-Improvement in LLM Agents",https://www.alphaxiv.org/abs/2611.recursive-self-improvement-llm-agents.pdf#page=24,P,excluded,secondary source (survey)
+26,Meta$^n$: Recursive Self-Improvement through Emergent Depth,https://paperlayer.ai/abs/2608.24735v1,D23,duplicate,23
+31,Recursive self-improvement of AI research agents,https://arxiv.org/abs/2609.26457,D21,duplicate,21
+32,The Economics of Recursive Self-Improvement,https://arxiv.org/abs/2609.15802,O13,already in the corpus,cunningham2026economics
+33,Recursive Self-Improvement and the Pace of AI Progress,https://web.stanford.edu/~chadj/rsi.pdf#page=1,O30,already in the corpus,jones2026rsi
+34,Waiting for Gödel: Do Self-Improving Agents Improve at Improving?,https://arxiv.org/abs/2612.06167,P,included,surina2026waiting
+35,OpenAI quietly changed the name of one of its teams as RSI concerns mount,https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12,X,excluded by the second audit,news
+36,RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement,https://arxiv.org/abs/2609.35561,P,included,du2026rsimaster
+41,Self-Boosting Large Language Models with Synthetic Preference Data,https://arxiv.org/abs/2410.06961,P,included,dong2024synpo
+42,"When LLMs Modify Themselves: Convergence, Values, and Stopping in Iterative Self-Improvement",https://arxiv.org/abs/2611.01304,P,included,stroganov2026modify
+43,Published as a conference paper at ICLR 2026,https://openreview.net/pdf?id=EEc4Pn2GSa#page=1,P,not retrieved,page could not be fetched
+44,Demystifying Mixed Outcomes of Self-Training:,https://aclanthology.org/2026.findings-eacl.213.pdf#page=1,P,included,nakamura2026selftraining
+45,STaR-GATE: Teaching Language Models to Ask Clarifying Questions,https://arxiv.org/abs/2403.19154,P,included,andukuri2024stargate
+46,Recursive Introspection: Teaching LLM Agents How to Self-Improve,https://openreview.net/pdf?id=g5wp1F3Dsr#page=5,P,included,qu2024rise
+51,Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World,https://arxiv.org/abs/2410.16713,O33,already in the corpus,kazdan2024collapse
+52,Self-Verification Provably Prevents Model Collapse in Recursive Synthetic Training,https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html,P,included,fu2025selfverification
+53,Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data,https://arxiv.org/abs/2404.01413,O22,already in the corpus,gerstgrasser2024accumulate
+54,Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification,https://arxiv.org/abs/2406.07515,P,included,feng2024beyond
+55,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence,https://arxiv.org/abs/2510.16657,P,included,yi2025escaping
+56,Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data,https://openreview.net/pdf/c24f30d84a2a8e887926826f0051dc4b6c0e3760.pdf#page=1,D53,duplicate,53
+61,PaperBench: Evaluating AI's Ability to Replicate AI Research,https://arxiv.org/abs/2504.01848,O67,already in the corpus,starace2025paperbench
+62,ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?,https://arxiv.org/abs/2612.03381,P,included,sun2026reproboundary
+63,Can AI agents conduct open-ended AI research? Early evidence from two case studies,https://arxiv.org/abs/2607.27191,O35,already in the corpus,kirgis2026openended
+64,PaperBench: Evaluating AI’s Ability to Replicate AI Research,https://cdn.openai.com/papers/22265bac-3191-44e5-b057-7aaacd8e90cd/paperbench.pdf#page=1,D61,duplicate,61
+65,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,https://arxiv.org/abs/2409.11363,P,excluded,not specific to AI R&D
+66,ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences / Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2,https://doi.org/10.1145/3770855.3819003,X,excluded by the second audit,outside AI R&D
+71,The Economics of Recursive Self-Improvement,https://arxiv.org/abs/2609.15802,D32,duplicate,32
+72,The Economics of Recursive Self-Improvement - Stanford Digital Economy Lab,https://digitaleconomy.stanford.edu/publication/the-economics-of-recursive-self-improvement/,D32,duplicate,32
+73,Recursive Self-Improvement and the Pace of AI Progress,https://web.stanford.edu/~chadj/rsi.pdf#page=1,D33,duplicate,33
+74,AI Bubble Or Boom? Why The Answer May Lie In Token Economics.,https://www.investors.com/news/technology/ai-stocks-artificial-intelligence-tokens-ai-bubble-boom/,X,excluded by the second audit,news
+75,How Close Is Recursive Self-Improvement? A Review of the Evidence – Forecasting Research Institute,https://forecastingresearch.org/research/recursive-self-improvement,X,excluded by the second audit,secondary review
+76,AI feedback loops and the conditions for explosive growth / CEPR,https://cepr.org/voxeu/columns/ai-feedback-loops-and-conditions-explosive-growth,X,excluded by the second audit,commentary
+81,Specification Self-Correction: Mitigating In-Context Reward Hacking Through Test-Time Refinement,https://arxiv.org/abs/2507.18742,P,included,gallego2025ssc
+82,When Should LLMs Trust Their Own Revisions? A Risk-Aware Study of Intrinsic Self-Correction,https://arxiv.org/abs/2609.35832,P,included,zhang2026revisions
+83,Large Language Models Can Self-Correct with Key Condition Verification,https://arxiv.org/abs/2405.14092,P,included,wu2024proco
+84,When Does Intrinsic Self-Correction Help? A Task-Sensitive Analysis,https://arxiv.org/abs/2606.23196,P,included,stav2026selfcorrection
+85,Specification Self-Correction: Mitigating In-Context Reward Hacking Through Test-Time Refinement,https://www.alphaxiv.org/abs/2507.18742,D81,duplicate,81
+86,Investigating reward tampering in language models \ Anthropic,https://www.anthropic.com/research/reward-tampering,P,overlap,denison2024subterfuge
+91,Recursive Introspection: Teaching Language Model Agents How to Self-Improve,https://proceedings.neurips.cc/paper_files/paper/2024/file/639d992f819c2b40387d4d5170b8ffd7-Paper-Conference.pdf#page=1,D46,duplicate,46
+92,Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems,https://borowiecki.dev/abs/2606.28639,P,included,gumbau2026unverifiability
+93,On the Limits of Recursively Self-Improving AGI,https://agi-conf.org/2015/wp-content/uploads/2015/07/agi15_yampolskiy_limits.pdf#page=1,P,included,yampolskiy2015limits
+94,Growing Recursive Self-Improvers,https://www.iiim.is/wp/wp-content/uploads/2014/05/AGI16_growing_recursive_self-improvers.pdf#page=1,P,excluded,conceptual proposal without results
+95,Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems,https://borowiecki.dev/pdf/2606.28639#page=1,D92,duplicate,92
+96,Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems,https://borowiecki.dev/pdf/2606.28639#page=4,D92,duplicate,92

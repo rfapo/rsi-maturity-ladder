@@ -1,0 +1,629 @@
+\begin{thebibliography}{87}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aghion et~al.(2017)Aghion, Jones, and Jones]{aghion2017ai}
+P.~Aghion, B.~F. Jones, and C.~I. Jones.
+\newblock {Artificial Intelligence and Economic Growth}.
+\newblock Working Paper 23928, National Bureau of Economic Research, 2017.
+
+\bibitem[Alemohammad et~al.(2023)Alemohammad, Casco-Rodriguez, Luzi, Humayun,
+  Babaei, LeJeune, Siahkoohi, and Baraniuk]{alemohammad2023mad}
+S.~Alemohammad, J.~Casco-Rodriguez, L.~Luzi, A.~I. Humayun, H.~Babaei,
+  D.~LeJeune, A.~Siahkoohi, and R.~G. Baraniuk.
+\newblock {Self-Consuming Generative Models Go MAD}.
+\newblock \href{https://arxiv.org/abs/2307.01850}{arXiv:2307.01850}, 2023.
+
+\bibitem[{Anthropic}(2026)]{anthropic2026index}
+{Anthropic}.
+\newblock {Measurements for understanding the pace of AI development inside
+  frontier labs}.
+\newblock The Anthropic Institute, undated web page read on 18 December, 2026.
+\newblock
+  \url{https://www.anthropic.com/institute/measuring-pace-of-ai-development}.
+
+\bibitem[Becker et~al.(2025)Becker, Rush, Barnes, and Rein]{becker2025rct}
+J.~Becker, N.~Rush, E.~Barnes, and D.~Rein.
+\newblock {Measuring the Impact of Early-2025 AI on Experienced Open-Source
+  Developer Productivity}.
+\newblock \href{https://arxiv.org/abs/2507.09089}{arXiv:2507.09089}, 2025.
+
+\bibitem[Beel et~al.(2025)Beel, Kan, and Baumgart]{beel2025sakana}
+J.~Beel, M.-Y. Kan, and M.~Baumgart.
+\newblock {Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a
+  Promising Future?}
+\newblock \href{https://arxiv.org/abs/2502.14297}{arXiv:2502.14297}, 2025.
+\newblock Also in \emph{SIGIR Forum}, 2025.
+
+\bibitem[Besiroglu et~al.(2024)Besiroglu, Erdil, and Ho]{besiroglu2024returns}
+T.~Besiroglu, E.~Erdil, and A.~Ho.
+\newblock {Do the returns to software R\&D point towards a singularity?}
+\newblock Epoch AI, 17 May, 2024.
+\newblock
+  \url{https://epoch.ai/blog/do-the-returns-to-software-rnd-point-towards-a-singularity}.
+
+\bibitem[Bloom et~al.(2020)Bloom, Jones, {Van Reenen}, and
+  Webb]{bloom2020ideas}
+N.~Bloom, C.~I. Jones, J.~{Van Reenen}, and M.~Webb.
+\newblock {Are Ideas Getting Harder to Find?}
+\newblock \emph{American Economic Review}, 110\penalty0 (4):\penalty0
+  1104--1144, 2020.
+\newblock \doi{10.1257/aer.20180338}.
+
+\bibitem[Bondarenko et~al.(2025)Bondarenko, Volk, Volkov, and
+  Ladish]{bondarenko2025specgaming}
+A.~Bondarenko, D.~Volk, D.~Volkov, and J.~Ladish.
+\newblock {Demonstrating specification gaming in reasoning models}.
+\newblock \href{https://arxiv.org/abs/2502.13295}{arXiv:2502.13295}, 2025.
+
+\bibitem[Burtsev(2026)]{burtsev2026criticality}
+M.~Burtsev.
+\newblock {Recursive Criticality of AI Self-Improvement}.
+\newblock \href{https://arxiv.org/abs/2609.00137}{arXiv:2609.00137}, 2026.
+
+\bibitem[Chan et~al.(2024)Chan, Chowdhury, Jaffe, Aung, Sherburn, Mays,
+  Starace, Liu, et~al.]{chan2025mlebench}
+J.~S. Chan, N.~Chowdhury, O.~Jaffe, J.~Aung, D.~Sherburn, E.~Mays, G.~Starace,
+  K.~Liu, et~al.
+\newblock {MLE-bench: Evaluating Machine Learning Agents on Machine Learning
+  Engineering}.
+\newblock \href{https://arxiv.org/abs/2410.07095}{arXiv:2410.07095}, 2024.
+\newblock Conference version: ICLR 2025.
+
+\bibitem[Chen et~al.(2025)Chen, Benton, Radhakrishnan, Uesato, Denison,
+  Schulman, Somani, Hase, et~al.]{chen2025cot}
+Y.~Chen, J.~Benton, A.~Radhakrishnan, J.~Uesato, C.~Denison, J.~Schulman,
+  A.~Somani, P.~Hase, et~al.
+\newblock {Reasoning Models Don't Always Say What They Think}.
+\newblock \href{https://arxiv.org/abs/2505.05410}{arXiv:2505.05410}, 2025.
+
+\bibitem[Chen et~al.(2026)Chen, Zhu, and Zheng]{chen2026audit}
+Z.~Chen, D.~Zhu, and L.~N. Zheng.
+\newblock {Auditing the Product, Not the Recursion: The Evaluation Evidence
+  Behind Recursive Self-Improvement Claims}.
+\newblock \href{https://arxiv.org/abs/2610.27610}{arXiv:2610.27610}, 2026.
+
+\bibitem[Cunningham et~al.(2026{\natexlab{a}})Cunningham, Althoff, Halperin,
+  Jabarian, Koh, Ramani, Trammell, Whitfill, and Wu]{cunningham2026economics}
+T.~Cunningham, L.~Althoff, B.~Halperin, B.~Jabarian, A.~Koh, A.~Ramani,
+  P.~Trammell, P.~Whitfill, and C.~Wu.
+\newblock {The Economics of Recursive Self-Improvement}.
+\newblock \href{https://arxiv.org/abs/2609.15802}{arXiv:2609.15802},
+  2026{\natexlab{a}}.
+
+\bibitem[Cunningham et~al.(2026{\natexlab{b}})Cunningham, Rush, Whitfill, and
+  Wijk]{metr2026anthropic}
+T.~Cunningham, N.~Rush, P.~Whitfill, and H.~Wijk.
+\newblock {Independent Assessment of AI R\&D Acceleration at Anthropic in
+  October 2026}.
+\newblock METR, 5 November, 2026{\natexlab{b}}.
+\newblock
+  \url{https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/}.
+
+\bibitem[Davidson and Houlden(2025)]{davidson2025quick}
+T.~Davidson and T.~Houlden.
+\newblock {How quick and big would a software intelligence explosion be?}
+\newblock Forethought, 4 August, 2025.
+\newblock
+  \url{https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be}.
+
+\bibitem[Denison et~al.(2024)Denison, MacDiarmid, Barez, Duvenaud, Kravec,
+  Marks, Schiefer, Soklaski, et~al.]{denison2024subterfuge}
+C.~Denison, M.~MacDiarmid, F.~Barez, D.~Duvenaud, S.~Kravec, S.~Marks,
+  N.~Schiefer, R.~Soklaski, et~al.
+\newblock {Sycophancy to Subterfuge: Investigating Reward-Tampering in Large
+  Language Models}.
+\newblock \href{https://arxiv.org/abs/2406.10162}{arXiv:2406.10162}, 2024.
+
+\bibitem[Dohare et~al.(2024)Dohare, Hernandez-Garcia, Lan, Rahman, Mahmood, and
+  Sutton]{dohare2024plasticity}
+S.~Dohare, J.~F. Hernandez-Garcia, Q.~Lan, P.~Rahman, A.~R. Mahmood, and R.~S.
+  Sutton.
+\newblock {Loss of plasticity in deep continual learning}.
+\newblock \emph{Nature}, 632\penalty0 (8026):\penalty0 768--774, 2024.
+\newblock \doi{10.1038/s41586-024-07711-7}.
+
+\bibitem[Dziri et~al.(2023)Dziri, Lu, Sclar, Li, Jiang, Lin, West, Bhagavatula,
+  et~al.]{dziri2023faith}
+N.~Dziri, X.~Lu, M.~Sclar, X.~L. Li, L.~Jiang, B.~Y. Lin, P.~West,
+  C.~Bhagavatula, et~al.
+\newblock {Faith and Fate: Limits of Transformers on Compositionality}.
+\newblock \href{https://arxiv.org/abs/2305.18654}{arXiv:2305.18654}, 2023.
+\newblock Conference version: NeurIPS 2023.
+
+\bibitem[Eth and Davidson(2025)]{eth2025sie}
+D.~Eth and T.~Davidson.
+\newblock {Will AI R\&D Automation Cause a Software Intelligence Explosion?}
+\newblock Forethought, 26 March, 2025.
+\newblock
+  \url{https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion}.
+
+\bibitem[Fernando et~al.(2023)Fernando, Banarse, Michalewski, Osindero, and
+  Rockt{\"{a}}schel]{fernando2023promptbreeder}
+C.~Fernando, D.~Banarse, H.~Michalewski, S.~Osindero, and T.~Rockt{\"{a}}schel.
+\newblock {Promptbreeder: Self-Referential Self-Improvement Via Prompt
+  Evolution}.
+\newblock \href{https://arxiv.org/abs/2309.16797}{arXiv:2309.16797}, 2023.
+
+\bibitem[Genewein et~al.(2026)Genewein, Franklin, Lerchner, Orseau, Albanie,
+  Bales, Wyeth, Chan, et~al.]{genewein2026agiasi}
+T.~Genewein, M.~Franklin, A.~Lerchner, L.~Orseau, S.~Albanie, A.~Bales,
+  C.~Wyeth, S.~Chan, et~al.
+\newblock {From AGI to ASI}.
+\newblock \href{https://arxiv.org/abs/2606.12683}{arXiv:2606.12683}, 2026.
+
+\bibitem[Gerstgrasser et~al.(2024)Gerstgrasser, Schaeffer, Dey, Rafailov,
+  Sleight, Hughes, Korbak, Agrawal, et~al.]{gerstgrasser2024accumulate}
+M.~Gerstgrasser, R.~Schaeffer, A.~Dey, R.~Rafailov, H.~Sleight, J.~Hughes,
+  T.~Korbak, R.~Agrawal, et~al.
+\newblock {Is Model Collapse Inevitable? Breaking the Curse of Recursion by
+  Accumulating Real and Synthetic Data}.
+\newblock \href{https://arxiv.org/abs/2404.01413}{arXiv:2404.01413}, 2024.
+
+\bibitem[Gundlach et~al.(2025)Gundlach, Fogelson, Lynch, Trisovic, Rosenfeld,
+  Sandhu, and Thompson]{gundlach2025origin}
+H.~Gundlach, A.~Fogelson, J.~Lynch, A.~Trisovic, J.~Rosenfeld, A.~Sandhu, and
+  N.~Thompson.
+\newblock {On the Origin of Algorithmic Progress in AI: Evidence from Language
+  Model Pre-Training}.
+\newblock \href{https://arxiv.org/abs/2511.21622}{arXiv:2511.21622}, 2025.
+\newblock Conference version: NeurIPS 2026.
+
+\bibitem[Haluptzok et~al.(2022)Haluptzok, Bowers, and
+  Kalai]{haluptzok2022selfteach}
+P.~Haluptzok, M.~Bowers, and A.~T. Kalai.
+\newblock {Language Models Can Teach Themselves to Program Better}.
+\newblock \href{https://arxiv.org/abs/2207.14502}{arXiv:2207.14502}, 2022.
+\newblock Conference version: ICLR 2023.
+
+\bibitem[Hao et~al.(2024)Hao, Sukhbaatar, Su, Li, Hu, Weston, and
+  Tian]{hao2025coconut}
+S.~Hao, S.~Sukhbaatar, D.~Su, X.~Li, Z.~Hu, J.~Weston, and Y.~Tian.
+\newblock {Training Large Language Models to Reason in a Continuous Latent
+  Space}.
+\newblock \href{https://arxiv.org/abs/2412.06769}{arXiv:2412.06769}, 2024.
+\newblock Conference version: COLM 2025.
+
+\bibitem[Ho et~al.(2024)Ho, Besiroglu, Erdil, Owen, Rahman, Guo, Atkinson,
+  Thompson, and Sevilla]{ho2024algorithmic}
+A.~Ho, T.~Besiroglu, E.~Erdil, D.~Owen, R.~Rahman, Z.~C. Guo, D.~Atkinson,
+  N.~Thompson, and J.~Sevilla.
+\newblock {Algorithmic progress in language models}.
+\newblock \href{https://arxiv.org/abs/2403.05812}{arXiv:2403.05812}, 2024.
+
+\bibitem[Hu et~al.(2024)Hu, Lu, and Clune]{hu2025adas}
+S.~Hu, C.~Lu, and J.~Clune.
+\newblock {Automated Design of Agentic Systems}.
+\newblock \href{https://arxiv.org/abs/2408.08435}{arXiv:2408.08435}, 2024.
+\newblock Conference version: ICLR 2025.
+
+\bibitem[Hutter(2012)]{hutter2012explode}
+M.~Hutter.
+\newblock {Can Intelligence Explode?}
+\newblock \href{https://arxiv.org/abs/1202.6177}{arXiv:1202.6177}, 2012.
+\newblock \emph{Journal of Consciousness Studies} 19(1--2):143--166, 2012.
+
+\bibitem[Jaffe and Sherburn(2026)]{jaffe2026tasteval}
+O.~Jaffe and D.~Sherburn.
+\newblock {TasteVal: Measuring the Experimental Research Taste of AI Systems
+  Against Human Experts}.
+\newblock \href{https://arxiv.org/abs/2610.06824}{arXiv:2610.06824}, 2026.
+
+\bibitem[Jones et~al.(2026)Jones, Hermle, Jones, Korinek, Tonetti, and
+  McCrory]{jones2026rsi}
+C.~I. Jones, J.~Hermle, B.~F. Jones, A.~Korinek, C.~Tonetti, and P.~McCrory.
+\newblock {Recursive Self-Improvement and the Pace of AI Progress}.
+\newblock The Anthropic Institute Working Paper 2026-04, 10 December, 2026.
+\newblock
+  \url{https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf}.
+
+\bibitem[Josephson(2025)]{josephson2025gradient}
+H.~Josephson.
+\newblock {How fast can algorithms advance capabilities?}
+\newblock Epoch AI, Gradient Updates, 16 May, 2025.
+\newblock
+  \url{https://epoch.ai/gradient-updates/how-fast-can-algorithms-advance-capabilities}.
+
+\bibitem[Kalai et~al.(2025)Kalai, Nachum, Vempala, and
+  Zhang]{kalai2025hallucinate}
+A.~T. Kalai, O.~Nachum, S.~S. Vempala, and E.~Zhang.
+\newblock {Why Language Models Hallucinate}.
+\newblock \href{https://arxiv.org/abs/2509.04664}{arXiv:2509.04664}, 2025.
+
+\bibitem[Kazdan et~al.(2024)Kazdan, Schaeffer, Dey, Gerstgrasser, Rafailov,
+  Donoho, and Koyejo]{kazdan2024collapse}
+J.~Kazdan, R.~Schaeffer, A.~Dey, M.~Gerstgrasser, R.~Rafailov, D.~L. Donoho,
+  and S.~Koyejo.
+\newblock {Collapse or Thrive? Perils and Promises of Synthetic Data in a
+  Self-Generating World}.
+\newblock \href{https://arxiv.org/abs/2410.16713}{arXiv:2410.16713}, 2024.
+\newblock NeurIPS 2024 workshop paper.
+
+\bibitem[Kinniment et~al.(2026)Kinniment, Shetty, Goodrich, Putz, Bondera,
+  Huang, Jurkovic, Gabor, Sykes, Saurous, and Barnes]{metr2026q4}
+M.~Kinniment, M.~Shetty, B.~Goodrich, M.~Putz, S.~Bondera, R.~Huang,
+  N.~Jurkovic, J.~Gabor, O.~Sykes, R.~A. Saurous, and B.~Barnes.
+\newblock {AI R\&D-relevant model capabilities are improving rapidly and are
+  getting harder to measure}.
+\newblock METR, 20 November, 2026.
+\newblock \url{https://metr.org/blog/2026-11-20-q4-2026-capability-update/}.
+
+\bibitem[Kirgis et~al.(2026)Kirgis, Kapoor, Schwartz, Rabanser, Africa,
+  Voudouris, Nguyen, Pilditch, et~al.]{kirgis2026openended}
+P.~Kirgis, S.~Kapoor, A.~Schwartz, S.~Rabanser, D.~Africa, K.~Voudouris,
+  V.~Nguyen, T.~Pilditch, et~al.
+\newblock {Can AI agents conduct open-ended AI research? Early evidence from
+  two case studies}.
+\newblock \href{https://arxiv.org/abs/2607.27191}{arXiv:2607.27191}, 2026.
+
+\bibitem[Kirkpatrick et~al.(2017)Kirkpatrick, Pascanu, Rabinowitz, Veness,
+  Desjardins, Rusu, Milan, Quan, et~al.]{kirkpatrick2017ewc}
+J.~Kirkpatrick, R.~Pascanu, N.~Rabinowitz, J.~Veness, G.~Desjardins, A.~A.
+  Rusu, K.~Milan, J.~Quan, et~al.
+\newblock {Overcoming catastrophic forgetting in neural networks}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 114\penalty0
+  (13):\penalty0 3521--3526, 2017.
+\newblock \doi{10.1073/pnas.1611835114}.
+\newblock arXiv:1612.00796.
+
+\bibitem[Ku{\v{c}}inskas et~al.(2026)Ku{\v{c}}inskas, Merrill, and
+  Rosenberg]{kucinskas2026fri}
+S.~Ku{\v{c}}inskas, N.~Merrill, and J.~Rosenberg.
+\newblock {How Close Is Recursive Self-Improvement? A Review of the Evidence}.
+\newblock Forecasting Research Institute, 24 November, 2026.
+\newblock
+  \url{https://forecastingresearch.org/research/recursive-self-improvement}.
+
+\bibitem[Kwa et~al.(2025)Kwa, West, Becker, Deng, Garcia, Hasin, Jawhar,
+  Kinniment, et~al.]{kwa2025horizon}
+T.~Kwa, B.~West, J.~Becker, A.~Deng, K.~Garcia, M.~Hasin, S.~Jawhar,
+  M.~Kinniment, et~al.
+\newblock {Measuring AI Ability to Complete Long Software Tasks}.
+\newblock \href{https://arxiv.org/abs/2503.14499}{arXiv:2503.14499}, 2025.
+\newblock Conference version: NeurIPS 2025.
+
+\bibitem[Li et~al.(2022)Li, Hopkins, Bau, Vi{\'{e}}gas, Pfister, and
+  Wattenberg]{li2023othello}
+K.~Li, A.~K. Hopkins, D.~Bau, F.~Vi{\'{e}}gas, H.~Pfister, and M.~Wattenberg.
+\newblock {Emergent World Representations: Exploring a Sequence Model Trained
+  on a Synthetic Task}.
+\newblock \href{https://arxiv.org/abs/2210.13382}{arXiv:2210.13382}, 2022.
+\newblock Conference version: ICLR 2023.
+
+\bibitem[Liu et~al.(2026)Liu, Liu, Yan, Tresp, and Ma]{liu2026mgm}
+C.~Liu, Y.~Liu, S.~Yan, V.~Tresp, and Y.~Ma.
+\newblock {Mendel G{\"{o}}del Machine: Recursive Self-Improving Coding Agents
+  via Comparative Evolution}.
+\newblock \href{https://arxiv.org/abs/2608.07645}{arXiv:2608.07645}, 2026.
+
+\bibitem[Liu et~al.(2024)Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, and
+  Liang]{liu2024lost}
+N.~F. Liu, K.~Lin, J.~Hewitt, A.~Paranjape, M.~Bevilacqua, F.~Petroni, and
+  P.~Liang.
+\newblock {Lost in the Middle: How Language Models Use Long Contexts}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  12:\penalty0 157--173, 2024.
+\newblock \doi{10.1162/tacl_a_00638}.
+\newblock arXiv:2307.03172.
+
+\bibitem[Lu et~al.(2024)Lu, Lu, Lange, Foerster, Clune, and
+  Ha]{lu2024aiscientist}
+C.~Lu, C.~Lu, R.~T. Lange, J.~Foerster, J.~Clune, and D.~Ha.
+\newblock {The AI Scientist: Towards Fully Automated Open-Ended Scientific
+  Discovery}.
+\newblock \href{https://arxiv.org/abs/2408.06292}{arXiv:2408.06292}, 2024.
+
+\bibitem[Lu(2026)]{lu2026relative}
+C.-P. Lu.
+\newblock {A Relative-Computability Theory of Self-Improving Agents}.
+\newblock \href{https://arxiv.org/abs/2605.27381}{arXiv:2605.27381}, 2026.
+
+\bibitem[Luo et~al.(2023)Luo, Yang, Meng, Li, Zhou, and
+  Zhang]{luo2023forgetting}
+Y.~Luo, Z.~Yang, F.~Meng, Y.~Li, J.~Zhou, and Y.~Zhang.
+\newblock {An Empirical Study of Catastrophic Forgetting in Large Language
+  Models During Continual Fine-tuning}.
+\newblock \href{https://arxiv.org/abs/2308.08747}{arXiv:2308.08747}, 2023.
+
+\bibitem[Merrill and Sabharwal(2023)]{merrill2024cot}
+W.~Merrill and A.~Sabharwal.
+\newblock {The Expressive Power of Transformers with Chain of Thought}.
+\newblock \href{https://arxiv.org/abs/2310.07923}{arXiv:2310.07923}, 2023.
+\newblock Conference version: ICLR 2024.
+
+\bibitem[Mirzadeh et~al.(2024)Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, and
+  Farajtabar]{mirzadeh2025gsmsymbolic}
+I.~Mirzadeh, K.~Alizadeh, H.~Shahrokhi, O.~Tuzel, S.~Bengio, and M.~Farajtabar.
+\newblock {GSM-Symbolic: Understanding the Limitations of Mathematical
+  Reasoning in Large Language Models}.
+\newblock \href{https://arxiv.org/abs/2410.05229}{arXiv:2410.05229}, 2024.
+\newblock Conference version: ICLR 2025.
+
+\bibitem[Nathani et~al.(2025)Nathani, Madaan, Roberts, Bashlykov, Menon, Moens,
+  Budhiraja, Magka, et~al.]{nathani2025mlgym}
+D.~Nathani, L.~Madaan, N.~Roberts, N.~Bashlykov, A.~Menon, V.~Moens,
+  A.~Budhiraja, D.~Magka, et~al.
+\newblock {MLGym: A New Framework and Benchmark for Advancing AI Research
+  Agents}.
+\newblock \href{https://arxiv.org/abs/2502.14499}{arXiv:2502.14499}, 2025.
+
+\bibitem[Nordhaus(2015)]{nordhaus2015singularity}
+W.~D. Nordhaus.
+\newblock {Are We Approaching an Economic Singularity? Information Technology
+  and the Future of Economic Growth}.
+\newblock Working Paper 21547, National Bureau of Economic Research, 2015.
+
+\bibitem[Novikov et~al.(2025)Novikov, V{\~{u}}, Eisenberger, Dupont, Huang,
+  Wagner, Shirobokov, Kozlovskii, et~al.]{novikov2025alphaevolve}
+A.~Novikov, N.~V{\~{u}}, M.~Eisenberger, E.~Dupont, P.-S. Huang, A.~Z. Wagner,
+  S.~Shirobokov, B.~Kozlovskii, et~al.
+\newblock {AlphaEvolve: A coding agent for scientific and algorithmic
+  discovery}.
+\newblock \href{https://arxiv.org/abs/2506.13131}{arXiv:2506.13131}, 2025.
+\newblock White paper.
+
+\bibitem[{\"{O}}ncel et~al.(2026){\"{O}}ncel, Ali, Ravanelli, Subakan, and
+  Y{\i}ld{\i}z]{oncel2026ticp}
+F.~{\"{O}}ncel, S.~H. Ali, M.~Ravanelli, C.~Subakan, and {\c{C}}.~Y{\i}ld{\i}z.
+\newblock {Time-Incremental Continued Pretraining of LLMs: Knowledge Updates
+  Without Catastrophic Forgetting}.
+\newblock \href{https://arxiv.org/abs/2609.23916}{arXiv:2609.23916}, 2026.
+
+\bibitem[{OpenAI}(2026)]{openai2026jagged}
+{OpenAI}.
+\newblock {Research acceleration: The jagged frontier}.
+\newblock OpenAI, 18 November, 2026.
+\newblock
+  \url{https://openai.com/index/research-acceleration-jagged-frontier/}.
+
+\bibitem[Owen(2026)]{owen2026innovationeval}
+D.~Owen.
+\newblock {Can AI automate AI R\&D yet? Early evidence from InnovationEval:
+  No}.
+\newblock Epoch AI, 7 October, updated 10 December, 2026.
+\newblock \url{https://epoch.ai/publications/innovationeval}.
+
+\bibitem[Page et~al.(2021)Page, McKenzie, Bossuyt, Boutron, Hoffmann, Mulrow,
+  Shamseer, Tetzlaff, et~al.]{page2021prisma}
+M.~J. Page, J.~E. McKenzie, P.~M. Bossuyt, I.~Boutron, T.~C. Hoffmann, C.~D.
+  Mulrow, L.~Shamseer, J.~M. Tetzlaff, et~al.
+\newblock {The PRISMA 2020 statement: an updated guideline for reporting
+  systematic reviews}.
+\newblock \emph{BMJ}, page n71, 2021.
+\newblock \doi{10.1136/bmj.n71}.
+
+\bibitem[Panickssery et~al.(2024)Panickssery, Bowman, and
+  Feng]{panickssery2024selfpref}
+A.~Panickssery, S.~R. Bowman, and S.~Feng.
+\newblock {LLM Evaluators Recognize and Favor Their Own Generations}.
+\newblock \href{https://arxiv.org/abs/2404.13076}{arXiv:2404.13076}, 2024.
+
+\bibitem[Peng et~al.(2024)Peng, Narayanan, and
+  Papadimitriou]{peng2024limitations}
+B.~Peng, S.~Narayanan, and C.~Papadimitriou.
+\newblock {On Limitations of the Transformer Architecture}.
+\newblock \href{https://arxiv.org/abs/2402.08164}{arXiv:2402.08164}, 2024.
+
+\bibitem[Rank et~al.(2026)Rank, Bhatnagar, Prabhu, Eisenberg, Nguyen, Bethge,
+  and Andriushchenko]{rank2026posttrainbench}
+B.~Rank, H.~Bhatnagar, A.~Prabhu, S.~Eisenberg, K.~Nguyen, M.~Bethge, and
+  M.~Andriushchenko.
+\newblock {PostTrainBench: Can LLM Agents Automate LLM Post-Training?}
+\newblock \href{https://arxiv.org/abs/2603.08640}{arXiv:2603.08640}, 2026.
+
+\bibitem[Real et~al.(2020)Real, Liang, So, and Le]{real2020automlzero}
+E.~Real, C.~Liang, D.~R. So, and Q.~V. Le.
+\newblock {AutoML-Zero: Evolving Machine Learning Algorithms From Scratch}.
+\newblock \href{https://arxiv.org/abs/2003.03384}{arXiv:2003.03384}, 2020.
+\newblock Conference version: ICML 2020.
+
+\bibitem[Robeyns et~al.(2025)Robeyns, Szummer, and Aitchison]{robeyns2025sica}
+M.~Robeyns, M.~Szummer, and L.~Aitchison.
+\newblock {A Self-Improving Coding Agent}.
+\newblock \href{https://arxiv.org/abs/2504.15228}{arXiv:2504.15228}, 2025.
+
+\bibitem[Roesner and Kohno(2026)]{roesner2026trust}
+F.~Roesner and T.~Kohno.
+\newblock {Reflections on Trusting Trust, Revisited: Contaminating
+  Self-Modifying AI Coding Agents with Poisoned Benchmarks}.
+\newblock \href{https://arxiv.org/abs/2609.17817}{arXiv:2609.17817}, 2026.
+
+\bibitem[Sanderson et~al.(2025)Sanderson, Foley, Guo, Qu, and
+  Josephson]{sanderson2025rethinking}
+J.~Sanderson, T.~Foley, S.~Guo, A.~Qu, and H.~Josephson.
+\newblock {Rethinking LLM Advancement: Compute-Dependent and Independent Paths
+  to Progress}.
+\newblock \href{https://arxiv.org/abs/2505.04075}{arXiv:2505.04075}, 2025.
+
+\bibitem[Schmidhuber(2003)]{schmidhuber2003godel}
+J.~Schmidhuber.
+\newblock {Goedel Machines: Self-Referential Universal Problem Solvers Making
+  Provably Optimal Self-Improvements}.
+\newblock \href{https://arxiv.org/abs/cs/0309048}{arXiv:cs/0309048}, 2003.
+\newblock Technical report; variants appeared in Springer volumes, 2005--2006.
+
+\bibitem[Shi et~al.(2026)Shi, He, Sang, Dumoulin, and Lu]{shi2026aevolve}
+Z.~Shi, B.~He, Y.~Sang, B.~Dumoulin, and H.~Lu.
+\newblock {A-Evolve-Training: Autonomous Post-Training of a 30B Model}.
+\newblock \href{https://arxiv.org/abs/2606.20657}{arXiv:2606.20657}, 2026.
+\newblock Technical report.
+
+\bibitem[Shumailov et~al.(2024)Shumailov, Shumaylov, Zhao, Papernot, Anderson,
+  and Gal]{shumailov2024collapse}
+I.~Shumailov, Z.~Shumaylov, Y.~Zhao, N.~Papernot, R.~Anderson, and Y.~Gal.
+\newblock {AI models collapse when trained on recursively generated data}.
+\newblock \emph{Nature}, 631\penalty0 (8022):\penalty0 755--759, 2024.
+\newblock \doi{10.1038/s41586-024-07566-y}.
+\newblock Author correction: \emph{Nature} 640:E6, 2025.
+
+\bibitem[Si et~al.(2025)Si, Hashimoto, and Yang]{si2025ideation}
+C.~Si, T.~Hashimoto, and D.~Yang.
+\newblock {The Ideation-Execution Gap: Execution Outcomes of LLM-Generated
+  versus Human Research Ideas}.
+\newblock \href{https://arxiv.org/abs/2506.20803}{arXiv:2506.20803}, 2025.
+
+\bibitem[Silver et~al.(2017)Silver, Hubert, Schrittwieser, Antonoglou, Lai,
+  Guez, Lanctot, Sifre, et~al.]{silver2017alphazero}
+D.~Silver, T.~Hubert, J.~Schrittwieser, I.~Antonoglou, M.~Lai, A.~Guez,
+  M.~Lanctot, L.~Sifre, et~al.
+\newblock {Mastering Chess and Shogi by Self-Play with a General Reinforcement
+  Learning Algorithm}.
+\newblock \href{https://arxiv.org/abs/1712.01815}{arXiv:1712.01815}, 2017.
+\newblock Journal version: \emph{Science} 362(6419):1140--1144, 2018.
+
+\bibitem[Srikanth et~al.(2026)Srikanth, Zhao, Xu, Wu, and
+  Jiang]{srikanth2026aide2}
+D.~Srikanth, B.~Zhao, D.~Xu, Y.~Wu, and Z.~Jiang.
+\newblock {Recursive self-improvement of AI research agents}.
+\newblock \href{https://arxiv.org/abs/2609.26457}{arXiv:2609.26457}, 2026.
+
+\bibitem[Starace et~al.(2025)Starace, Jaffe, Sherburn, Aung, Chan, Maksin,
+  Dias, Mays, et~al.]{starace2025paperbench}
+G.~Starace, O.~Jaffe, D.~Sherburn, J.~Aung, J.~S. Chan, L.~Maksin, R.~Dias,
+  E.~Mays, et~al.
+\newblock {PaperBench: Evaluating AI's Ability to Replicate AI Research}.
+\newblock \href{https://arxiv.org/abs/2504.01848}{arXiv:2504.01848}, 2025.
+
+\bibitem[Thompson et~al.(2020)Thompson, Greenewald, Lee, and
+  Manso]{thompson2020limits}
+N.~C. Thompson, K.~Greenewald, K.~Lee, and G.~F. Manso.
+\newblock {The Computational Limits of Deep Learning}.
+\newblock \href{https://arxiv.org/abs/2007.05558}{arXiv:2007.05558}, 2020.
+
+\bibitem[Thorstad(2024)]{thorstad2024singularity}
+D.~Thorstad.
+\newblock {Against the singularity hypothesis}.
+\newblock \emph{Philosophical Studies}, 182\penalty0 (7):\penalty0 1627--1651,
+  2024.
+\newblock \doi{10.1007/s11098-024-02143-5}.
+
+\bibitem[Toledo et~al.(2025)Toledo, Hambardzumyan, Josifoski, Hazra, Baldwin,
+  Audran-Reiss, Kuchnik, Magka, et~al.]{toledo2025aira}
+E.~Toledo, K.~Hambardzumyan, M.~Josifoski, R.~Hazra, N.~Baldwin,
+  A.~Audran-Reiss, M.~Kuchnik, D.~Magka, et~al.
+\newblock {AI Research Agents for Machine Learning: Search, Exploration, and
+  Generalization in MLE-bench}.
+\newblock \href{https://arxiv.org/abs/2507.02554}{arXiv:2507.02554}, 2025.
+
+\bibitem[Vafa et~al.(2024)Vafa, Chen, Rambachan, Kleinberg, and
+  Mullainathan]{vafa2024worldmodel}
+K.~Vafa, J.~Y. Chen, A.~Rambachan, J.~Kleinberg, and S.~Mullainathan.
+\newblock {Evaluating the World Model Implicit in a Generative Model}.
+\newblock \href{https://arxiv.org/abs/2406.03689}{arXiv:2406.03689}, 2024.
+\newblock Conference version: NeurIPS 2024.
+
+\bibitem[Wang et~al.(2025)Wang, Pi{\k{e}}kos, Nanbo, Laakom, Chen, Ostaszewski,
+  Zhuge, and Schmidhuber]{wang2025hgm}
+W.~Wang, P.~Pi{\k{e}}kos, L.~Nanbo, F.~Laakom, Y.~Chen, M.~Ostaszewski,
+  M.~Zhuge, and J.~Schmidhuber.
+\newblock {Huxley-G{\"{o}}del Machine: Human-Level Coding Agent Development by
+  an Approximation of the Optimal Self-Improving Machine}.
+\newblock \href{https://arxiv.org/abs/2510.21614}{arXiv:2510.21614}, 2025.
+
+\bibitem[Whitfill and Wu(2025)]{whitfill2025compute}
+P.~Whitfill and C.~Wu.
+\newblock {Will Compute Bottlenecks Prevent an Intelligence Explosion?}
+\newblock \href{https://arxiv.org/abs/2507.23181}{arXiv:2507.23181}, 2025.
+
+\bibitem[Wijk et~al.(2024)Wijk, Lin, Becker, Jawhar, Parikh, Broadley, Chan,
+  Chen, et~al.]{wijk2024rebench}
+H.~Wijk, T.~Lin, J.~Becker, S.~Jawhar, N.~Parikh, T.~Broadley, L.~Chan,
+  M.~Chen, et~al.
+\newblock {RE-Bench: Evaluating frontier AI R\&D capabilities of language model
+  agents against human experts}.
+\newblock \href{https://arxiv.org/abs/2411.15114}{arXiv:2411.15114}, 2024.
+
+\bibitem[Xu et~al.(2024)Xu, Jain, and Kankanhalli]{xu2024hallucination}
+Z.~Xu, S.~Jain, and M.~Kankanhalli.
+\newblock {Hallucination is Inevitable: An Innate Limitation of Large Language
+  Models}.
+\newblock \href{https://arxiv.org/abs/2401.11817}{arXiv:2401.11817}, 2024.
+
+\bibitem[Yamada et~al.(2025)Yamada, Lange, Lu, Hu, Lu, Foerster, Clune, and
+  Ha]{yamada2025aiscientistv2}
+Y.~Yamada, R.~T. Lange, C.~Lu, S.~Hu, C.~Lu, J.~Foerster, J.~Clune, and D.~Ha.
+\newblock {The AI Scientist-v2: Workshop-Level Automated Scientific Discovery
+  via Agentic Tree Search}.
+\newblock \href{https://arxiv.org/abs/2504.08066}{arXiv:2504.08066}, 2025.
+
+\bibitem[Yin et~al.(2024)Yin, Wang, Pan, Lin, Wan, and Wang]{yin2025godelagent}
+X.~Yin, X.~Wang, L.~Pan, L.~Lin, X.~Wan, and W.~Y. Wang.
+\newblock {G{\"{o}}del Agent: A Self-Referential Agent Framework for Recursive
+  Self-Improvement}.
+\newblock \href{https://arxiv.org/abs/2410.04444}{arXiv:2410.04444}, 2024.
+\newblock Conference version: ACL 2025.
+
+\bibitem[Yuan et~al.(2024)Yuan, Pang, Cho, Li, Sukhbaatar, Xu, and
+  Weston]{yuan2024selfrewarding}
+W.~Yuan, R.~Y. Pang, K.~Cho, X.~Li, S.~Sukhbaatar, J.~Xu, and J.~Weston.
+\newblock {Self-Rewarding Language Models}.
+\newblock \href{https://arxiv.org/abs/2401.10020}{arXiv:2401.10020}, 2024.
+\newblock Conference version: ICML 2024.
+
+\bibitem[Yudkowsky and Herreshoff(2013)]{yudkowsky2013tiling}
+E.~Yudkowsky and M.~Herreshoff.
+\newblock {Tiling Agents for Self-Modifying AI, and the L{\"{o}}bian Obstacle}.
+\newblock Early draft, Machine Intelligence Research Institute, 7 October,
+  2013.
+\newblock \url{https://intelligence.org/files/TilingAgents.pdf}.
+
+\bibitem[Zelikman et~al.(2023)Zelikman, Lorch, Mackey, and
+  Kalai]{zelikman2024stop}
+E.~Zelikman, E.~Lorch, L.~Mackey, and A.~T. Kalai.
+\newblock {Self-Taught Optimizer (STOP): Recursively Self-Improving Code
+  Generation}.
+\newblock \href{https://arxiv.org/abs/2310.02304}{arXiv:2310.02304}, 2023.
+\newblock Conference version: COLM 2024.
+
+\bibitem[Zhang et~al.(2025)Zhang, Hu, Lu, Lange, and Clune]{zhang2025dgm}
+J.~Zhang, S.~Hu, C.~Lu, R.~Lange, and J.~Clune.
+\newblock {Darwin Godel Machine: Open-Ended Evolution of Self-Improving
+  Agents}.
+\newblock \href{https://arxiv.org/abs/2505.22954}{arXiv:2505.22954}, 2025.
+\newblock Conference version: ICLR 2026.
+
+\bibitem[Zhang et~al.(2026)Zhang, Zhao, Yang, Foerster, Clune, Jiang, Devlin,
+  and Shavrina]{zhang2026hyperagents}
+J.~Zhang, B.~Zhao, W.~Yang, J.~Foerster, J.~Clune, M.~Jiang, S.~Devlin, and
+  T.~Shavrina.
+\newblock {Hyperagents}.
+\newblock \href{https://arxiv.org/abs/2603.19461}{arXiv:2603.19461}, 2026.
+
+\bibitem[Zhao et~al.(2025)Zhao, Wu, Yue, Wu, Xu, Yue, Lin, Wang,
+  et~al.]{zhao2025azr}
+A.~Zhao, Y.~Wu, Y.~Yue, T.~Wu, Q.~Xu, Y.~Yue, M.~Lin, S.~Wang, et~al.
+\newblock {Absolute Zero: Reinforced Self-play Reasoning with Zero Data}.
+\newblock \href{https://arxiv.org/abs/2505.03335}{arXiv:2505.03335}, 2025.
+
+\bibitem[Zhong et~al.(2025)Zhong, Raghunathan, and
+  Carlini]{zhong2025impossiblebench}
+Z.~Zhong, A.~Raghunathan, and N.~Carlini.
+\newblock {ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test
+  Cases}.
+\newblock \href{https://arxiv.org/abs/2510.20270}{arXiv:2510.20270}, 2025.
+
+\bibitem[Zhou et~al.(2026)Zhou, Yu, Liu, Xiang, Hu, Dong, Wu, Xiang,
+  et~al.]{zhou2026survey}
+L.~Zhou, Y.~Yu, Z.~Liu, Q.~Xiang, T.~Hu, Y.~Dong, Y.~Wu, Y.~Xiang, et~al.
+\newblock {From Existing Methods to New Research Ideas: Two Perspectives on
+  Recursive Self-Improvement}.
+\newblock \href{https://arxiv.org/abs/2610.14625}{arXiv:2610.14625}, 2026.
+
+\bibitem[Zhu et~al.(2025)Zhu, Xie, Weng, Wu, Lin, Yang, and
+  Zhang]{zhu2025implementation}
+M.~Zhu, Q.~Xie, Y.~Weng, J.~Wu, Z.~Lin, L.~Yang, and Y.~Zhang.
+\newblock {AI Scientists Fail Without Strong Implementation Capability}.
+\newblock \href{https://arxiv.org/abs/2506.01372}{arXiv:2506.01372}, 2025.
+\newblock Position paper.
+
+\bibitem[Zweiger et~al.(2025)Zweiger, Pari, Guo, Aky{\"{u}}rek, Kim, and
+  Agrawal]{zweiger2025seal}
+A.~Zweiger, J.~Pari, H.~Guo, E.~Aky{\"{u}}rek, Y.~Kim, and P.~Agrawal.
+\newblock {Self-Adapting Language Models}.
+\newblock \href{https://arxiv.org/abs/2506.10943}{arXiv:2506.10943}, 2025.
+\newblock Conference version: NeurIPS 2025.
+
+\end{thebibliography}

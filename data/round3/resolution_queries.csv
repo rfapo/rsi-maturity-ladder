@@ -1,0 +1,15 @@
+key,record,surname,year,query_arxiv,query_openalex,query_crossref
+r1_romera_paredes_et_al_2023,Romera-Paredes et al. (2023),Romera-Paredes,2023,,mathematical discoveries from program search with large language models,mathematical discoveries from program search with large language models Romera-Paredes
+r1_huang_et_al_2023,Huang et al. (2023),Huang,2023,"all:""large language models cannot self-correct reasoning yet""",large language models cannot self-correct reasoning yet,
+r1_chan_et_al_2026,Chan et al. (2026),Chan,2026,"au:Chan AND all:""recursive self-improvement""",Chan 2026 recursive self-improvement AI agents evaluation,Chan 2026 recursive self-improvement artificial intelligence
+r1_pan_et_al_2024,Pan et al. (2024),Pan,2024,"all:""in-context reward hacking""",feedback loops with language models drive in-context reward hacking,
+r1_shojaee_et_al_2025,Shojaee et al. (2025),Shojaee,2025,"au:Shojaee AND all:""illusion of thinking""",the illusion of thinking understanding the strengths and limitations of reasoning models,
+r1_turpin_et_al_2023,Turpin et al. (2023),Turpin,2023,"all:""language models don't always say what they think""",language models don't always say what they think unfaithful explanations chain-of-thought,
+r1_fallenstein_and_soares_2014,Fallenstein and Soares (2014),Fallenstein,2014,,problems of self-reference in self-improving space-time embedded intelligence,problems of self-reference in self-improving space-time embedded intelligence Fallenstein
+r1_chalmers_2010,Chalmers (2010),Chalmers,2010,,the singularity a philosophical analysis Chalmers,the singularity a philosophical analysis Chalmers 2010
+r1_good_1965,Good (1965),Good,1965,,speculations concerning the first ultraintelligent machine,speculations concerning the first ultraintelligent machine Good
+r1_yudkowsky_2013,Yudkowsky (2013),Yudkowsky,2013,,intelligence explosion microeconomics Yudkowsky,intelligence explosion microeconomics Yudkowsky
+r1_trammell_and_korinek_2023,Trammell and Korinek (2023),Trammell,2023,,economic growth under transformative AI Trammell Korinek,economic growth under transformative AI Trammell Korinek
+r1_davidson_2023,Davidson (2023),Davidson,2023,,what a compute-centric framework says about takeoff speeds Davidson,compute-centric framework takeoff speeds Davidson
+r1_halperin_et_al_2024,Halperin et al. (2024),Halperin,2024,,transformative AI existential risk and real interest rates Halperin,transformative AI existential risk real interest rates Halperin
+r1_yampolskiy_2015,Yampolskiy (2015),Yampolskiy,2015,"au:Yampolskiy AND all:""recursively self-improving""",on the limits of recursively self-improving AGI Yampolskiy,on the limits of recursively self-improving AGI Yampolskiy

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite both the manuscript and this evidence-review package."
+title: "On the Viability of Recursive Self-Improvement in AI: evidence-review package"
+abstract: >-
+  Evidence-review package for "On the Viability of Recursive Self-Improvement
+  in AI: A Maturity Ladder and a Structured Evidence Review" (version 2).
+  Defines an operational maturity ladder (L0-L5) for recursive
+  self-improvement claims, maps 107 studies across seven axes into evidence
+  strata, and audits every quoted number against its source. Contains the
+  manuscript sources, the coded corpus, a retrieval agent that rebuilds the
+  full-text corpus from open-access locations with a complete request log,
+  the round-3 screening of previously unopened records, and a test suite
+  that checks every count quoted in the manuscript against the data.
+type: software
+authors:
+  - family-names: "Paiva"
+    given-names: "Rodrigo"
+    email: "rfapo@cesar.school"
+    affiliation: "CESAR School, Recife, Brazil"
+version: "2.1.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/rfapo/rsi-maturity-ladder"
+keywords:
+  - recursive self-improvement
+  - self-improving AI
+  - intelligence explosion
+  - evidence review
+  - maturity ladder
+  - large language models
+  - AI agents
+  - reproducibility
+preferred-citation:
+  type: article
+  title: >-
+    On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder
+    and a Structured Evidence Review
+  authors:
+    - family-names: "Paiva"
+      given-names: "Rodrigo"
+      email: "rfapo@cesar.school"
+      affiliation: "CESAR School, Recife, Brazil"
+  year: 2026
+  month: 12

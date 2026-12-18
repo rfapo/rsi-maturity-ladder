@@ -1,0 +1,47 @@
+name: reproduce
+
+# Asserts that the committed data still reproduce every count quoted in the
+# manuscript, and that the manuscript builds from source. The corpus download
+# is NOT run in CI (it fetches ~120 third-party PDFs); run `make corpus`
+# locally to rebuild it.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install test dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check the committed data against the manuscript counts
+        run: python -m pytest tests/ -q
+
+  paper:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the manuscript
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: paper
+          root_file: main.tex
+          latexmk_use_xelatex: false
+
+      - name: Upload the PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: rsi-maturity-ladder-pdf
+          path: paper/main.pdf

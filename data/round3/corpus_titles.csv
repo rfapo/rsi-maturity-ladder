@@ -1,0 +1,108 @@
+bibkey,label,source,title
+zelikman2024stop,STOP,arXiv:2310.02304,Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation
+fernando2023promptbreeder,Promptbreeder,arXiv:2309.16797,Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution
+hu2025adas,ADAS,arXiv:2408.08435,Automated Design of Agentic Systems
+yin2025godelagent,Gödel Agent,arXiv:2410.04444,"G \"" o del Agent: A Self-Referential Agent Framework for Recursive Self-Improvement"
+robeyns2025sica,SICA,arXiv:2504.15228,A Self-Improving Coding Agent
+zhang2025dgm,DGM,arXiv:2505.22954,Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents
+wang2025hgm,HGM,arXiv:2510.21614,"Huxley-G \"" o del Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine"
+zhang2026hyperagents,Hyperagents,arXiv:2603.19461,Hyperagents
+liu2026mgm,Mendel Gödel Machine,arXiv:2608.07645,"Mendel G \"" o del Machine: Recursive Self-Improving Coding Agents via Comparative Evolution"
+srikanth2026aide2,AIDE²,arXiv:2609.26457,Recursive self-improvement of AI research agents
+novikov2025alphaevolve,AlphaEvolve,arXiv:2506.13131,AlphaEvolve: A coding agent for scientific and algorithmic discovery
+yuan2024selfrewarding,Self-Rewarding LMs,arXiv:2401.10020,Self-Rewarding Language Models
+haluptzok2022selfteach,Haluptzok et al.,arXiv:2207.14502,Language Models Can Teach Themselves to Program Better
+zhao2025azr,AZR,arXiv:2505.03335,Absolute Zero: Reinforced Self-play Reasoning with Zero Data
+zweiger2025seal,SEAL,arXiv:2506.10943,Self-Adapting Language Models
+shi2026aevolve,A-Evolve-Training,arXiv:2606.20657,A-Evolve-Training: Autonomous Post-Training of a 30B Model
+silver2017alphazero,AlphaZero,arXiv:1712.01815,Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm
+real2020automlzero,AutoML-Zero,arXiv:2003.03384,AutoML-Zero: Evolving Machine Learning Algorithms From Scratch
+chen2026audit,"Chen, Zhu and Zheng",arXiv:2610.27610,"Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims"
+wijk2024rebench,RE-Bench,arXiv:2411.15114,RE-Bench: Evaluating frontier AI R\&D capabilities of language model agents against human experts
+kwa2025horizon,Kwa et al.,arXiv:2503.14499,Measuring AI Ability to Complete Long Software Tasks
+metr2026q4,METR Q4 2026 update,web,AI R\&D-relevant model capabilities are improving rapidly and are getting harder to measure
+chan2025mlebench,MLE-bench,arXiv:2410.07095,MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering
+starace2025paperbench,PaperBench,arXiv:2504.01848,PaperBench: Evaluating AI's Ability to Replicate AI Research
+nathani2025mlgym,MLGym,arXiv:2502.14499,MLGym: A New Framework and Benchmark for Advancing AI Research Agents
+toledo2025aira,Toledo et al.,arXiv:2507.02554,"AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench"
+rank2026posttrainbench,PostTrainBench,arXiv:2603.08640,PostTrainBench: Can LLM Agents Automate LLM Post-Training?
+jaffe2026tasteval,TasteVal,arXiv:2610.06824,TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts
+owen2026innovationeval,InnovationEval,web,Can AI automate AI R\&D yet? Early evidence from InnovationEval: No
+kirgis2026openended,Kirgis et al.,arXiv:2607.27191,Can AI agents conduct open-ended AI research? Early evidence from two case studies
+si2025ideation,Si et al.,arXiv:2506.20803,The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas
+lu2024aiscientist,AI Scientist,arXiv:2408.06292,The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery
+yamada2025aiscientistv2,AI Scientist-v2,arXiv:2504.08066,The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
+beel2025sakana,Beel et al.,arXiv:2502.14297,"Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?"
+zhu2025implementation,Zhu et al.,arXiv:2506.01372,AI Scientists Fail Without Strong Implementation Capability
+becker2025rct,Becker et al.,arXiv:2507.09089,Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+metr2026anthropic,METR assessment of Anthropic,web,Independent Assessment of AI R\&D Acceleration at Anthropic in October 2026
+anthropic2026index,Anthropic R&D Automation Index,web,Measurements for understanding the pace of AI development inside frontier labs
+openai2026jagged,OpenAI acceleration report,web,Research acceleration: The jagged frontier
+shumailov2024collapse,Shumailov et al.,doi:10.1038/s41586-024-07566-y,AI models collapse when trained on recursively generated data
+alemohammad2023mad,Alemohammad et al.,arXiv:2307.01850,Self-Consuming Generative Models Go MAD
+gerstgrasser2024accumulate,Gerstgrasser et al.,arXiv:2404.01413,Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data
+kazdan2024collapse,Kazdan et al.,arXiv:2410.16713,Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World
+dohare2024plasticity,Dohare et al.,doi:10.1038/s41586-024-07711-7,Loss of plasticity in deep continual learning
+kirkpatrick2017ewc,Kirkpatrick et al.,doi:10.1073/pnas.1611835114,Overcoming catastrophic forgetting in neural networks
+luo2023forgetting,Luo et al.,arXiv:2308.08747,An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning
+oncel2026ticp,Öncel et al.,arXiv:2609.23916,Time-Incremental Continued Pretraining of LLMs: Knowledge Updates Without Catastrophic Forgetting
+zhong2025impossiblebench,ImpossibleBench,arXiv:2510.20270,ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases
+bondarenko2025specgaming,Bondarenko et al.,arXiv:2502.13295,Demonstrating specification gaming in reasoning models
+denison2024subterfuge,Denison et al.,arXiv:2406.10162,Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models
+panickssery2024selfpref,Panickssery et al.,arXiv:2404.13076,LLM Evaluators Recognize and Favor Their Own Generations
+chen2025cot,Chen et al.,arXiv:2505.05410,Reasoning Models Don't Always Say What They Think
+roesner2026trust,Roesner and Kohno,arXiv:2609.17817,"Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks"
+xu2024hallucination,Xu et al.,arXiv:2401.11817,Hallucination is Inevitable: An Innate Limitation of Large Language Models
+kalai2025hallucinate,Kalai et al.,arXiv:2509.04664,Why Language Models Hallucinate
+merrill2024cot,Merrill and Sabharwal,arXiv:2310.07923,The Expressive Power of Transformers with Chain of Thought
+peng2024limitations,Peng et al.,arXiv:2402.08164,On Limitations of the Transformer Architecture
+dziri2023faith,Dziri et al.,arXiv:2305.18654,Faith and Fate: Limits of Transformers on Compositionality
+mirzadeh2025gsmsymbolic,GSM-Symbolic,arXiv:2410.05229,GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models
+vafa2024worldmodel,Vafa et al.,arXiv:2406.03689,Evaluating the World Model Implicit in a Generative Model
+li2023othello,Li et al.,arXiv:2210.13382,Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task
+hao2025coconut,Hao et al.,arXiv:2412.06769,Training Large Language Models to Reason in a Continuous Latent Space
+liu2024lost,Liu et al.,doi:10.1162/tacl_a_00638,Lost in the Middle: How Language Models Use Long Contexts
+schmidhuber2003godel,Schmidhuber,arXiv:cs/0309048,Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements
+yudkowsky2013tiling,Yudkowsky and Herreshoff,web,"Tiling Agents for Self-Modifying AI, and the L \"" o bian Obstacle"
+lu2026relative,Lu,arXiv:2605.27381,A Relative-Computability Theory of Self-Improving Agents
+burtsev2026criticality,Burtsev,arXiv:2609.00137,Recursive Criticality of AI Self-Improvement
+hutter2012explode,Hutter,arXiv:1202.6177,Can Intelligence Explode?
+genewein2026agiasi,Genewein et al.,arXiv:2606.12683,From AGI to ASI
+thorstad2024singularity,Thorstad,doi:10.1007/s11098-024-02143-5,Against the singularity hypothesis
+bloom2020ideas,Bloom et al.,doi:10.1257/aer.20180338,Are Ideas Getting Harder to Find?
+besiroglu2024returns,"Besiroglu, Erdil and Ho",web,Do the returns to software R\&D point towards a singularity?
+eth2025sie,Eth and Davidson,web,Will AI R\&D Automation Cause a Software Intelligence Explosion?
+davidson2025quick,Davidson and Houlden,web,How quick and big would a software intelligence explosion be?
+whitfill2025compute,Whitfill and Wu,arXiv:2507.23181,Will Compute Bottlenecks Prevent an Intelligence Explosion?
+cunningham2026economics,Cunningham et al.,arXiv:2609.15802,The Economics of Recursive Self-Improvement
+jones2026rsi,Jones et al.,web,Recursive Self-Improvement and the Pace of AI Progress
+ho2024algorithmic,Ho et al.,arXiv:2403.05812,Algorithmic progress in language models
+sanderson2025rethinking,Sanderson et al.,arXiv:2505.04075,Rethinking LLM Advancement: Compute-Dependent and Independent Paths to Progress
+gundlach2025origin,Gundlach et al.,arXiv:2511.21622,On the Origin of Algorithmic Progress in AI: Evidence from Language Model Pre-Training
+thompson2020limits,Thompson et al.,arXiv:2007.05558,The Computational Limits of Deep Learning
+surina2026waiting,Surina et al.,arXiv:2612.06167,Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
+li2026errorbooks,Li et al.,arXiv:2612.16674,"Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books"
+xu2026specrsi,SpecRSI,arXiv:2610.16491,"Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems"
+lu2026rsiopt,RSI-Opt,arXiv:2610.32026,RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training
+kim2026metan,Meta^n,arXiv:2608.24735,Meta$^n$: Recursive Self-Improvement through Emergent Depth
+zelikman2022star,STaR,arXiv:2203.14465,STaR: Bootstrapping Reasoning With Reasoning
+chen2024spin,SPIN,arXiv:2401.01335,Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models
+dong2024synpo,SynPO,arXiv:2410.06961,Self-Boosting Large Language Models with Synthetic Preference Data
+andukuri2024stargate,STaR-GATE,arXiv:2403.19154,STaR-GATE: Teaching Language Models to Ask Clarifying Questions
+qu2024rise,RISE,arXiv:2407.18219,Recursive Introspection: Teaching Language Model Agents How to Self-Improve
+madaan2023selfrefine,Self-Refine,arXiv:2303.17651,Self-Refine: Iterative Refinement with Self-Feedback
+shinn2023reflexion,Reflexion,arXiv:2303.11366,Reflexion: Language Agents with Verbal Reinforcement Learning
+stroganov2026modify,Stroganov,arXiv:2611.01304,"When LLMs Modify Themselves: Convergence, Values, and Stopping in Iterative Self-Improvement"
+du2026rsimaster,RSI-Master,arXiv:2609.35561,RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement
+sun2026reproboundary,ReproBoundary,arXiv:2612.03381,ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?
+fu2025selfverification,Fu et al.,NeurIPS 2025 proceedings,Self-Verification Provably Prevents Model Collapse in Recursive Synthetic Training
+feng2024beyond,Feng et al.,arXiv:2406.07515,Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification
+yi2025escaping,Yi et al.,arXiv:2510.16657,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence
+nakamura2026selftraining,Nakamura et al.,ACL Anthology 2026.findings-eacl.213,Demystifying Mixed Outcomes of Self-Training: Pre-training Analyses on Non-Toy LLMs
+gallego2025ssc,Gallego,arXiv:2507.18742,Specification Self-Correction: Mitigating In-Context Reward Hacking Through Test-Time Refinement
+huang2023selfcorrect,Huang et al.,arXiv:2310.01798,Large Language Models Cannot Self-Correct Reasoning Yet
+wu2024proco,Wu et al.,arXiv:2405.14092,Large Language Models Can Self-Correct with Key Condition Verification
+stav2026selfcorrection,Stav et al.,arXiv:2606.23196,When Does Intrinsic Self-Correction Help? A Task-Sensitive Analysis
+zhang2026revisions,Zhang,arXiv:2609.35832,When Should LLMs Trust Their Own Revisions? A Risk-Aware Study of Intrinsic Self-Correction
+gumbau2026unverifiability,Gumbau Mezquita,arXiv:2606.28639,Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems
+yampolskiy2015limits,Yampolskiy,AGI-15 proceedings,On the Limits of Recursively Self-Improving AGI

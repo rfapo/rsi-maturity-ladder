@@ -1,0 +1,118 @@
+bibkey,identifier,registry_or_source,registry_title,first_author,year,verdict
+zelikman2024stop,arXiv:2310.02304,arXiv API,Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation,Eric Zelikman,2023,matches
+fernando2023promptbreeder,arXiv:2309.16797,arXiv API,Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution,Chrisantha Fernando,2023,matches
+hu2025adas,arXiv:2408.08435,arXiv API,Automated Design of Agentic Systems,Shengran Hu,2024,matches
+yin2025godelagent,arXiv:2410.04444,arXiv API,Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement,Xunjian Yin,2024,matches
+robeyns2025sica,arXiv:2504.15228,arXiv API,A Self-Improving Coding Agent,Maxime Robeyns,2025,matches
+zhang2025dgm,arXiv:2505.22954,arXiv API,Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,Jenny Zhang,2025,matches
+wang2025hgm,arXiv:2510.21614,arXiv API,Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine,Wenyi Wang,2025,matches
+zhang2026hyperagents,arXiv:2603.19461,arXiv API,Hyperagents,Jenny Zhang,2026,matches
+liu2026mgm,arXiv:2608.07645,arXiv API,Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution,Changzhi Liu,2026,matches
+srikanth2026aide2,arXiv:2609.26457,arXiv API,Recursive self-improvement of AI research agents,Dhruv Srikanth,2026,matches
+novikov2025alphaevolve,arXiv:2506.13131,arXiv API,AlphaEvolve: A coding agent for scientific and algorithmic discovery,Alexander Novikov,2025,matches
+yuan2024selfrewarding,arXiv:2401.10020,arXiv API,Self-Rewarding Language Models,Weizhe Yuan,2024,matches
+haluptzok2022selfteach,arXiv:2207.14502,arXiv API,Language Models Can Teach Themselves to Program Better,Patrick Haluptzok,2022,matches
+zhao2025azr,arXiv:2505.03335,arXiv API,Absolute Zero: Reinforced Self-play Reasoning with Zero Data,Andrew Zhao,2025,matches
+zweiger2025seal,arXiv:2506.10943,arXiv API,Self-Adapting Language Models,Adam Zweiger,2025,matches
+shi2026aevolve,arXiv:2606.20657,arXiv API,A-Evolve-Training: Autonomous Post-Training of a 30B Model,Zhan Shi,2026,matches
+silver2017alphazero,arXiv:1712.01815,arXiv API,Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm,David Silver,2017,matches
+real2020automlzero,arXiv:2003.03384,arXiv API,AutoML-Zero: Evolving Machine Learning Algorithms From Scratch,Esteban Real,2020,matches
+chen2026audit,arXiv:2610.27610,arXiv API,"Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",Zihan Chen,2026,matches
+wijk2024rebench,arXiv:2411.15114,arXiv API,RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts,Hjalmar Wijk,2024,matches
+kwa2025horizon,arXiv:2503.14499,arXiv API,Measuring AI Ability to Complete Long Software Tasks,Thomas Kwa,2025,matches
+chan2025mlebench,arXiv:2410.07095,arXiv API,MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering,Jun Shern Chan,2024,matches
+starace2025paperbench,arXiv:2504.01848,arXiv API,PaperBench: Evaluating AI's Ability to Replicate AI Research,Giulio Starace,2025,matches
+nathani2025mlgym,arXiv:2502.14499,arXiv API,MLGym: A New Framework and Benchmark for Advancing AI Research Agents,Deepak Nathani,2025,matches
+toledo2025aira,arXiv:2507.02554,arXiv API,"AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench",Edan Toledo,2025,matches
+rank2026posttrainbench,arXiv:2603.08640,arXiv API,PostTrainBench: Can LLM Agents Automate LLM Post-Training?,Ben Rank,2026,matches
+jaffe2026tasteval,arXiv:2610.06824,arXiv API,TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts,Oliver Jaffe,2026,matches
+kirgis2026openended,arXiv:2607.27191,arXiv API,Can AI agents conduct open-ended AI research? Early evidence from two case studies,Peter Kirgis,2026,matches
+si2025ideation,arXiv:2506.20803,arXiv API,The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas,Chenglei Si,2025,matches
+lu2024aiscientist,arXiv:2408.06292,arXiv API,The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,Chris Lu,2024,matches
+yamada2025aiscientistv2,arXiv:2504.08066,arXiv API,The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Yutaro Yamada,2025,matches
+beel2025sakana,arXiv:2502.14297,arXiv API,"Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?",Joeran Beel,2025,matches
+zhu2025implementation,arXiv:2506.01372,arXiv API,AI Scientists Fail Without Strong Implementation Capability,Minjun Zhu,2025,matches
+becker2025rct,arXiv:2507.09089,arXiv API,Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity,Joel Becker,2025,matches
+alemohammad2023mad,arXiv:2307.01850,arXiv API,Self-Consuming Generative Models Go MAD,Sina Alemohammad,2023,matches
+gerstgrasser2024accumulate,arXiv:2404.01413,arXiv API,Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data,Matthias Gerstgrasser,2024,matches
+kazdan2024collapse,arXiv:2410.16713,arXiv API,Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World,Joshua Kazdan,2024,matches
+luo2023forgetting,arXiv:2308.08747,arXiv API,An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning,Yun Luo,2023,matches
+oncel2026ticp,arXiv:2609.23916,arXiv API,Time-Incremental Continued Pretraining of LLMs: Knowledge Updates Without Catastrophic Forgetting,Fırat Öncel,2026,matches
+zhong2025impossiblebench,arXiv:2510.20270,arXiv API,ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases,Ziqian Zhong,2025,matches
+bondarenko2025specgaming,arXiv:2502.13295,arXiv API,Demonstrating specification gaming in reasoning models,Alexander Bondarenko,2025,matches
+denison2024subterfuge,arXiv:2406.10162,arXiv API,Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models,Carson Denison,2024,matches
+panickssery2024selfpref,arXiv:2404.13076,arXiv API,LLM Evaluators Recognize and Favor Their Own Generations,Arjun Panickssery,2024,matches
+chen2025cot,arXiv:2505.05410,arXiv API,Reasoning Models Don't Always Say What They Think,Yanda Chen,2025,matches
+roesner2026trust,arXiv:2609.17817,arXiv API,"Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks",Franziska Roesner,2026,matches
+xu2024hallucination,arXiv:2401.11817,arXiv API,Hallucination is Inevitable: An Innate Limitation of Large Language Models,Ziwei Xu,2024,matches
+kalai2025hallucinate,arXiv:2509.04664,arXiv API,Why Language Models Hallucinate,Adam Tauman Kalai,2025,matches
+merrill2024cot,arXiv:2310.07923,arXiv API,The Expressive Power of Transformers with Chain of Thought,William Merrill,2023,matches
+peng2024limitations,arXiv:2402.08164,arXiv API,On Limitations of the Transformer Architecture,Binghui Peng,2024,matches
+dziri2023faith,arXiv:2305.18654,arXiv API,Faith and Fate: Limits of Transformers on Compositionality,Nouha Dziri,2023,matches
+mirzadeh2025gsmsymbolic,arXiv:2410.05229,arXiv API,GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models,Iman Mirzadeh,2024,matches
+vafa2024worldmodel,arXiv:2406.03689,arXiv API,Evaluating the World Model Implicit in a Generative Model,Keyon Vafa,2024,matches
+li2023othello,arXiv:2210.13382,arXiv API,Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task,Kenneth Li,2022,matches
+hao2025coconut,arXiv:2412.06769,arXiv API,Training Large Language Models to Reason in a Continuous Latent Space,Shibo Hao,2024,matches
+schmidhuber2003godel,arXiv:cs/0309048,arXiv API,Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements,Juergen Schmidhuber,2003,matches
+lu2026relative,arXiv:2605.27381,arXiv API,A Relative-Computability Theory of Self-Improving Agents,Chien-Ping Lu,2026,matches
+burtsev2026criticality,arXiv:2609.00137,arXiv API,Recursive Criticality of AI Self-Improvement,Mikhail Burtsev,2026,matches
+hutter2012explode,arXiv:1202.6177,arXiv API,Can Intelligence Explode?,Marcus Hutter,2012,matches
+genewein2026agiasi,arXiv:2606.12683,arXiv API,From AGI to ASI,Tim Genewein,2026,matches
+whitfill2025compute,arXiv:2507.23181,arXiv API,Will Compute Bottlenecks Prevent an Intelligence Explosion?,Parker Whitfill,2025,matches
+cunningham2026economics,arXiv:2609.15802,arXiv API,The Economics of Recursive Self-Improvement,Tom Cunningham,2026,matches
+ho2024algorithmic,arXiv:2403.05812,arXiv API,Algorithmic progress in language models,Anson Ho,2024,matches
+sanderson2025rethinking,arXiv:2505.04075,arXiv API,Rethinking LLM Advancement: Compute-Dependent and Independent Paths to Progress,Jack Sanderson,2025,matches
+gundlach2025origin,arXiv:2511.21622,arXiv API,On the Origin of Algorithmic Progress in AI: Evidence from Language Model Pre-Training,Hans Gundlach,2025,matches
+thompson2020limits,arXiv:2007.05558,arXiv API,The Computational Limits of Deep Learning,Neil C. Thompson,2020,matches
+zhou2026survey,arXiv:2610.14625,arXiv API,From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement,Leijun Zhou,2026,matches
+shumailov2024collapse,doi:10.1038/s41586-024-07566-y,Crossref,AI models collapse when trained on recursively generated data,Ilia Shumailov,2024,matches; retracted: False; notices: 1
+dohare2024plasticity,doi:10.1038/s41586-024-07711-7,Crossref,Loss of plasticity in deep continual learning,Shibhansh Dohare,2024,matches; retracted: False; notices: 0
+bloom2020ideas,doi:10.1257/aer.20180338,Crossref,Are Ideas Getting Harder to Find?,Nicholas Bloom,2020,matches; retracted: False; notices: 0
+thorstad2024singularity,doi:10.1007/s11098-024-02143-5,Crossref,Against the singularity hypothesis,David Thorstad,2024,matches; retracted: False; notices: 0
+kirkpatrick2017ewc,doi:10.1073/pnas.1611835114,Crossref,Overcoming catastrophic forgetting in neural networks,James Kirkpatrick,2017,matches; retracted: False; notices: 0
+liu2024lost,doi:10.1162/tacl_a_00638,Crossref,Lost in the Middle: How Language Models Use Long Contexts,Nelson F. Liu,2024,matches; retracted: False; notices: 0
+page2021prisma,doi:10.1136/bmj.n71,Crossref,The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,Matthew J Page,2021,matches; retracted: False; notices: 0
+metr2026q4,https://metr.org/blog/2026-11-20-q4-2026-capability-update/,page read with a web fetch tool,AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure,Megan Kinniment,2026,matches
+metr2026anthropic,https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/,page read with a web fetch tool,Independent Assessment of AI R&D Acceleration at Anthropic in October 2026,Tom Cunningham,2026,matches
+anthropic2026index,https://www.anthropic.com/institute/measuring-pace-of-ai-development,page read with a web fetch tool,Measurements for understanding the pace of AI development inside frontier labs,Anthropic,2026,matches
+openai2026jagged,https://openai.com/index/research-acceleration-jagged-frontier/,page read with a web fetch tool,Research acceleration: The jagged frontier,OpenAI,2026,matches
+owen2026innovationeval,https://epoch.ai/publications/innovationeval,page read with a web fetch tool,Can AI automate AI R&D yet? Early evidence from InnovationEval: No,David Owen,2026,matches
+yudkowsky2013tiling,https://intelligence.org/files/TilingAgents.pdf,page read with a web fetch tool,"Tiling Agents for Self-Modifying AI, and the Löbian Obstacle",Eliezer Yudkowsky,2013,matches
+besiroglu2024returns,https://epoch.ai/blog/do-the-returns-to-software-rnd-point-towards-a-singularity,page read with a web fetch tool,Do the returns to software R&D point towards a singularity?,Tamay Besiroglu,2024,matches
+eth2025sie,https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion,page read with a web fetch tool,Will AI R&D Automation Cause a Software Intelligence Explosion?,Daniel Eth,2025,matches
+davidson2025quick,https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be,page read with a web fetch tool,How quick and big would a software intelligence explosion be?,Tom Davidson,2025,matches
+jones2026rsi,https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf,page read with a web fetch tool,Recursive Self-Improvement and the Pace of AI Progress,Charles I. Jones,2026,matches
+kucinskas2026fri,https://forecastingresearch.org/research/recursive-self-improvement,page read with a web fetch tool,How Close Is Recursive Self-Improvement? A Review of the Evidence,Simas Kučinskas,2026,matches
+josephson2025gradient,https://epoch.ai/gradient-updates/how-fast-can-algorithms-advance-capabilities,page read with a web fetch tool,How fast can algorithms advance capabilities?,Henry Josephson,2025,matches
+aghion2017ai,doi:10.3386/w23928,Crossref,Artificial Intelligence and Economic Growth,Philippe Aghion,2017,matches (not read in full: abstract only)
+nordhaus2015singularity,doi:10.3386/w21547,Crossref,Are We Approaching an Economic Singularity? Information Technology and the Future of Economic Growth,William Nordhaus,2015,matches (not read in full: abstract only)
+surina2026waiting,arXiv:2612.06167,arXiv API,Waiting for Gödel: Do Self-Improving Agents Improve at Improving?,Anja Surina,2026,matches
+li2026errorbooks,arXiv:2612.16674,arXiv API,"Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",Yizhuo Li,2026,matches
+xu2026specrsi,arXiv:2610.16491,arXiv API,"Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems",Xin Xu,2026,matches
+lu2026rsiopt,arXiv:2610.32026,arXiv API,RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training,Binghang Lu,2026,matches
+kim2026metan,arXiv:2608.24735,arXiv API,Meta$^n$: Recursive Self-Improvement through Emergent Depth,Zae Myung Kim,2026,matches
+zelikman2022star,arXiv:2203.14465,arXiv API,STaR: Bootstrapping Reasoning With Reasoning,Eric Zelikman,2022,matches
+chen2024spin,arXiv:2401.01335,arXiv API,Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models,Zixiang Chen,2024,matches
+dong2024synpo,arXiv:2410.06961,arXiv API,Self-Boosting Large Language Models with Synthetic Preference Data,Qingxiu Dong,2024,matches
+andukuri2024stargate,arXiv:2403.19154,arXiv API,STaR-GATE: Teaching Language Models to Ask Clarifying Questions,Chinmaya Andukuri,2024,matches
+qu2024rise,arXiv:2407.18219,arXiv API,Recursive Introspection: Teaching Language Model Agents How to Self-Improve,Yuxiao Qu,2024,matches
+madaan2023selfrefine,arXiv:2303.17651,arXiv API,Self-Refine: Iterative Refinement with Self-Feedback,Aman Madaan,2023,matches
+shinn2023reflexion,arXiv:2303.11366,arXiv API,Reflexion: Language Agents with Verbal Reinforcement Learning,Noah Shinn,2023,matches
+stroganov2026modify,arXiv:2611.01304,arXiv API,"When LLMs Modify Themselves: Convergence, Values, and Stopping in Iterative Self-Improvement",Oleg Stroganov,2026,matches
+du2026rsimaster,arXiv:2609.35561,arXiv API,RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement,Yaxin Du,2026,matches
+sun2026reproboundary,arXiv:2612.03381,arXiv API,ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?,Suping Sun,2026,matches
+feng2024beyond,arXiv:2406.07515,arXiv API,Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification,Yunzhen Feng,2024,matches
+yi2025escaping,arXiv:2510.16657,arXiv API,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence,Bingji Yi,2025,matches
+gallego2025ssc,arXiv:2507.18742,arXiv API,Specification Self-Correction: Mitigating In-Context Reward Hacking Through Test-Time Refinement,Víctor Gallego,2025,matches
+huang2023selfcorrect,arXiv:2310.01798,arXiv API,Large Language Models Cannot Self-Correct Reasoning Yet,Jie Huang,2023,matches
+wu2024proco,arXiv:2405.14092,arXiv API,Large Language Models Can Self-Correct with Key Condition Verification,Zhenyu Wu,2024,matches
+stav2026selfcorrection,arXiv:2606.23196,arXiv API,When Does Intrinsic Self-Correction Help? A Task-Sensitive Analysis,Elroy Stav,2026,matches
+zhang2026revisions,arXiv:2609.35832,arXiv API,When Should LLMs Trust Their Own Revisions? A Risk-Aware Study of Intrinsic Self-Correction,Tianzhu Zhang,2026,matches
+gumbau2026unverifiability,arXiv:2606.28639,arXiv API,Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems,Jose Pascual Gumbau Mezquita,2026,matches
+fu2025selfverification,NeurIPS 2025 proceedings page,page read,Self-Verification Provably Prevents Model Collapse in Recursive Synthetic Training,Shi Fu,2025,matches
+nakamura2026selftraining,ACL Anthology,page read,Demystifying Mixed Outcomes of Self-Training: Pre-training Analyses on Non-Toy LLMs,Yusuke Nakamura,2026,matches
+yampolskiy2015limits,conference PDF,page read,On the Limits of Recursively Self-Improving AGI,Roman V. Yampolskiy,2015,matches
+rethlefsen2021prismas,doi:10.1186/s13643-020-01542-z,Crossref,PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews,Melissa L. Rethlefsen,2021,matches
+campbell2020swim,doi:10.1136/bmj.l6890,Crossref,Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline,Mhairi Campbell,2020,matches
+kalai2025hallucinate,doi:10.1038/s41586-026-10549-w,Crossref (journal version named in the note of the entry),Evaluating large language models for accuracy incentivizes hallucinations,Adam Tauman Kalai,2026,matches the journal version; title differs from the preprint cited; no retraction notice
+luo2023forgetting,doi:10.1109/taslpro.2025.3606231,Crossref (journal version named in the note of the entry),An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-Tuning,Yun Luo,2025,matches the journal version; no retraction notice

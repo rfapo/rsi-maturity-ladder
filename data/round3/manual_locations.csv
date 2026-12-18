@@ -1,0 +1,7 @@
+key,pdf_url,basis
+r1_chalmers_2010,https://consc.net/papers/singularity.pdf,"author's own site; the Crossref top hit is a 2016 book reprint; the 2010 Journal of Consciousness Studies version is the probable round-1 record; bibliographic identity to be confirmed on the downloaded document"
+r1_romera_paredes_et_al_2023,https://www.nature.com/articles/s41586-023-06924-6.pdf,"open-access article PDF at the publisher; Crossref resolution returned the references-only PDF; DOI 10.1038/s41586-023-06924-6 (FunSearch, Nature 2024, online Dec 2023)"
+r1_fallenstein_and_soares_2014,https://intelligence.org/files/ProblemsSelfReference.pdf,"publisher (MIRI) site; OpenAlex record W76418698 has no OA PDF; identity to be confirmed on the downloaded document"
+r1_trammell_and_korinek_2023,https://www.nber.org/system/files/working_papers/w31815/w31815.pdf,"NBER working paper PDF for the Crossref hit 10.3386/w31815; the OpenAlex OA fallback pointed to the Annual Review of Economics landing page, not a PDF"
+r1_yudkowsky_2013,https://intelligence.org/files/IEM.pdf,"CANDIDATE identity only: Intelligence Explosion Microeconomics, MIRI technical report 2013-1; not found in arXiv/OpenAlex/Crossref under the logged queries; may instead be the Tiling Agents draft already in the corpus (yudkowsky2013tiling); needs adjudication"
+yudkowsky2013tiling,https://intelligence.org/files/TilingAgentsDraft.pdf,"publisher (MIRI) site for the corpus study yudkowsky2013tiling (source listed as web in studies.csv)"
