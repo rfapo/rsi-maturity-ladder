@@ -80,8 +80,12 @@ established by the corpus examined.
    unretrieved OpenReview record: per-record identity check, overlap check
    against the 107 included studies, eligibility decision and extraction form
    with section/page cites (`data/round3/screening.csv`,
-   `notes/r3_extractions.md`). Decisions are **proposals by an AI
-   reader-extractor, pending human adjudication** — consistent with the v2
+   `notes/r3_extractions.md`). Outcome of the 30 records: **24 inclusion
+   candidates** (two with candidate-level identity only), **1 overlap** with
+   an included study (Huang et al. 2023), **2 not retrievable** by automation
+   (NBER and OpenReview bot walls), **3 identities still unestablished**
+   (Chan 2026, Davidson 2023, Halperin 2024). Decisions are **proposals by an
+   AI reader-extractor, pending human adjudication** — consistent with the v2
    reviewer's instruction that the human audit of the six direct studies has
    priority over corpus growth.
 4. **A test suite** asserting every count quoted in the manuscript against the
