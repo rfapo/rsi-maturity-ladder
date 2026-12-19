@@ -2,9 +2,9 @@
 
 **An operational maturity framework for recursive self-improvement claims, and a structured review of 121 studies.**
 
-Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Framework and a Structured Evidence Review* by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026. The LaTeX sources in `paper/` are the current revised manuscript (CI builds it from source); `rsi-maturity-ladder-v2.pdf` is the earlier delivered version, kept for reference.
+Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Framework and a Structured Evidence Review* by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026. The LaTeX sources in `paper/` are the current revised manuscript (CI builds it from source); `paper/rsi-maturity-ladder.pdf` is the compiled current manuscript; `rsi-maturity-ladder-v2.pdf` is the earlier delivered version, kept for reference.
 
-📄 **[Read the paper](paper/rsi-maturity-ladder-v2.pdf)** · 🔬 [Rebuild the corpus](#reproducing) · 🗺️ [What remains open](GAPS.md) · 📰 [Lay-audience post (PT-BR)](paper/blog-rsi.html) — a no-FOMO walkthrough of what the evidence does and does not show
+📄 **[Read the paper](paper/rsi-maturity-ladder.pdf)** · 🔬 [Rebuild the corpus](#reproducing) · 🗺️ [What remains open](GAPS.md) · 📰 [Lay-audience post (PT-BR)](paper/blog-rsi.html) — a no-FOMO walkthrough of what the evidence does and does not show
 
 ---
 
