@@ -2,7 +2,7 @@
 
 **An operational maturity ladder for recursive self-improvement claims, and a structured review of 107 studies.**
 
-Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review* (version 2) by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026.
+Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review* by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026. The committed PDF is the delivered **version 2**; the LaTeX sources in `paper/` carry the **version 3 draft**, which implements the second external review's corrections (CI builds it from source).
 
 📄 **[Read the paper](paper/rsi-maturity-ladder-v2.pdf)** · 🔬 [Rebuild the corpus](#reproducing) · 🗺️ [What remains open](GAPS.md)
 
@@ -88,20 +88,52 @@ established by the corpus examined.
    AI reader-extractor, pending human adjudication** — consistent with the v2
    reviewer's instruction that the human audit of the six direct studies has
    priority over corpus growth.
-4. **A test suite** asserting every count quoted in the manuscript against the
-   committed data (`tests/`), run in CI together with a from-source build of
-   the manuscript.
-5. **A gap report** ([GAPS.md](GAPS.md)) consolidating everything that still
-   separates v2 from a submittable v3 — including the formal fixes to L2–L4
-   (G10), the SpecRSI and Hyperagents reinterpretations (G11, G12), and the
-   human review that no automation can replace (G2, G16).
+4. **A v3 draft of the manuscript** (`paper/`, version 3 in preparation)
+   implementing the second review's P0 corrections: cumulative L2–L4 tests
+   (G10), SpecRSI restated as indicative — its design does not identify
+   $g_k$ (G11), the Hyperagents × Surina attribution fixed with the
+   reviewer's wording (G12), per-level statistical tests specified (G13),
+   four renumbered hypotheses with dependencies stated (G14), $A(t)$/$D(k)$
+   separated (G15), and the formal-precision fixes of G18.
+5. **A Monte Carlo validation of the ladder's rules**
+   (`code/mc_validation.py`, seeded, stdlib-only): the v2 rules misclassify
+   the review's two counterexamples, the corrected rules classify all eight
+   known-regime scenarios as intended, nominal error is controlled, and the
+   power analysis shows an experiment must be sized for the smallest
+   per-generation increment. Appendix tables are generated from
+   `results/mc_validation.json`, never typed.
+6. **A third automated coding, blind to the first**, of 97 studies from the
+   source texts alone (`data/coding/blind_coding.csv`): agreement with the
+   published coding is high for evidence type (94.8%, κ 0.85) and only
+   moderate for stratum (69.1%, κ 0.56) and direction (61.9%, κ 0.45) —
+   quantifying the coding's sensitivity and the need for the human
+   adjudication that gap G2 still requires. Every disagreement is listed in
+   `results/blind_coding_agreement.json`.
+7. **A semantic audit of the six direct studies** (preparation for the human
+   review of G16): 71 manuscript claims checked against the sources — 58
+   literal, 7 derived, 4 inconclusive, 2 divergences, both fixed in the v3
+   draft (`results/direct_audit.md`).
+8. **A round-4 logged search** (gap G1): 13 literal query strings against
+   arXiv API, OpenAlex, Crossref, DBLP and Semantic Scholar — 955 logged
+   rows, 914 unique records, of which 37 are already in the corpus and 875
+   are raw, unscreened registry hits awaiting triage
+   (`results/search_round4_log.csv`, `results/search_round4_coverage.json`).
+9. **A test suite** asserting every count quoted in the manuscript against the
+   committed data, the hypothesis rule, the blind-coding consistency and the
+   Monte Carlo case-A/case-B properties (`tests/`), run in CI together with a
+   from-source build of the manuscript.
+10. **A gap report** ([GAPS.md](GAPS.md)): what each review gap received in
+    this package and what remains — chiefly the human adjudication and the
+    human review that no automation can replace (G2, G16, G17).
 
 ## Reproducing
 
 ```bash
-make corpus   # resolve identities + download ~120 PDFs + extract text (logged)
-make test     # every count quoted in the manuscript vs. the committed data
-make paper    # build paper/rsi-maturity-ladder-v2.pdf (pdflatex/latexmk)
+make corpus     # resolve identities + download ~120 PDFs + extract text (logged)
+make test       # every count quoted in the manuscript vs. the committed data
+make mc         # Monte Carlo validation of the ladder rules (seeded)
+make agreement  # consolidate the blind third coding, compute agreement
+make paper      # build the manuscript PDF (pdflatex/latexmk)
 ```
 
 Requirements: Python 3.10+ (standard library only), `pdftotext` (poppler),

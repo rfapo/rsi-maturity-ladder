@@ -6,7 +6,7 @@ Sources: `corpus/text/<bibkey>.txt` (arXiv plain-text extractions; line numbers 
 
 Verdicts: **literal** (verbatim or trivially identical), **rounding**, **derived** (correct but computed/inferred; derivation shown), **divergence** (source contradicts the claim; source quoted), **inconclusive** (cannot be settled from the text). Context (condition/model/metric) was checked for every number.
 
-Summary: 70 claims checked. 57 literal, 7 derived, 4 inconclusive, **2 divergences** (one context mis-attribution in the Surina/Hyperagents passage of `results.tex`; one contestable "not stated" cell for SpecRSI in `tab:axis1`). No checked number was wrong in value.
+Summary: 71 claims checked. 58 literal, 7 derived, 4 inconclusive, **2 divergences** (one context mis-attribution in the Surina/Hyperagents passage of `results.tex`; one contestable "not stated" cell for SpecRSI in `tab:axis1`). No checked number was wrong in value.
 
 ---
 

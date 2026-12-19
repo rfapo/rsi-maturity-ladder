@@ -17,7 +17,7 @@ authors:
     given-names: "Rodrigo"
     email: "rfapo@cesar.school"
     affiliation: "CESAR School, Recife, Brazil"
-version: "2.1.0"
+version: "2.2.0"
 date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/rfapo/rsi-maturity-ladder"
