@@ -18,11 +18,11 @@ The first version of this paper used two definitions, partial and full RSI, and 
   g_k \;=\; D(k) - D(k-1),
   \label{eq:D}
 \end{equation}
-so that $D(k)$ is the audited gain of the improver of generation $k$ over the initial improver, applied to the same artefacts under the same budget, and $g_k$ is the increment that generation $k$ contributes, with $D(0)=0$.
+so that $D(k)$ is the audited gain of the improver of generation $k$ over the initial improver, applied to the same artefacts under the same budget, and $g_k$ is the increment that generation $k$ contributes, with $D(0)=0$. $D(k)$ is the common metric of levels L2 to L4 only; L0 and L1 are assessed by their own observables, and L5 by the parameters of a dynamic model (\cref{cond:returns}).
 
 \begin{table}[t]
 \centering
-\caption{Maturity ladder for recursive self-improvement. The levels were proposed in an external review of the first version of this paper; the tests are ours. $D(k)$ and $g_k$ are defined in \cref{eq:D}; $\delta$ is a minimal difference of interest, and the horizon $K$, the budget and the scale of $u$ are declared before the experiment.}
+\caption{Maturity ladder for recursive self-improvement. The levels were proposed in an external review of the first version of this paper; the tests are ours. $D(k)$ and $g_k$ are defined in \cref{eq:D}; $\delta$ is a minimal difference of interest, and the horizon $K$, the budget and the scale of $u$ are declared before the experiment. The tests of L2 to L4 are cumulative: L3 presupposes L2 and L4 presupposes L3, so a trajectory of positive but vanishing increments that never clears $\delta$ is not sustained improvement, and shrinking losses are not acceleration.}
 \label{tab:ladder}
 \small
 \begin{tabular}{@{}L{0.7cm}L{3.1cm}L{5.4cm}L{6.0cm}@{}}
@@ -32,14 +32,14 @@ so that $D(k)$ is the audited gain of the improver of generation $k$ over the in
 L0 & Assisted automation & AI raises the productivity of AI R\&D while people choose problems, approve changes and audit results & Measured uplift on R\&D work with people in the loop \\
 L1 & Self-improvement & A system produces a successor of itself that performs better & $u(I_0(s_0,B)) > u(s_0)$ on tasks held out from selection, in independent runs \\
 L2 & Improver gain & The mechanism of improvement becomes more effective & $D(k) > \delta$ for some $k \ge 1$, from the same start and budget \\
-L3 & Sustained RSI & Recursive improvement persists across generations & $g_k > 0$ for every $k \le K$ under a controlled budget \\
-L4 & Accelerated RSI & The capacity to improve grows at a rising rate & $g_{k+1} > g_k$ over the horizon, on the declared scale \\
+L3 & Sustained RSI & Recursive improvement persists across generations & L2 holds and $g_k > 0$ for every $k \le K$ under a controlled budget \\
+L4 & Accelerated RSI & The capacity to improve grows at a rising rate & L3 holds and $g_{k+1} > g_k$ for every $k < K$, on the declared scale \\
 L5 & Supercritical regime & Feedback exceeds a critical value within a specified dynamic model & An estimated feedback parameter above the model's threshold, such as $r>1$ in \cref{eq:regimes} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Four remarks fix how the ladder is used. First, the levels are a taxonomy and are not proved to be nested: a growth model can be fitted, and a claim at L5 made, without any contrast between improvers, and an audit of 90 self-described RSI studies found that a better product (L1) is routinely reported as a better improver (L2) \citep{chen2026audit}. Second, the ladder refines the ladder of claims in that audit, whose rungs are product, accumulation, repeatability, improver gain and compounding. Product is L1, improver gain is L2, and compounding is split here into persistence (L3), acceleration (L4) and a model-based regime (L5), because the evidence bears on the three differently. Third, acceleration depends on the scale of $u$. A score bounded at 100\% must show shrinking increments near the ceiling whatever the underlying capability does, so a claim at L3 or L4 has to name its scale, and a latent scale such as a task horizon is preferable to raw accuracy. Fourth, four descriptors are reported beside the level and are not part of it: the degree of autonomy, the compute consumed, the object that the loop modifies, and the independence of the evaluator. The intelligence explosion of the earlier literature is L5 sustained across the whole of AI R\&D; it is not a further level.
+Four remarks fix how the ladder is used. First, the tests of L2 to L4 are cumulative by construction: L3 requires L2 together with positive increments at every generation, and L4 requires L3 together with strictly increasing increments over the predeclared horizon. The second version of this paper stated the L3 and L4 tests without the lower levels, and an external review showed that this admits two readings that the words of the levels exclude: a trajectory whose increments are all positive but whose advantage never clears $\delta$ would have satisfied L3 without L2, and a trajectory whose advantage worsens by progressively smaller amounts would have satisfied the L4 inequality while deteriorating. The cumulative tests block both. Outside L2 to L4 the levels remain a taxonomy, not a proved hierarchy: a growth model can be fitted, and a claim at L5 made, without any contrast between improvers, and an audit of 90 self-described RSI studies found that a better product (L1) is routinely reported as a better improver (L2) \citep{chen2026audit}. Second, the ladder refines the ladder of claims in that audit, whose rungs are product, accumulation, repeatability, improver gain and compounding. Product is L1, improver gain is L2, and compounding is split here into persistence (L3), acceleration (L4) and a model-based regime (L5), because the evidence bears on the three differently. Third, acceleration depends on the scale of $u$. A score bounded at 100\% must show shrinking increments near the ceiling whatever the underlying capability does, so a claim at L3 or L4 has to name its scale, and a latent scale such as a task horizon is preferable to raw accuracy. Fourth, four descriptors are reported beside the level and are not part of it: the degree of autonomy, the compute consumed, the object that the loop modifies, and the independence of the evaluator. The intelligence explosion of the earlier literature is L5 sustained across the whole of AI R\&D; it is not a further level.
 
 \begin{figure}[t]
 \centering
@@ -53,15 +53,15 @@ Four remarks fix how the ladder is used. First, the levels are a taxonomy and ar
   \node[rung] (L0) at (0.0,0.00) {\textbf{L0\enspace Assisted automation}\\[1pt]{\scriptsize AI speeds up R\&D; people choose, approve and audit}};
   \node[rung] (L1) at (0.5,1.08) {\textbf{L1\enspace Self-improvement}\\[1pt]{\scriptsize a successor scores higher on held-out tasks}};
   \node[rung] (L2) at (1.0,2.16) {\textbf{L2\enspace Improver gain}\\[1pt]{\scriptsize $D(k) > \delta$ from the same start and budget}};
-  \node[rung] (L3) at (1.5,3.24) {\textbf{L3\enspace Sustained RSI}\\[1pt]{\scriptsize $g_k > 0$ in every generation up to $K$}};
-  \node[rung] (L4) at (2.0,4.32) {\textbf{L4\enspace Accelerated RSI}\\[1pt]{\scriptsize $g_{k+1} > g_k$ on a declared scale}};
+  \node[rung] (L3) at (1.5,3.24) {\textbf{L3\enspace Sustained RSI}\\[1pt]{\scriptsize L2 and $g_k > 0$ in every generation up to $K$}};
+  \node[rung] (L4) at (2.0,4.32) {\textbf{L4\enspace Accelerated RSI}\\[1pt]{\scriptsize L3 and $g_{k+1} > g_k$ on a declared scale}};
   \node[rung] (L5) at (2.5,5.40) {\textbf{L5\enspace Supercritical regime}\\[1pt]{\scriptsize feedback above threshold in a specified model}};
-  \foreach \l/\h in {L2/H1, L3/H2, L5/H3} { \node[hyp, anchor=east] at ($(\l.west)+(-0.12,0)$) {\h}; }
+  \foreach \l/\h in {L2/H1, L3/H2, L4/H3, L5/H4} { \node[hyp, anchor=east] at ($(\l.west)+(-0.12,0)$) {\h}; }
   \foreach \l/\s/\t in {
      L0/spart/{Observed inside laboratories; one external estimate near $2\times$, one trial with a slowdown},
      L1/sfull/{Demonstrated repeatedly on tasks held out from selection},
      L2/spart/{Shown in same-start contrasts in three systems; not consistent across models; sensitive to controls},
-     L3/spart/{One unreplicated report over 20 rounds; loops through the weights show shrinking gains},
+     L3/spart/{One indicative report over 20 rounds that does not identify $g_k$; weight loops show shrinking gains},
      L4/snone/{No study reports increments that grow},
      L5/snone/{Undetermined: estimates of $r$ on both sides of 1}} {
     \node[\s] (m\l) at (10.55,0 |- \l) {};
@@ -72,20 +72,21 @@ Four remarks fix how the ladder is used. First, the levels are a taxonomy and ar
   \node[spart] (k2) at (3.0,-1.05) {}; \node[lab, anchor=west] at ($(k2.east)+(0.08,0)$) {observed in part or under dispute};
   \node[snone] (k3) at (8.3,-1.05) {}; \node[lab, anchor=west] at ($(k3.east)+(0.08,0)$) {not established};
 \end{tikzpicture}
-\caption{The maturity ladder and where the evidence reviewed here stands on it. Each step gives the level and its test (\cref{tab:ladder}); the right-hand column summarizes \cref{sec:synthesis}. H1, H2 and H3 mark the levels at which the three hypotheses of \cref{sec:hypotheses} are decided. The status of each level is a reading of the evidence by level and stratum; it does not come from a count of studies.}
+\caption{The maturity ladder and where the evidence reviewed here stands on it. Each step gives the level and its test (\cref{tab:ladder}); the right-hand column summarizes \cref{sec:synthesis}. H1 to H4 mark the levels at which the four hypotheses of \cref{sec:hypotheses} are decided. The status of each level is a reading of the evidence by level and stratum; it does not come from a count of studies.}
 \label{fig:ladder}
 \end{figure}
 
-\subsection{Three hypotheses}
+\subsection{Four hypotheses}
 \label{sec:hypotheses}
 
-The question whether RSI is viable divides into three hypotheses that can be true or false independently, so that the answer does not hang on one definition.
+The question whether RSI is viable divides into four hypotheses, one per level above L1, so that the answer does not hang on one definition.
 \begin{description}[leftmargin=2.4em, labelwidth=1.9em, labelsep=0.5em, itemsep=1pt]
   \item[H1] Systems based on LLMs can improve their own mechanisms of improvement (L2).
   \item[H2] Such improvement can persist over successive generations under a controlled budget (L3).
-  \item[H3] Such improvement can produce a regime of supercritical growth (L5).
+  \item[H3] Such improvement can accelerate, with increments that grow on a declared scale (L4).
+  \item[H4] Such improvement can produce a regime of supercritical growth (L5).
 \end{description}
-L4 is the observable signature that separates H2 from H3 on a given scale. Evidence for H1 is not evidence for H2, and neither bears on H3 without a model that links per-generation gains to the dynamics of research inputs.
+The hypotheses are not logically independent, and the second version of this paper was wrong to say so. Under the cumulative tests of \cref{tab:ladder}, H2 presupposes H1 and H3 presupposes H2; persistence presupposes some improvement even when the margin $\delta$ leaves the improvement unclassified at L2. H4 is decided inside a dynamic model and is not implied by H3 at any finite horizon, nor refuted by its absence. Evidence for H1 is not evidence for H2, and none of the first three bears on H4 without a model that links per-generation gains to the dynamics of research inputs. The second version used three hypotheses, with the present H4 numbered H3 and acceleration left without a hypothesis of its own; the renumbering follows the external review of that version.
 
 \subsection{Anatomy of the loop}
 
@@ -168,7 +169,7 @@ where $C(\mathcal{T}_B, a)$ is the clade of $a$ in the final archive $\mathcal{T
 The gain is measured on tasks held out from selection and graded independently of the loop's own judge, and it is tested against its own sampling distribution.
 \end{condition}
 
-Selection on a noisy evaluator manufactures gains. Consider a loop that scores an initial system and $N$ proposals on a fixed development set and accepts a proposal whenever its development score beats the incumbent's. If no proposal is truly better, development errors are independent with a continuous distribution and variance $\sigma_{\mathrm{dev}}^2$, and the audit error has zero mean given the system, then \citep[Proposition~1]{chen2026audit}
+Selection on a noisy evaluator manufactures gains. Consider a loop that scores an initial system and $N$ proposals on a fixed development set and accepts a proposal whenever its development score beats the incumbent's. If every candidate has the same true utility as the incumbent, development errors are independent and identically distributed with a continuous distribution and variance $\sigma_{\mathrm{dev}}^2$, and the audit error has zero mean given the system, then \citep[Proposition~1]{chen2026audit}
 \begin{equation}
   \begin{gathered}
   \E[\text{accepted proposals}] = \sum_{i=2}^{N+1} \frac{1}{i},
@@ -189,7 +190,9 @@ where $m_n$ is the expected maximum of $n$ standard normal draws. A loop that im
   \mathrm{se}\big(\hat{D}\big) = \Big[\frac{1}{R(R-1)}\sum_{r=1}^{R}\big(\bar{d}_{r}-\hat{D}\big)^{2}\Big]^{1/2},
   \label{eq:test}
 \end{equation}
-rejecting $D \le \delta$ when $(\hat{D}-\delta)/\mathrm{se}(\hat{D})$ exceeds the $t_{R-1}$ quantile. Three cautions apply. Descendants of one search are not independent replicates. The margin $\delta$ is declared in advance. And a difference that is not significant does not establish equivalence, which needs a margin and a test of its own. Independence of the grader matters for a separate reason. If the development error of a candidate $c$ is $e(c) = b(c) + \varepsilon(c)$ and the audit error is $\alpha(c) = \lambda_{a}\, b(c) + \xi(c)$ with $\E[\xi \mid S] = 0$, the audited gain overstates the true gain by exactly $\lambda_{a}\,\E[b(S_{\mathrm{final}}) - b(s_0)]$ \citep[Proposition~2]{chen2026audit}: an auditor that shares the development judge's bias inherits the inflation.
+rejecting $D \le \delta$ when $(\hat{D}-\delta)/\mathrm{se}(\hat{D})$ exceeds the $t_{R-1}$ quantile. Three cautions apply. Descendants of one search are not independent replicates. The margin $\delta$ is declared in advance. And a difference that is not significant does not establish equivalence, which needs a margin and a test of its own.
+
+The error of \cref{eq:test} is conditional on the observed tasks; generalizing to new tasks requires a component for between-task variability, for instance a mixed model with tasks as a second random factor. Above L2 the inferential problem changes with the level, and each claim needs the test that matches its logical form. A claim at L2 that is free to pick its generation multiplies its chances: with 20 independent tests at the 5\% level the probability of at least one false rejection under the global null is $1-0.95^{20} = 64.15\%$ (our evaluation; dependence between generations changes the exact value), so the primary generation is fixed in advance or multiplicity is controlled, for example with Holm's procedure. A claim at L3 is a conjunction, every increment positive, so its natural test is an intersection--union test: the global null (at least one $g_k \le 0$) is rejected only when every one-sided component test rejects at the chosen level, with power planned for the full horizon. A claim at L4 is about second differences, $g_{k+1}-g_k$, and needs contrasts on those, at a declared scale, distinguishing a positive mean trend from an increase at every step. A claim at L5 is a parameter claim inside a model, and needs the parameter's uncertainty and a comparison of model specifications (\cref{cond:returns}). Independence of the grader matters for a separate reason. If the development error of a candidate $c$ is $e(c) = b(c) + \varepsilon(c)$ and the audit error is $\alpha(c) = \lambda_{a}\, b(c) + \xi(c)$ with $\E[\xi \mid S] = 0$, the audited gain overstates the true gain by exactly $\lambda_{a}\,\E[b(S_{\mathrm{final}}) - b(s_0)]$ \citep[Proposition~2]{chen2026audit}: an auditor that shares the development judge's bias inherits the inflation.
 
 \begin{condition}[A substrate that is stable under the loop's own update mechanism; level L3]
 \label{cond:substrate}
@@ -252,7 +255,7 @@ where $A$ is the level of software, $E$ research effort, $\lambda$ the returns t
   \end{cases}
   \label{eq:regimes}
 \end{equation}
-The model has two thresholds, not one (\cref{fig:returns}a). For $\gamma<0$, that is $r>1$, the solution diverges at the finite time $t^{*} = A_0^{\,\gamma}/(|\gamma|\,\theta c^{\lambda})$ and the growth rate $\dot{A}/A$ rises. At $\gamma=0$ growth is exponential. For $0<\gamma<1$ growth is polynomial of degree $1/\gamma>1$: the growth rate falls, yet the increment $\dot{A}$ rises without bound. At $\gamma=1$ growth is linear, and for $\gamma>1$ the increments shrink while the level still grows without limit. In terms of the ladder, the model assumes L3 for any positive $\theta$, places L4 on the linear scale at $\beta-\lambda<1$, and places L5 at $\lambda>\beta$. The condition $r>1$ is therefore a criterion for the supercritical regime and not for recursive self-improvement as such. Evidence that $r$ is below one argues against L5 and leaves L3 and L4 open. Three refinements bring the criterion closer to what can be measured.
+The model has two thresholds, not one (\cref{fig:returns}a). For $\gamma<0$, that is $r>1$, the solution diverges at the finite time $t^{*} = A_0^{\,\gamma}/(|\gamma|\,\theta c^{\lambda})$ and the growth rate $\dot{A}/A$ rises. At $\gamma=0$ growth is exponential. For $0<\gamma<1$ growth is polynomial of degree $1/\gamma>1$: the growth rate falls, yet the increment $\dot{A}$ rises without bound. At $\gamma=1$ growth is linear, and for $\gamma>1$ the increments shrink while the level still grows without limit. The correspondence between this model and the ladder must be stated with care, because the two measure different things: $A(t)$ is an aggregate level of technology in continuous time, while $D(k)$ is the advantage of one improver over another in a controlled contrast, and no study in the corpus specifies how generations map onto time or how an experimental advantage enters research productivity. L5 is \emph{defined} within the model, at $\lambda>\beta$; for L3 and L4 the regimes of \cref{eq:regimes} are conditional analogies and no more --- the model assumes sustained improvement for any positive $\theta$, and its rising increments at $\beta-\lambda<1$ resemble L4 on the linear scale without being a test of it. The condition $r>1$ is therefore a criterion for the supercritical regime and not for recursive self-improvement as such. Evidence that $r$ is below one argues against L5 and leaves L3 and L4 open. Three refinements bring the criterion closer to what can be measured.
 
 \emph{Compute share.} \citet{jones2026rsi} let the research input combine AI-augmented compute and human researchers, $R_t = F(Q_t K_t, L_t)$, and obtain for the growth rate $g_Q$ of capability
 \begin{equation}
@@ -307,7 +310,7 @@ Improver gain & $D(k)$ of \cref{eq:D}, as a paired mean difference with its inte
 Cumulative improvement & $u(s_K)-u(s_0)$ on the audited evaluator after $K$ generations of the whole loop, with the value at each generation & L1, L3 \\
 Recursive acceleration & $g_{k+1}-g_k$ on the declared scale, with a test of trend fixed in advance & L4 \\
 Generalization gap & $\Delta_{\mathrm{dev}}-\Delta_{\mathrm{audit}}$ & \Cref{cond:verify} \\
-Compute-normalized gain & $D(k)/C_k$, and the cost per edit on its own & L2 to L5 \\
+Compute-normalized gain & $D(k)/C_k$, and the cost per edit on its own & L2 to L4 \\
 Human intervention rate & Human decisions per generation: choice of problem, selection of runs, repairs, approvals & Autonomy; L0 against L1 \\
 Cross-domain transfer & $D(k)$ on a domain not used to evolve $I_k$ & L2 \\
 Capability retention & Share of items solved by $s_{k-1}$ that $s_k$ still solves & L3 \\

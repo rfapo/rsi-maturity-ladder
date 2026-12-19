@@ -17,7 +17,7 @@ Estudo primário (sistema implementado, medição, experimento, teorema, modelo 
 
 ## Campos de `studies.csv`
 - `stratum`: D direto (compara improver anterior e posterior), I indireto (mecanismo ou produto sem a comparação), C contexto, T teoria, M meta-pesquisa
-- `hypothesis`: H1, H2, H3, context. Regra: D ou M -> H1; eixo 7 -> H3; eixos 1, 3, 4 -> H2; resto context
+- `hypothesis`: H1, H2, H4, context (numeração v3: H1 ganho, H2 persistência, H3 aceleração, H4 regime supercrítico). Regra: D ou M -> H1; eixo 7 -> H4; eixos 1, 3, 4 -> H2; resto context. H3 não tem balde mecânico: nenhum estudo reporta a grandeza que a decide; a evidência sobre aceleração é lida das trajetórias multi-rodada do estrato direto. (Arquivos da v2 usavam H3 para o balde do eixo 7, hoje H4.)
 - `direction`: S, M, A, N (legado da v1, só descritivo)
 - `evidence_type`: E experimento, T teorema, M modelo calibrado, C conceitual, R relato não verificável por terceiros, X meta-pesquisa
 - `peer_reviewed` e `venue`: confirmado só em registro (comentário do arXiv, Crossref, OpenAlex, página de anais). Workshop não conta

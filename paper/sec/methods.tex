@@ -7,7 +7,7 @@ This is a structured review of evidence carried out in two rounds, with an exter
 
 \subsection{Question and eligibility}
 
-The question is how far up the ladder of \cref{tab:ladder} the evidence reaches for systems built on LLMs, and what it says about hypotheses H1 to H3. It was divided into sub-questions on seven axes: whether a self-improvement loop has been demonstrated and at which level of the system; whether the improver was compared or only its product; what measurements of AI R\&D capability show; what happens when the loop passes through data and weights; whether verification holds under optimization; which known limits of LLMs affect the loop; whether a formal limit exists; and whether the economic feedback reaches a critical value.
+The question is how far up the ladder of \cref{tab:ladder} the evidence reaches for systems built on LLMs, and what it says about hypotheses H1 to H4. It was divided into sub-questions on seven axes: whether a self-improvement loop has been demonstrated and at which level of the system; whether the improver was compared or only its product; what measurements of AI R\&D capability show; what happens when the loop passes through data and weights; whether verification holds under optimization; which known limits of LLMs affect the loop; whether a formal limit exists; and whether the economic feedback reaches a critical value.
 
 A record was eligible if it was a primary study (an implemented system, a measurement, an experiment, a theorem, a calibrated model or a conceptual analysis of limits) bearing directly on one sub-question, published between 2003 and December 2026, with a full text that could be read. Peer-reviewed articles, preprints, working papers and technical reports with data were accepted. Essays without data or a formal model, news items, narrative scenarios, proposals without results, secondary sources, and texts of which only the abstract could be read were excluded and are listed (\cref{app:excluded}).
 
@@ -69,7 +69,7 @@ Stratum & D direct & Compares an earlier and a later improver, or is designed to
  & M meta-research & Research on how studies of RSI are done \\
  & & Coder 2 for the 81 studies of round 1; coder 1 for round 2 \\
 \addlinespace
-Hypothesis & H1, H2, H3, context & The hypothesis of \cref{sec:hypotheses} that the study mainly informs; derived from axis and stratum \\
+Hypothesis & H1, H2, H4, context & The hypothesis of \cref{sec:hypotheses} that the study mainly informs; derived from axis and stratum (direct and meta-research $\to$ H1; axes 1, 3, 4 $\to$ H2; axis 7 $\to$ H4; else context), with two exceptions coded by judgment, the theory studies whose object is the supercritical regime itself \citep{burtsev2026criticality,yampolskiy2015limits}. H3, acceleration, has no coding bucket: no study reports the quantity it needs, and the evidence on it is read from the multi-round trajectories of the direct stratum \\
 Direction & S, M, A, N & Supports, mixed, against or neutral towards viability, on the scale of the first version; coder 1's judgement, kept as a description only \\
 Evidence type & E, T, M, C, R, X & Experiment or measurement; theorem; calibrated model or estimate; conceptual analysis; report whose data third parties cannot verify; meta-research \\
 Peer review & confirmed, unconfirmed & Confirmed on a venue named by the arXiv record, a Crossref or OpenAlex record, a proceedings page or the paper's first page; workshops are not counted \\
@@ -79,6 +79,30 @@ Family & label & Studies that share an experiment, a system lineage or a benchma
 \end{table}
 
 Both codings are preserved. They are not independent, since coder 2 saw coder 1's codes, and they measure different constructs, so no agreement statistic is computed between them and none should be. The strata assigned by coder 2 were adopted for the 81 studies without change. The 26 studies of round 2 were coded by coder 1 alone. For the studies of the direct stratum, six domains of risk of bias were assessed from the text of the papers: whether the two improvers start from the same artefacts under the same budget; whether evaluation is held out from selection; the number of independent runs; whether uncertainty is reported; whether information available to the two arms is controlled; and whether the result has been reproduced by another group (\cref{tab:direct}).
+
+\subsection{A third automated coding, blind to the first (version 3)}
+\label{sec:blind}
+
+For this version a third automated coder (Claude, December 2026, running in
+the replication package) recoded the corpus from the source texts alone. The
+coder received only the coding schema and the extracted full texts in the
+package's corpus directory, and was instructed not to open the data files,
+the manuscript or the notes, so unlike coder 2 it is blind to the published
+coding; it remains a language model, and its agreement with the first coding
+measures reproducibility between automated coders, not validity against a
+human standard. It coded axis, stratum, direction and evidence type for the
+97 studies whose full text the retrieval agent recovered (the 10 web reports
+and paywalled sources without retrievable text were not recoded), with the
+hypothesis derived by the rule of \cref{tab:coding}. Agreement with the
+published coding: evidence type 94.8\% (Cohen's $\kappa=0.85$), hypothesis
+76.3\% ($\kappa=0.64$), axis 70.1\% ($\kappa=0.64$), stratum 69.1\%
+($\kappa=0.56$), direction 61.9\% ($\kappa=0.45$). The moderate agreement on
+stratum and direction quantifies how sensitive these codes are to the
+reader, supports the external review's insistence on human adjudication, and
+is the reason the published codes are kept unchanged in this version: every
+disagreement is listed, study by study, in
+\texttt{results/blind\_coding\_agreement.json} for a human adjudicator, and
+the blind codes themselves are in \texttt{data/coding/blind\_coding.csv}.
 
 \subsection{Audit of publication status}
 

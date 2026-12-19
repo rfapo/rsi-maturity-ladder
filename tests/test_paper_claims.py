@@ -92,6 +92,77 @@ def test_bibkeys_unique():
     assert len(keys) == len(set(keys))
 
 
+def test_hypothesis_v3_numbering():
+    c = Counter(r["hypothesis"] for r in STUDIES)
+    # v3 renumbering: the axis-7 bucket is H4; H3 (acceleration) has no bucket
+    assert c == {"H1": 7, "H2": 44, "H4": 13, "context": 43}
+    # two documented exceptions: theory studies whose object is the
+    # supercritical regime itself, coded H4 by judgment in the v2 session
+    exceptions = {"burtsev2026criticality", "yampolskiy2015limits"}
+    for r in STUDIES:  # rule check: D or M -> H1; axis 7 -> H4; 1,3,4 -> H2
+        if r["bibkey"] in exceptions:
+            assert r["hypothesis"] == "H4"
+            continue
+        axis, stratum = r["axis"], r["stratum"]
+        expected = ("H1" if stratum in ("D", "M") else
+                    "H4" if axis == "7" else
+                    "H2" if axis in ("1", "3", "4") else "context")
+        assert r["hypothesis"] == expected, r["bibkey"]
+
+
+def test_blind_coding_consistent_if_present():
+    f = DATA / "coding" / "blind_coding.csv"
+    if not f.exists():
+        return
+    rows = read_csv(f)
+    assert len(rows) == 97
+    corpus = {r["bibkey"] for r in STUDIES}
+    assert {r["bibkey"] for r in rows} <= corpus
+    assert len({r["bibkey"] for r in rows}) == len(rows)
+    for r in rows:
+        assert r["stratum"] in "DICTM" and r["direction"] in "SMAN"
+        assert r["axis"] in set("1234567")
+        assert r["evidence_type"] in "ETMCRX"
+        assert r["read_mode"].startswith("ai_")
+    import json
+    rep = json.loads((RESULTS / "blind_coding_agreement.json").read_text())
+    assert rep["n_compared"] == 97
+    # recompute one agreement figure from the raw files
+    primary = {r["bibkey"]: r for r in STUDIES}
+    agree = sum(primary[r["bibkey"]]["stratum"] == r["stratum"] for r in rows)
+    assert abs(agree / 97 - rep["fields"]["stratum"]["percent_agreement"]) < 1e-3
+
+
+def test_mc_validation_if_present():
+    f = RESULTS / "mc_validation.json"
+    if not f.exists():
+        return
+    import json
+    mc = json.loads(f.read_text())
+    truth = mc["rule_on_truth_K4"]
+    # the review's case A: v2 rules call it L3, v3 rules must not
+    a = truth["vanishing_sub_delta"]
+    assert a["L3_v2"] and not a["L3_v3"]
+    # the review's case B: the v2 L4 inequality holds, v3 must reject it
+    b = truth["shrinking_losses"]
+    assert b["L4_v2_inequality"] and not b["L4_v3"]
+    # v3 classifies every scenario as intended on the true trajectories
+    for name, r in truth.items():
+        got = ("L4" if r["L4_v3"] else "L3" if r["L3_v3"] else
+               "L2" if r["L2"] else "none")
+        assert got == r["expected_v3"], name
+    # nominal error control: no false classification under the nulls
+    for cfg in mc["configs"]:
+        for null in ("null_selection", "product_only", "shrinking_losses"):
+            rate = cfg["scenarios"][null]["rate"]
+            assert rate["L2"] <= 0.06 and rate["L3_v3"] <= 0.06
+            assert rate["L4_v3"] <= 0.06
+    # the generated LaTeX tables must match the JSON
+    truth_tex = (ROOT / "paper/tables/mc_truth.tex").read_text()
+    assert ("case A" in truth_tex) and ("case B" in truth_tex)
+    assert truth_tex.count("\\\\") == 8
+
+
 # ---------------------------------------------------------------- round 3
 
 def test_resolution_log_consistent_if_present():

@@ -43,7 +43,9 @@ proposals without results, secondary sources, abstract-only.
 - stratum: D direct (compares earlier vs later improver) / I indirect
   (mechanism or product without that comparison) / C context / T theory /
   M meta-research
-- hypothesis rule: D or M -> H1; axis 7 -> H3; axes 1,3,4 -> H2; else context
+- hypothesis rule (v3 numbering): D or M -> H1; axis 7 -> H4; axes 1,3,4 -> H2; else context.
+  (H3, acceleration, has no mechanical bucket; the v2 files used H3 for the axis-7
+  bucket that is now H4.)
 - direction: S supports / M mixed / A against / N neutral (descriptive only)
 - evidence_type: E experiment / T theorem / M calibrated model / C conceptual /
   R report not independently verifiable / X meta-research

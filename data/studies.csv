@@ -65,21 +65,21 @@ id,bibkey,label,round,axis,axis_name,year,source,peer_reviewed,venue,status_v1,s
 64,schmidhuber2003godel,Schmidhuber,1,6,Formal limits,2003,arXiv:cs/0309048,no,,technical report,T,R,T,context,N,B,T,schmidhuber2003godel,yes,account; 21 studies also in source text,,
 65,yudkowsky2013tiling,Yudkowsky and Herreshoff,1,6,Formal limits,2013,web,no,,draft,T,R,T,context,N,C,T,yudkowsky2013tiling,yes,account; 21 studies also in source text,,
 66,lu2026relative,Lu,1,6,Formal limits,2026,arXiv:2605.27381,no,,preprint,T,R,T,context,N,B,T,lu2026relative,yes,account; 21 studies also in source text,,
-67,burtsev2026criticality,Burtsev,1,6,Formal limits,2026,arXiv:2609.00137,no,,preprint,T,R,T,H3,N,C,M,burtsev2026criticality,yes,account; 21 studies also in source text,,
+67,burtsev2026criticality,Burtsev,1,6,Formal limits,2026,arXiv:2609.00137,no,,preprint,T,R,T,H4,N,C,M,burtsev2026criticality,yes,account; 21 studies also in source text,,
 68,hutter2012explode,Hutter,1,6,Formal limits,2012,arXiv:1202.6177,yes,J. Conscious. Stud. 2012,J. Conscious. Stud. 2012,T,R,T,context,N,C,C,hutter2012explode,yes,account; 21 studies also in source text,,
 69,genewein2026agiasi,Genewein et al.,1,6,Formal limits,2026,arXiv:2606.12683,no,,preprint,T,R,T,context,M,C,C,genewein2026agiasi,yes,account; 21 studies also in source text,,
 70,thorstad2024singularity,Thorstad,1,6,Formal limits,2024,doi:10.1007/s11098-024-02143-5,yes,Philos. Stud. 2024,Philos. Stud. 2024,T,R,T,context,A,C,C,thorstad2024singularity,yes,account; 21 studies also in source text,,
-71,bloom2020ideas,Bloom et al.,1,7,Economics of feedback,2020,doi:10.1257/aer.20180338,yes,Am. Econ. Rev. 2020,Am. Econ. Rev. 2020,T,R,T,H3,A,A,E,bloom2020ideas,yes,account; 21 studies also in source text,,
-72,besiroglu2024returns,"Besiroglu, Erdil and Ho",1,7,Economics of feedback,2024,web,no,,research article,T,R,T,H3,M,C,M,returns,yes,account; 21 studies also in source text,,
-73,eth2025sie,Eth and Davidson,1,7,Economics of feedback,2025,web,no,,report,T,R,T,H3,S,C,M,returns,no,account; 21 studies also in source text,,
-74,davidson2025quick,Davidson and Houlden,1,7,Economics of feedback,2025,web,no,,report,T,R,T,H3,S,C,M,returns,no,account; 21 studies also in source text,,
-75,whitfill2025compute,Whitfill and Wu,1,7,Economics of feedback,2025,arXiv:2507.23181,no,,preprint,T,R,T,H3,M,C,M,whitfill2025compute,yes,account; 21 studies also in source text,2,2
-76,cunningham2026economics,Cunningham et al.,1,7,Economics of feedback,2026,arXiv:2609.15802,no,,preprint,T,V,T,H3,M,C,M,cunningham2026economics,yes,account; 21 studies also in source text,,
-77,jones2026rsi,Jones et al.,1,7,Economics of feedback,2026,web,no,,working paper,T,R,T,H3,S,C,M,jones2026rsi,yes,account; 21 studies also in source text,,
-78,ho2024algorithmic,Ho et al.,1,7,Economics of feedback,2024,arXiv:2403.05812,yes,NeurIPS 2024,preprint,T,B,T,H3,M,B,E,ho2024algorithmic,yes,account; 21 studies also in source text,3,3
-79,sanderson2025rethinking,Sanderson et al.,1,7,Economics of feedback,2025,arXiv:2505.04075,no,,preprint,T,R,T,H3,M,B,E,sanderson2025rethinking,yes,account; 21 studies also in source text,2,0
-80,gundlach2025origin,Gundlach et al.,1,7,Economics of feedback,2025,arXiv:2511.21622,yes,NeurIPS 2026,NeurIPS 2026,T,R,T,H3,A,A,E,gundlach2025origin,yes,account; 21 studies also in source text,,
-81,thompson2020limits,Thompson et al.,1,7,Economics of feedback,2020,arXiv:2007.05558,no,,preprint,T,R,T,H3,A,B,E,thompson2020limits,yes,account; 21 studies also in source text,1,0
+71,bloom2020ideas,Bloom et al.,1,7,Economics of feedback,2020,doi:10.1257/aer.20180338,yes,Am. Econ. Rev. 2020,Am. Econ. Rev. 2020,T,R,T,H4,A,A,E,bloom2020ideas,yes,account; 21 studies also in source text,,
+72,besiroglu2024returns,"Besiroglu, Erdil and Ho",1,7,Economics of feedback,2024,web,no,,research article,T,R,T,H4,M,C,M,returns,yes,account; 21 studies also in source text,,
+73,eth2025sie,Eth and Davidson,1,7,Economics of feedback,2025,web,no,,report,T,R,T,H4,S,C,M,returns,no,account; 21 studies also in source text,,
+74,davidson2025quick,Davidson and Houlden,1,7,Economics of feedback,2025,web,no,,report,T,R,T,H4,S,C,M,returns,no,account; 21 studies also in source text,,
+75,whitfill2025compute,Whitfill and Wu,1,7,Economics of feedback,2025,arXiv:2507.23181,no,,preprint,T,R,T,H4,M,C,M,whitfill2025compute,yes,account; 21 studies also in source text,2,2
+76,cunningham2026economics,Cunningham et al.,1,7,Economics of feedback,2026,arXiv:2609.15802,no,,preprint,T,V,T,H4,M,C,M,cunningham2026economics,yes,account; 21 studies also in source text,,
+77,jones2026rsi,Jones et al.,1,7,Economics of feedback,2026,web,no,,working paper,T,R,T,H4,S,C,M,jones2026rsi,yes,account; 21 studies also in source text,,
+78,ho2024algorithmic,Ho et al.,1,7,Economics of feedback,2024,arXiv:2403.05812,yes,NeurIPS 2024,preprint,T,B,T,H4,M,B,E,ho2024algorithmic,yes,account; 21 studies also in source text,3,3
+79,sanderson2025rethinking,Sanderson et al.,1,7,Economics of feedback,2025,arXiv:2505.04075,no,,preprint,T,R,T,H4,M,B,E,sanderson2025rethinking,yes,account; 21 studies also in source text,2,0
+80,gundlach2025origin,Gundlach et al.,1,7,Economics of feedback,2025,arXiv:2511.21622,yes,NeurIPS 2026,NeurIPS 2026,T,R,T,H4,A,A,E,gundlach2025origin,yes,account; 21 studies also in source text,,
+81,thompson2020limits,Thompson et al.,1,7,Economics of feedback,2020,arXiv:2007.05558,no,,preprint,T,R,T,H4,A,B,E,thompson2020limits,yes,account; 21 studies also in source text,1,0
 82,surina2026waiting,Surina et al.,2,1,Self-modifying systems,2026,arXiv:2612.06167,no,,,,,D,H1,M,,E,surina,yes,account+text,,
 83,li2026errorbooks,Li et al.,2,1,Self-modifying systems,2026,arXiv:2612.16674,no,,,,,D,H1,M,,E,hyperagents,no,account+text,,
 84,xu2026specrsi,SpecRSI,2,1,Self-modifying systems,2026,arXiv:2610.16491,no,,,,,D,H1,S,,E,specrsi,yes,text,,
@@ -105,4 +105,4 @@ id,bibkey,label,round,axis,axis_name,year,source,peer_reviewed,venue,status_v1,s
 104,stav2026selfcorrection,Stav et al.,2,5,Known limits of LLMs,2026,arXiv:2606.23196,no,,,,,C,context,M,,E,stav,yes,account,,
 105,zhang2026revisions,Zhang,2,5,Known limits of LLMs,2026,arXiv:2609.35832,no,,,,,C,context,M,,E,zhangsc,yes,text (whole paper),,
 106,gumbau2026unverifiability,Gumbau Mezquita,2,6,Formal limits,2026,arXiv:2606.28639,no,,,,,T,context,N,,T,gumbau,yes,"text (introduction, main theorems, discussion and conclusion of version 4)",,
-107,yampolskiy2015limits,Yampolskiy,2,6,Formal limits,2015,AGI-15 proceedings,yes,AGI 2015,,,,T,H3,A,,C,yampolskiy,yes,account (whole paper),,
+107,yampolskiy2015limits,Yampolskiy,2,6,Formal limits,2015,AGI-15 proceedings,yes,AGI 2015,,,,T,H4,A,,C,yampolskiy,yes,account (whole paper),,

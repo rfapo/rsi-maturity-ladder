@@ -27,6 +27,13 @@ status: ## summarise corpus coverage into results/corpus_status.json
 test: ## pytest tests/ -- manuscript counts vs. committed data
 	$(PYTHON) -m pytest tests/ -q
 
+mc: ## Monte Carlo validation of the ladder rules (seeded, stdlib only)
+	$(PYTHON) code/mc_validation.py
+	$(PYTHON) code/gen_mc_table.py
+
+agreement: ## consolidate the blind third coding and compute agreement
+	$(PYTHON) code/coding_agreement.py
+
 paper: ## build the manuscript PDF (pdflatex + bibtex)
 	@cd paper && \
 	if command -v latexmk >/dev/null 2>&1; then \

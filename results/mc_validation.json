@@ -1,0 +1,1120 @@
+{
+ "alpha": 0.05,
+ "delta": 1.0,
+ "seed": 20261218,
+ "n_sim": 2000,
+ "rule_on_truth_K10": {
+  "null_selection": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "product_only": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "single_gain": {
+   "L2": true,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L2"
+  },
+  "vanishing_sub_delta": {
+   "L2": false,
+   "L3_v2": true,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "persistent": {
+   "L2": true,
+   "L3_v2": true,
+   "L3_v3": true,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L3"
+  },
+  "accelerated": {
+   "L2": true,
+   "L3_v2": true,
+   "L3_v3": true,
+   "L4_v2_inequality": true,
+   "L4_v3": true,
+   "expected_v3": "L4"
+  },
+  "shrinking_losses": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "bounded_scale": {
+   "L2": true,
+   "L3_v2": true,
+   "L3_v3": true,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L3"
+  }
+ },
+ "rule_on_truth_K4": {
+  "null_selection": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "product_only": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "single_gain": {
+   "L2": true,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L2"
+  },
+  "vanishing_sub_delta": {
+   "L2": false,
+   "L3_v2": true,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "persistent": {
+   "L2": true,
+   "L3_v2": true,
+   "L3_v3": true,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L3"
+  },
+  "accelerated": {
+   "L2": true,
+   "L3_v2": true,
+   "L3_v3": true,
+   "L4_v2_inequality": true,
+   "L4_v3": true,
+   "expected_v3": "L4"
+  },
+  "shrinking_losses": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": true,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
+  "bounded_scale": {
+   "L2": true,
+   "L3_v2": true,
+   "L3_v3": true,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L3"
+  }
+ },
+ "configs": [
+  {
+   "label": "base",
+   "R": 5,
+   "K": 10,
+   "sigma_over_delta": 1.0,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.571,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.571
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0045,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9955
+    },
+    "persistent": {
+     "rate": {
+      "L2": 0.973,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 0.9965,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "runs3",
+   "R": 3,
+   "K": 10,
+   "sigma_over_delta": 1.0,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.003,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.997
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0035,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9965
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.316,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.316
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.012,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.988
+    },
+    "persistent": {
+     "rate": {
+      "L2": 0.7285,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 0.9415,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 0.8645,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "runs10",
+   "R": 10,
+   "K": 10,
+   "sigma_over_delta": 1.0,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.906,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.906
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "persistent": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "horizon5",
+   "R": 5,
+   "K": 5,
+   "sigma_over_delta": 1.0,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0005,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9995
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.5815,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.5815
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.002,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.998
+    },
+    "persistent": {
+     "rate": {
+      "L2": 0.974,
+      "L3_v3": 0.0005,
+      "L3_v2": 0.0005,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0005
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 0.9975,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "horizon20",
+   "R": 5,
+   "K": 20,
+   "sigma_over_delta": 1.0,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.577,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.577
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0045,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9955
+    },
+    "persistent": {
+     "rate": {
+      "L2": 0.9735,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 0.9985,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "noise_low",
+   "R": 5,
+   "K": 10,
+   "sigma_over_delta": 0.5,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.9675,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.9675
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "persistent": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "noise_high",
+   "R": 5,
+   "K": 10,
+   "sigma_over_delta": 2.0,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0055,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9945
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0075,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9925
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.2425,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.2425
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.015,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.985
+    },
+    "persistent": {
+     "rate": {
+      "L2": 0.564,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 0.857,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 0.7805,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  },
+  {
+   "label": "noise_vlow",
+   "R": 5,
+   "K": 10,
+   "sigma_over_delta": 0.1,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 1.0
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "persistent": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.872,
+      "L3_v2": 0.872,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.872
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.035,
+      "L3_v2": 0.035,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.288,
+      "L3_v2": 0.288,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.288
+    }
+   }
+  },
+  {
+   "label": "noise_tiny",
+   "R": 5,
+   "K": 10,
+   "sigma_over_delta": 0.02,
+   "rho": 0.0,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 1.0
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "persistent": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 1.0,
+      "L3_v2": 1.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 1.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.971,
+      "L3_v2": 0.971,
+      "L4_v3": 0.4105,
+      "L4_v2": 0.4185
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.4105
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 1.0,
+      "L3_v2": 1.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 1.0
+    }
+   }
+  },
+  {
+   "label": "autocorr",
+   "R": 5,
+   "K": 10,
+   "sigma_over_delta": 1.0,
+   "rho": 0.5,
+   "n_sim": 2000,
+   "scenarios": {
+    "null_selection": {
+     "rate": {
+      "L2": 0.0005,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9995
+    },
+    "product_only": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.5855,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.5855
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.004,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.996
+    },
+    "persistent": {
+     "rate": {
+      "L2": 0.9735,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    },
+    "accelerated": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L4",
+     "v3_classification_accuracy": 0.0
+    },
+    "shrinking_losses": {
+     "rate": {
+      "L2": 0.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "bounded_scale": {
+     "rate": {
+      "L2": 0.997,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L3",
+     "v3_classification_accuracy": 0.0
+    }
+   }
+  }
+ ]
+}

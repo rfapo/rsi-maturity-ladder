@@ -1,0 +1,659 @@
+{
+ "n_blind_coded": 97,
+ "n_compared": 97,
+ "note": "coder 3 (blind, automated) vs the published coding (coder 2's strata for round 1, coder 1 for round 2); AI-AI agreement, not a substitute for human review",
+ "fields": {
+  "stratum": {
+   "percent_agreement": 0.6907,
+   "cohen_kappa": 0.5637
+  },
+  "hypothesis": {
+   "percent_agreement": 0.7629,
+   "cohen_kappa": 0.6412
+  },
+  "direction": {
+   "percent_agreement": 0.6186,
+   "cohen_kappa": 0.4512
+  },
+  "evidence_type": {
+   "percent_agreement": 0.9485,
+   "cohen_kappa": 0.8516
+  },
+  "axis": {
+   "percent_agreement": 0.701,
+   "cohen_kappa": 0.6406
+  }
+ },
+ "disagreements": {
+  "stratum": [
+   {
+    "bibkey": "beel2025sakana",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "bondarenko2025specgaming",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "chen2025cot",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "denison2024subterfuge",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "dohare2024plasticity",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "du2026rsimaster",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "fu2025selfverification",
+    "published": "I",
+    "blind": "T"
+   },
+   {
+    "bibkey": "gundlach2025origin",
+    "published": "T",
+    "blind": "C"
+   },
+   {
+    "bibkey": "ho2024algorithmic",
+    "published": "T",
+    "blind": "C"
+   },
+   {
+    "bibkey": "huang2023selfcorrect",
+    "published": "C",
+    "blind": "M"
+   },
+   {
+    "bibkey": "kirkpatrick2017ewc",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "lu2024aiscientist",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "lu2026rsiopt",
+    "published": "I",
+    "blind": "D"
+   },
+   {
+    "bibkey": "luo2023forgetting",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "oncel2026ticp",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "panickssery2024selfpref",
+    "published": "I",
+    "blind": "C"
+   },
+   {
+    "bibkey": "rank2026posttrainbench",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "robeyns2025sica",
+    "published": "I",
+    "blind": "D"
+   },
+   {
+    "bibkey": "si2025ideation",
+    "published": "C",
+    "blind": "M"
+   },
+   {
+    "bibkey": "silver2017alphazero",
+    "published": "I",
+    "blind": "D"
+   },
+   {
+    "bibkey": "stav2026selfcorrection",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "stroganov2026modify",
+    "published": "I",
+    "blind": "D"
+   },
+   {
+    "bibkey": "thompson2020limits",
+    "published": "T",
+    "blind": "C"
+   },
+   {
+    "bibkey": "toledo2025aira",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "wu2024proco",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "yamada2025aiscientistv2",
+    "published": "C",
+    "blind": "I"
+   },
+   {
+    "bibkey": "yi2025escaping",
+    "published": "I",
+    "blind": "T"
+   },
+   {
+    "bibkey": "yuan2024selfrewarding",
+    "published": "I",
+    "blind": "D"
+   },
+   {
+    "bibkey": "zhang2025dgm",
+    "published": "I",
+    "blind": "D"
+   },
+   {
+    "bibkey": "zhong2025impossiblebench",
+    "published": "I",
+    "blind": "C"
+   }
+  ],
+  "hypothesis": [
+   {
+    "bibkey": "dohare2024plasticity",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "du2026rsimaster",
+    "published": "context",
+    "blind": "H2"
+   },
+   {
+    "bibkey": "genewein2026agiasi",
+    "published": "context",
+    "blind": "H4"
+   },
+   {
+    "bibkey": "gundlach2025origin",
+    "published": "H4",
+    "blind": "context"
+   },
+   {
+    "bibkey": "ho2024algorithmic",
+    "published": "H4",
+    "blind": "context"
+   },
+   {
+    "bibkey": "huang2023selfcorrect",
+    "published": "context",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "kirkpatrick2017ewc",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "lu2026rsiopt",
+    "published": "H2",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "luo2023forgetting",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "novikov2025alphaevolve",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "oncel2026ticp",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "real2020automlzero",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "robeyns2025sica",
+    "published": "H2",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "schmidhuber2003godel",
+    "published": "context",
+    "blind": "H2"
+   },
+   {
+    "bibkey": "shi2026aevolve",
+    "published": "H2",
+    "blind": "context"
+   },
+   {
+    "bibkey": "si2025ideation",
+    "published": "context",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "silver2017alphazero",
+    "published": "H2",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "stav2026selfcorrection",
+    "published": "context",
+    "blind": "H2"
+   },
+   {
+    "bibkey": "stroganov2026modify",
+    "published": "H2",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "thorstad2024singularity",
+    "published": "context",
+    "blind": "H4"
+   },
+   {
+    "bibkey": "wu2024proco",
+    "published": "context",
+    "blind": "H2"
+   },
+   {
+    "bibkey": "yuan2024selfrewarding",
+    "published": "H2",
+    "blind": "H1"
+   },
+   {
+    "bibkey": "zhang2025dgm",
+    "published": "H2",
+    "blind": "H1"
+   }
+  ],
+  "direction": [
+   {
+    "bibkey": "andukuri2024stargate",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "beel2025sakana",
+    "published": "A",
+    "blind": "M"
+   },
+   {
+    "bibkey": "burtsev2026criticality",
+    "published": "N",
+    "blind": "M"
+   },
+   {
+    "bibkey": "denison2024subterfuge",
+    "published": "M",
+    "blind": "A"
+   },
+   {
+    "bibkey": "dohare2024plasticity",
+    "published": "A",
+    "blind": "M"
+   },
+   {
+    "bibkey": "dong2024synpo",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "du2026rsimaster",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "fu2025selfverification",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "gallego2025ssc",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "gerstgrasser2024accumulate",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "gumbau2026unverifiability",
+    "published": "N",
+    "blind": "A"
+   },
+   {
+    "bibkey": "haluptzok2022selfteach",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "hao2025coconut",
+    "published": "S",
+    "blind": "M"
+   },
+   {
+    "bibkey": "hutter2012explode",
+    "published": "N",
+    "blind": "M"
+   },
+   {
+    "bibkey": "kalai2025hallucinate",
+    "published": "M",
+    "blind": "A"
+   },
+   {
+    "bibkey": "liu2026mgm",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "lu2026relative",
+    "published": "N",
+    "blind": "M"
+   },
+   {
+    "bibkey": "madaan2023selfrefine",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "nathani2025mlgym",
+    "published": "A",
+    "blind": "M"
+   },
+   {
+    "bibkey": "oncel2026ticp",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "qu2024rise",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "real2020automlzero",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "schmidhuber2003godel",
+    "published": "N",
+    "blind": "S"
+   },
+   {
+    "bibkey": "shi2026aevolve",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "shinn2023reflexion",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "srikanth2026aide2",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "starace2025paperbench",
+    "published": "M",
+    "blind": "A"
+   },
+   {
+    "bibkey": "stroganov2026modify",
+    "published": "M",
+    "blind": "A"
+   },
+   {
+    "bibkey": "wang2025hgm",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "yamada2025aiscientistv2",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "yuan2024selfrewarding",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "yudkowsky2013tiling",
+    "published": "N",
+    "blind": "M"
+   },
+   {
+    "bibkey": "zelikman2022star",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "zelikman2024stop",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "zhang2025dgm",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "zhang2026hyperagents",
+    "published": "M",
+    "blind": "S"
+   },
+   {
+    "bibkey": "zweiger2025seal",
+    "published": "M",
+    "blind": "S"
+   }
+  ],
+  "evidence_type": [
+   {
+    "bibkey": "feng2024beyond",
+    "published": "T",
+    "blind": "E"
+   },
+   {
+    "bibkey": "huang2023selfcorrect",
+    "published": "E",
+    "blind": "X"
+   },
+   {
+    "bibkey": "shi2026aevolve",
+    "published": "E",
+    "blind": "R"
+   },
+   {
+    "bibkey": "si2025ideation",
+    "published": "E",
+    "blind": "X"
+   },
+   {
+    "bibkey": "zhu2025implementation",
+    "published": "C",
+    "blind": "E"
+   }
+  ],
+  "axis": [
+   {
+    "bibkey": "andukuri2024stargate",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "burtsev2026criticality",
+    "published": "6",
+    "blind": "7"
+   },
+   {
+    "bibkey": "chen2024spin",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "chen2026audit",
+    "published": "1",
+    "blind": "4"
+   },
+   {
+    "bibkey": "dohare2024plasticity",
+    "published": "3",
+    "blind": "5"
+   },
+   {
+    "bibkey": "dong2024synpo",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "du2026rsimaster",
+    "published": "2",
+    "blind": "1"
+   },
+   {
+    "bibkey": "genewein2026agiasi",
+    "published": "6",
+    "blind": "7"
+   },
+   {
+    "bibkey": "gundlach2025origin",
+    "published": "7",
+    "blind": "2"
+   },
+   {
+    "bibkey": "haluptzok2022selfteach",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "ho2024algorithmic",
+    "published": "7",
+    "blind": "2"
+   },
+   {
+    "bibkey": "kirkpatrick2017ewc",
+    "published": "3",
+    "blind": "5"
+   },
+   {
+    "bibkey": "luo2023forgetting",
+    "published": "3",
+    "blind": "5"
+   },
+   {
+    "bibkey": "novikov2025alphaevolve",
+    "published": "1",
+    "blind": "2"
+   },
+   {
+    "bibkey": "oncel2026ticp",
+    "published": "3",
+    "blind": "5"
+   },
+   {
+    "bibkey": "peng2024limitations",
+    "published": "5",
+    "blind": "6"
+   },
+   {
+    "bibkey": "qu2024rise",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "real2020automlzero",
+    "published": "1",
+    "blind": "2"
+   },
+   {
+    "bibkey": "schmidhuber2003godel",
+    "published": "6",
+    "blind": "1"
+   },
+   {
+    "bibkey": "shi2026aevolve",
+    "published": "1",
+    "blind": "2"
+   },
+   {
+    "bibkey": "silver2017alphazero",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "stav2026selfcorrection",
+    "published": "5",
+    "blind": "4"
+   },
+   {
+    "bibkey": "thorstad2024singularity",
+    "published": "6",
+    "blind": "7"
+   },
+   {
+    "bibkey": "wu2024proco",
+    "published": "5",
+    "blind": "4"
+   },
+   {
+    "bibkey": "xu2024hallucination",
+    "published": "5",
+    "blind": "6"
+   },
+   {
+    "bibkey": "yuan2024selfrewarding",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "zelikman2022star",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "zhao2025azr",
+    "published": "1",
+    "blind": "3"
+   },
+   {
+    "bibkey": "zweiger2025seal",
+    "published": "1",
+    "blind": "3"
+   }
+  ]
+ }
+}
