@@ -4,7 +4,7 @@
 
 Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review* by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026. The committed PDF is the delivered **version 2**; the LaTeX sources in `paper/` carry the **version 3 draft**, which implements the second external review's corrections (CI builds it from source).
 
-📄 **[Read the paper](paper/rsi-maturity-ladder-v2.pdf)** · 🔬 [Rebuild the corpus](#reproducing) · 🗺️ [What remains open](GAPS.md)
+📄 **[Read the paper](paper/rsi-maturity-ladder-v2.pdf)** · 🔬 [Rebuild the corpus](#reproducing) · 🗺️ [What remains open](GAPS.md) · 📰 [Lay-audience post (PT-BR)](paper/blog-rsi.html) — a no-FOMO walkthrough of what the evidence does and does not show
 
 ---
 

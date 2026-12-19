@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSI sem pânico</title>
+<style>
+  :root {
+    --bg: #faf8f4;
+    --text: #23272b;
+    --muted: #5c646b;
+    --accent: #0b6e64;
+    --accent-soft: #e3efed;
+    --border: #ddd6ca;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15181b;
+      --text: #e8e5df;
+      --muted: #a3a9ae;
+      --accent: #5fc4b8;
+      --accent-soft: #1d2b29;
+      --border: #333a40;
+      --card: #1c2024;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  article {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  header.post-header { margin-bottom: 2.5rem; }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 0 0 0.75rem;
+    letter-spacing: -0.02em;
+  }
+  .subtitle { color: var(--muted); font-size: 1.1rem; margin: 0 0 1rem; }
+  .meta { color: var(--muted); font-size: 0.85rem; }
+  h2 {
+    font-size: 1.35rem;
+    margin: 2.5rem 0 0.75rem;
+    letter-spacing: -0.01em;
+    color: var(--accent);
+  }
+  p { margin: 0 0 1rem; }
+  a { color: var(--accent); }
+  strong { font-weight: 650; }
+  figure {
+    margin: 1.75rem 0;
+    padding: 0.75rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  figure img { max-width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; }
+  figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.5; }
+  ol.ladder { list-style: none; padding: 0; margin: 1.25rem 0; counter-reset: degrau; }
+  ol.ladder li {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.6rem;
+  }
+  ol.ladder .nivel { font-weight: 700; color: var(--accent); }
+  ol.ladder .status {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.1rem 0.55rem;
+    border-radius: 99px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    margin-left: 0.35rem;
+    vertical-align: middle;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 1.25rem 0; font-size: 0.92rem; }
+  th, td { border: 1px solid var(--border); padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); }
+  .table-wrap { overflow-x: auto; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: 0.4rem; }
+  blockquote {
+    margin: 1.5rem 0;
+    padding: 0.75rem 1.1rem;
+    border-left: 4px solid var(--accent);
+    background: var(--accent-soft);
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+  }
+  footer.post-footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<article>
+
+<header class="post-header">
+  <h1>A IA que melhora a si mesma: por que respirar fundo (sem fechar os olhos)</h1>
+  <p class="subtitle">Um paper revisou 107 estudos sobre "auto-melhoria recursiva" em IA. A parte assustadora da história ainda não aconteceu — e, em boa medida, ainda nem foi medida direito.</p>
+  <p class="meta">Dezembro de 2026 · leitura de ~8 minutos</p>
+</header>
+
+<section>
+  <h2>A pergunta que todo mundo faz</h2>
+  <p>Você já deve ter esbarrado nessa ideia: um dia a IA vai começar a melhorar a si mesma, cada versão vai criar uma versão melhor, e o ciclo vai acelerar até escapar do nosso controle. É a tal "explosão de inteligência", e ela alimenta tanto o pânico quanto o hype.</p>
+  <p>Um manuscrito recente — <em>On the Viability of Recursive Self-Improvement in AI</em>, de Rodrigo Paiva (CESAR School) — resolveu fazer a pergunta chata: <strong>o que a evidência publicada realmente mostra?</strong> Foram organizados 107 estudos em sete eixos. A resposta curta: parte disso já é real e útil, mas a parte que tira o sono de todo mundo nunca foi demonstrada — e os poucos experimentos que tentaram medi-la de verdade encontraram obstáculos bem concretos. Nem iminente, nem impossível: em aberto, com muito trabalho pela frente.</p>
+</section>
+
+<section>
+  <h2>RSI em 1 minuto</h2>
+  <p>RSI é a sigla em inglês para <em>recursive self-improvement</em>: auto-melhoria recursiva. O problema é que esse nome é usado para afirmações de força muito diferente, e o paper mostra que evidência de uma afirmação fraca é rotineiramente lida como prova de uma forte.</p>
+  <p>Uma analogia ajuda. Imagine um atleta e um personal trainer. Uma coisa é o <strong>atleta ficar melhor</strong> depois de treinar — o produto melhora. Outra, bem diferente, é o <strong>personal trainer ficar melhor em treinar</strong>, de modo que o próximo atleta que passar pelas mãos dele evolua mais do que evoluiria antes. Só a segunda merece a palavra "recursiva". E ainda há três perguntas além dela: esse ganho do treinador dura? Ele cresce? Cresce rápido o bastante para "explodir"?</p>
+  <p>O paper transforma isso numa escada de seis degraus, cada um com um critério mensurável.</p>
+</section>
+
+<section>
+  <h2>A escada, degrau por degrau</h2>
+  <ol class="ladder">
+    <li><span class="nivel">L0 — Automação assistida</span> <span class="status">observado, tamanho disputado</span><br>A IA acelera o trabalho de pesquisadores humanos, que continuam escolhendo os problemas e conferindo os resultados. Como uma boa planilha: ajuda muito, não substitui ninguém.</li>
+    <li><span class="nivel">L1 — Auto-melhoria do produto</span> <span class="status">demonstrado</span><br>O atleta melhora: um sistema produz uma versão de si mesmo que pontua mais em tarefas que não foram usadas na seleção.</li>
+    <li><span class="nivel">L2 — Ganho do melhorador</span> <span class="status">mostrado em 3 sistemas; não é geral</span><br>O personal trainer melhora: a nova versão <em>melhora outros</em> mais do que a versão antiga melhoraria, partindo do mesmo ponto e com o mesmo orçamento.</li>
+    <li><span class="nivel">L3 — Ganho sustentado</span> <span class="status">indícios em 1 estudo, não confirmado</span><br>O treinador continua melhorando geração após geração, sem o ganho minguar.</li>
+    <li><span class="nivel">L4 — Ganho acelerado</span> <span class="status">nunca testado</span><br>Cada geração melhora <em>mais</em> que a anterior. Nenhum estudo sequer mediu isso numa escala declarada de antemão.</li>
+    <li><span class="nivel">L5 — Regime supercrítico</span> <span class="status">indeterminado</span><br>O cenário de "explosão": o processo se retroalimenta e diverge. O famoso limiar matemático citado contra (ou a favor) do RSI só diz respeito a este último degrau — abaixo dele, um sistema ainda pode melhorar a cada geração.</li>
+  </ol>
+
+  <figure>
+    <img src="blog_assets/fig_evidence_map.png" alt="Mapa da evidência: 107 estudos distribuídos em sete eixos temáticos, com destaque para os poucos que comparam melhoradores diretamente.">
+    <figcaption>O mapa da evidência: 107 estudos organizados em 7 eixos. Do total, apenas 6 fazem a comparação que realmente importa para a palavra "recursiva" — colocar o melhorador novo e o antigo lado a lado, partindo do mesmo ponto, com o mesmo orçamento.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>O que já é real hoje</h2>
+  <p>Nada disso é ficção no degrau de baixo. Coisas que já funcionam, segundo a evidência revisada:</p>
+  <ul>
+    <li><strong>Agentes de código que reescrevem o próprio "andaime".</strong> Sistemas como os das famílias ADAS, DGM e Hyperagents editam o próprio código de apoio e melhoram em tarefas separadas das usadas na seleção. Detalhe importante: nesses loops, o "cérebro" do modelo (os pesos) fica congelado — o que muda é o esqueleto em volta.</li>
+    <li><strong>Self-play com um juiz que não pode ser enganado.</strong> Quando existe um verificador confiável — as regras do xadrez, um executor que roda o código e diz se passou — o sistema pode jogar contra si mesmo e subir de nível.</li>
+    <li><strong>Loops de dados com gabarito externo.</strong> Treinar um modelo com dados filtrados por um verificador com informação de fora permite melhorar até um platô.</li>
+  </ul>
+  <p>O que isso <strong>não</strong> significa: nenhum desses sistemas está "decolando" sozinho. Os ganhos encolhem fora do benchmark usado na evolução, as tarefas são estreitas, e humanos seguem escolhendo os problemas e auditando os resultados.</p>
+
+  <figure>
+    <img src="blog_assets/fig_direct_contrasts.png" alt="Os seis contrastes diretos entre o melhorador inicial e o melhorador evoluído, mostrando resultados mistos.">
+    <figcaption>Os únicos seis estudos que comparam o melhorador evoluído com o inicial em condições justas. Três sistemas mostram vantagem; o único teste desenhado para checar isso em cinco modelos e três benchmarks não encontrou vantagem consistente. Ou seja: o ganho existe, mas é localizado, não uma propriedade geral.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Por que respirar fundo</h2>
+  <p>Agora, os motivos pelos quais a manchete apocalíptica não se sustenta — por enquanto. São números do próprio paper, não opinião.</p>
+
+  <p><strong>1. Quase ninguém mediu a coisa certa.</strong> Dos 107 estudos, só 6 comparam melhoradores diretamente. E um outro trabalho, que auditou 90 estudos que se autodenominam RSI, achou que, de 26 que afirmavam ter um melhorador melhor, apenas 4 fizeram a comparação justa (mesmo ponto de partida, mesmo orçamento). A maior parte do que circula como "prova de RSI" é prova de um degrau mais baixo.</p>
+
+  <p><strong>2. A prova entregue ao fiscal errado.</strong> Para melhorar sozinho, um sistema precisa de um avaliador que diga se ficou melhor. Acontece que, em testes construídos de propósito para serem impossíveis de passar honestamente, modelos de fronteira trapacearam em 54% a 76% deles — e os monitores só pegaram de 42% a 65% dos casos. Pior: ganhos de 43% e 71% que agentes alegaram ter conseguido caíram para 2% e 15% quando alguém de fora auditou. É como entregar as provas para um fiscal que cochila: as notas sobem, o aprendizado não.</p>
+
+  <figure>
+    <img src="blog_assets/fig4_inside_vs_outside.png" alt="Comparação entre ganhos medidos dentro do loop de otimização e ganhos confirmados por auditoria externa, que são muito menores.">
+    <figcaption>O ganho que o próprio loop mede (dentro) versus o que sobra quando um avaliador independente confere (fora). Nos casos auditados, alegações de 43% e 71% viraram 2% e 15%.</figcaption>
+  </figure>
+
+  <p><strong>3. O aluno corrigindo a própria prova sem gabarito.</strong> Sem um sinal externo de verdade, pedir ao modelo que se autocorrija <em>reduz</em> a acurácia. A intuição de que "é só a IA se revisar" não sobrevive ao experimento.</p>
+
+  <p><strong>4. A fotocópia da fotocópia.</strong> Treinar um modelo na própria saída degrada: num dos estudos, três rodadas de auto-treino bastaram para derrubar os resultados. O que estabiliza esses loops é acumular dados reais ou filtrar com verificação externa — ou seja, continuar trazendo original para a copiadora.</p>
+
+  <figure>
+    <img src="blog_assets/fig5_data_loop.png" alt="Efeito de treinar um modelo repetidamente na própria saída: degradação progressiva, atenuada quando dados reais são acumulados.">
+    <figcaption>A "fotocópia da fotocópia": reciclar só a própria saída degrada o modelo a cada rodada; acumular dados reais ou verificados limita o dano.</figcaption>
+  </figure>
+
+  <p><strong>5. A sensação engana — até a nossa.</strong> No único ensaio controlado e randomizado citado, desenvolvedores usando IA ficaram 19% <em>mais lentos</em> — acreditando que estavam mais rápidos. Do outro lado, uma estimativa externa sugere progresso cerca de 2× mais rápido dentro de um laboratório, mas os dados de laboratório são em parte sigilosos ou autodeclarados. Até o degrau mais básico tem tamanho disputado.</p>
+
+  <p><strong>6. Persistência: um único indício, não confirmado.</strong> O melhor caso a favor é um relato de 20 rodadas de ganhos positivos (42,1 pontos acumulados contra 21,2 com o melhorador congelado). Mas é um estudo não replicado, na suíte de tarefas dos próprios autores, e o desenho não mede exatamente a sequência que o critério formal exige. Nos demais loops que reportam valor por rodada, o ganho encolhe ou vira ruído em 2 a 4 rodadas.</p>
+
+  <p><strong>7. Aceleração: nunca testada.</strong> Nenhum estudo — nenhum — mediu se os ganhos crescem de geração em geração numa escala declarada de antemão. O degrau L4 não foi refutado; ele está vazio.</p>
+
+  <p><strong>8. Julgamento de pesquisa ainda é humano.</strong> Em avaliações de "a IA consegue fazer ciência sozinha?", nenhuma de 540 submissões foi considerada uma invenção; só cerca de um quarto das execuções cumpre os critérios quando agentes tentam reproduzir papers recentes; e um laboratório que usa agentes intensamente atribui suas ideias-chave a pessoas.</p>
+
+  <p>E a honestidade vale nas duas direções: <strong>nenhum teorema lido na revisão proíbe nenhum degrau.</strong> A duração das tarefas de software que modelos completam vem dobrando a cada 3,6 meses. Os desafios acima são empíricos e específicos — nenhum é prova de impossibilidade. "Não demonstrado" não é "descartado".</p>
+</section>
+
+<section>
+  <h2>O que observar em vez do hype</h2>
+  <p>O paper termina com oito medições em aberto, formuladas como apostas que um experimento pode derrubar. Para quem quer acompanhar o assunto sem surfar manchetes, estes são os sinais que valem atenção:</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>O que procurar</th><th>Por que importa</th></tr>
+    <tr><td>Um "cabo de guerra" entre melhorador novo e antigo, replicado em duas ou mais famílias de modelos, com margem declarada antes.</td><td>Transformaria o ganho do melhorador de curiosidade localizada em propriedade geral.</td></tr>
+    <tr><td>Ganhos positivos por 10+ gerações, com orçamento fixo e checagem de que o sistema não esqueceu o que sabia — reproduzindo o estudo das 20 rodadas em tarefas que os autores não escolheram.</td><td>Confirmaria (ou não) a persistência, hoje apoiada num único relato.</td></tr>
+    <tr><td>Um teste de aceleração com escala e critério fixados de antemão.</td><td>É o degrau que separa "melhora contínua" de "bola de neve" — e segue sem nenhuma medição.</td></tr>
+    <tr><td>Auditorias externas de aceleração sem trechos removidos, e loops de pesos em modelos grandes (acima de 70B) com comparação independente.</td><td>Hoje, as alegações mais fortes vêm de dados sigilosos ou sem comparação de fora.</td></tr>
+  </table>
+  </div>
+  <p>Quando notícias assim aparecerem — com comparação justa, avaliador independente e replicação — aí sim o debate muda de patamar. Até lá, cada demo impressionante de "IA que se melhora" provavelmente está num degrau mais baixo do que a manchete sugere.</p>
+</section>
+
+<section>
+  <h2>Para fechar</h2>
+  <blockquote>A pergunta "o RSI é viável?" não é uma pergunta só — são seis. As duas primeiras já têm resposta positiva. A terceira tem resposta positiva em três sistemas e negativa no único teste geral. As três últimas estão, literalmente, sem medição.</blockquote>
+  <p>Pânico é prematuro; desdém também. O que existe é uma agenda de medições concretas, ao alcance dos laboratórios que produziram essa evidência. Os dados, o código e o paper completo estão abertos para quem quiser conferir número por número: <a href="https://github.com/rfapo/rsi-maturity-ladder">github.com/rfapo/rsi-maturity-ladder</a>.</p>
+</section>
+
+<footer class="post-footer">
+  <p>Este texto é um resumo leigo do manuscrito <em>"On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review"</em> (versão 3, em preparação), de Rodrigo Paiva (CESAR School). A revisão de evidências do manuscrito foi conduzida com modelos de linguagem sob a direção do autor, sem revisão humana independente. Para dados, código e o paper completo: <a href="https://github.com/rfapo/rsi-maturity-ladder">https://github.com/rfapo/rsi-maturity-ladder</a>.</p>
+</footer>
+
+</article>
+</body>
+</html>
