@@ -1,0 +1,877 @@
+n,axis,first_seen_base,query_literal,id,title,first_author,year
+1,1,arxiv,"all:""recursive self-improvement""",2603.06333v1,SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement,Subramanyam Sahoo,2026-03-06
+2,1,arxiv,"all:""recursive self-improvement""",2611.10787v1,Trustworthy Recursive Self-Improvement with Statistical Guarantees,Zihe Gao,2026-11-07
+3,1,arxiv,"all:""recursive self-improvement""",2611.40290v1,RECAST: Training-Based Recursive Self-Improvement in VideoLLM,Weijie Zhu,2026-11-30
+4,1,arxiv,"all:""recursive self-improvement""",1312.6764v1,Bounded Recursive Self-Improvement,E. Nivel,2013-12-24
+5,1,arxiv,"all:""recursive self-improvement""",2610.20431v3,SwarmRSI: Recursive Self-Improvement through Evolving Scientific Agent Swarm,Qianru Meng,2026-10-14
+6,1,arxiv,"all:""recursive self-improvement""",2611.40749v1,Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models,Jingyu Hu,2026-11-30
+7,1,arxiv,"all:""recursive self-improvement""",2611.10261v1,Is Recursive Self-Improvement Safe?,Vincent Conitzer,2026-11-06
+8,1,arxiv,"all:""recursive self-improvement""",1805.06610v1,A Formulation of Recursive Self-Improvement and Its Possible Efficiency,Wenyi Wang,2018-05-17
+9,1,arxiv,"all:""recursive self-improvement""",2611.39595v2,Grounded Recursive Self-Improvement of Robot Agents,Zhanjiang Yang,2026-11-29
+10,1,arxiv,"all:""recursive self-improvement""",2609.33398v1,COEVO: Co-Evolving Context and Parameters for Recursive Self-Improvement,Siwei Chen,2026-09-27
+11,1,arxiv,"all:""recursive self-improvement""",2609.24972v3,RRSI: Regularized Recursive Self-Improvement of Agent Harnesses,Peng Xia,2026-09-21
+12,1,arxiv,"all:""recursive self-improvement""",2611.11558v1,InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure, InfraRSI Team,2026-11-08
+13,1,arxiv,"all:""recursive self-improvement""",2611.30965v1,Beyond Self-Consistency: Recursive Self-Improvement at Test Time,Jianyu Wu,2026-11-23
+14,1,arxiv,"all:""recursive self-improvement""",2610.33624v1,RSI Arena: Towards Recursive Self-Improvement with Human Feedback,Yue Huang,2026-10-24
+15,1,arxiv,"all:""recursive self-improvement""",2609.36235v2,MERID: Multimodal Exploration via Recursive Self-Improvement Agents for Major Depression Analysis,Lei Liu,2026-09-28
+16,1,arxiv,"all:""recursive self-improvement""",2607.25886v1,RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement,Fanqing Meng,2026-07-28
+17,1,arxiv,"all:""recursive self-improvement""",2612.22689v1,Evaluating Recursive Self-Improvement for Agent Token Efficiency,Junle Li,2026-12-14
+18,1,arxiv,"all:""recursive self-improvement""",2611.37168v1,"What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",Zhaoxu Liu,2026-11-27
+19,1,arxiv,"all:""recursive self-improvement""",2609.27389v1,EvoAudio: Recursive Self-Improvement for Audio Understanding,Yuxiang Wang,2026-09-23
+20,1,arxiv,"all:""recursive self-improvement""",2609.24838v1,MedRSI: Recursive Self-Improvement for Medical Agents via Clinically Aligned Self-Evolution,Junde Wu,2026-09-21
+21,1,arxiv,"all:""recursive self-improvement""",2611.07469v1,Recursive Self-Improvement for Long-Horizon Role-Playing Dialogue,Y. L. Li,2026-11-05
+22,1,arxiv,"all:""recursive self-improvement""",2611.18856v2,Self-Improvement Memory Enables Continual Recursive Self-Improvement,Xin Yu,2026-11-13
+23,1,arxiv,"all:""recursive self-improvement""",2607.15314v3,Cura 1T: Healthcare Foundation Model via Recursive Self-Improvement,Haolin Chen,2026-07-15
+24,1,openalex,recursive self-improvement,W1719901447,Bounded Recursive Self-Improvement,Eric Nivel,2013
+25,1,openalex,recursive self-improvement,W4412889810,Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement,Xunjian Yin,2025
+26,1,openalex,recursive self-improvement,W7214002283,RRSI: Regularized Recursive Self-Improvement of Agent Harnesses,Peng Xia,2026
+27,1,openalex,recursive self-improvement,W7214244233,Bayesian Recursive Self-Improvement,Yongchao Huang,2026
+28,1,openalex,recursive self-improvement,W7225725685,Is Recursive Self-Improvement Safe?,Vincent Conitzer,2026
+29,1,openalex,recursive self-improvement,W7251940530,Recursive Self-Improvement,Ho Yeol Choi,2026
+30,1,openalex,recursive self-improvement,W7213353131,Dream-RSI: Recursive Self-Improvement through Evolving Worlds,Tong Zheng,2026
+31,1,openalex,recursive self-improvement,W7223243871,Toward Recursive Self-Improvement in Physical AI,Meng Luo,2026
+32,1,openalex,recursive self-improvement,W7225727441,Trustworthy Recursive Self-Improvement with Statistical Guarantees,Zihe Gao,2026
+33,1,openalex,recursive self-improvement,W7215072796,Recursive Self-Improvement in AI: A Survey,Hao Wu,2026
+34,1,openalex,recursive self-improvement,W7171709064,RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement,Fanqing Meng,2026
+35,1,openalex,recursive self-improvement,W7167835225,Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops,Mingguang Chen,2026
+36,1,openalex,recursive self-improvement,W7212220037,The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement,Yi Duan,2026
+37,1,openalex,recursive self-improvement,W7221061354,RSIGym: A Flexible Environment for Recursive Self-Improvement,Fanqing Meng,2026
+38,1,openalex,recursive self-improvement,W7241938999,Grounded Recursive Self-Improvement of Robot Agents,Zhanjiang Yang,2026
+39,1,openalex,recursive self-improvement,W7222291732,AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents,Peidong Wang,2026
+40,1,openalex,recursive self-improvement,W7214163907,EvoAudio: Recursive Self-Improvement for Audio Understanding,Yuxiang Wang,2026
+41,1,openalex,recursive self-improvement,W7215081725,EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation,Haoran Lang,2026
+42,1,openalex,recursive self-improvement,W7221072444,Recursive Self-Improvement through Multi-Agent Self-Supervision,Hyunin Lee,2026
+43,1,openalex,recursive self-improvement,W7244367377,Recursive Self-Improvement Governance: A Scoping Review,Sophie Clargo,2026
+44,1,openalex,recursive self-improvement,W7213271835,RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments,Sibo Zhu,2026
+45,1,openalex,recursive self-improvement,W7215082441,CollabFlow: Recursive Self-Improvement of Agent Collaboration,Xiao Huang,2026
+46,1,openalex,recursive self-improvement,W7213419297,ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents,Shuhan Xue,2026
+47,1,crossref,recursive self-improvement,10.7249/pea5068-1,Recursive Self-Improvement and Automated AI Research and Development,,2026
+48,1,crossref,recursive self-improvement,10.21203/rs.3.rs-12143198/v1,Minimum-Entropy Recursive Self-Improvement,"You, Barco Jie",2026
+49,1,crossref,recursive self-improvement,10.2139/ssrn.6091646,"Authority Transfer in Recursive and Networked AI Systems Closed-Loop Self-Improvement (CLSI), Recursive Leverage (RLF), and Synchronized Recursive Leverage (SRL)","Erckenbrack, Adrian",2026
+50,1,crossref,recursive self-improvement,10.2139/ssrn.6082447,On Closed-Loop Self-Improvement Interval (CLSI) and Recursive Leverage Factor (RLF) A Conceptual Framework for Recursive Intelligence Systems,"Erckenbrack, Adrian",2026
+51,1,crossref,recursive self-improvement,10.20944/preprints202611.1879.v1,From Recursive Self-Improvement to Human-AI Reciprocal Improvement,"Liu, Wei",2026
+52,1,crossref,recursive self-improvement,10.2139/ssrn.5841962,Human Superintelligence: How you can develop it using recursive self-improvement,"Stewart, John",2025
+53,1,crossref,recursive self-improvement,10.2139/ssrn.7778699,"MarketMind: Evolution, Recursive Self-Improvement (RSI) and the Search for a Learning Trader","Marturana, Adam",2026
+54,1,crossref,recursive self-improvement,10.2139/ssrn.7016259,"The Threshold Trap: Recursive Self-Improvement, the Economics of Self-Production, and the Case for Predictive Harm Assessment","Gilly, Travis",2026
+55,1,crossref,recursive self-improvement,10.64898/2026.10.20.760442,ScienceRSI: Recursive Scientific Self-Improvement,"Xu, Xun",2026
+56,1,crossref,recursive self-improvement,10.31234/osf.io/qkp75_v1,Creativity Geometry: Recursive Creative Self-Improvement Through System-3 Metacognitive Scaffolding,"Chávez-Autor, Juan Carlos",2026
+57,1,crossref,recursive self-improvement,10.64628/ab.4a5vufpfg,Is recursive self‑improvement the dawning of AI superintelligence?,"Madden, Michael",2026
+58,1,crossref,recursive self-improvement,10.2139/ssrn.7813780,Training AI to Exercise Judgment on Hard Problems A Court for Recursive Self-Improvement,"Stamland, Tommy",2026
+59,1,crossref,recursive self-improvement,10.21428/36973002.e0ba5ff3,Recursive self-improvement in artificial intelligence: to what end and under whose control?,"Lloret Egea, Juan Antonio",2026
+60,1,crossref,recursive self-improvement,10.2139/ssrn.7154818,Bayes on a Budget Recursive Self-Improvement and Generative Bayesian Computation,"Polson, Nicholas G.",2026
+61,1,crossref,recursive self-improvement,10.66977/xsci.2611.000r,HarnessMM: Recursive Self-Improvement for Harness Token Efficiency,"Jiang, Yuhua",2026
+62,1,crossref,recursive self-improvement,10.2139/ssrn.7813419,Financial Guardrails as a Complement to Pacing: Arbitrage Feedback in Models of Recursive Self-Improvement,"Taylor, Jon",2026
+63,1,crossref,recursive self-improvement,10.2139/ssrn.7140000,Modelling the Economics of Recursive Self-improvement A First-principles Analysis of Anthropic's Reported Metrics,"Chauhan, Tanishq",2026
+64,1,crossref,recursive self-improvement,10.35542/osf.io/c9nj3_v1,"The Endogenous Machine: Recursive Self-Improvement, Velocity Compression, and Compounding Policy Lag in BC Secondary Schools","O'Keefe, Greg",2026
+65,1,crossref,recursive self-improvement,10.20944/preprints202610.2228.v1,ScienceRSI: Recursive Scientific Self-Improvement,"Xu, Xun",2026
+66,1,crossref,recursive self-improvement,10.36227/techrxiv.176972273.31835965/v1,Intelligence Flywheel: A Conjecture on Recursive Self-Improvement and the Dynamics of AI Progress,"Fang, Xinmin",2026
+67,1,crossref,recursive self-improvement,10.3390/e28090951,Self-Referential Introspection in Large Language Models: The Critical Threshold for Recursive Self-Improvement,"Zhang, Jiang",2026
+68,1,crossref,recursive self-improvement,10.20944/preprints202610.2080.v1,Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges,"Huang, Yu",2026
+69,1,crossref,recursive self-improvement,10.66977/xsci.2611.000p,HarnessMinusMinus-V: Recursive Self-Improvement for Visual Agent Harness Token Efficiency,"Jiang, Yuhua",2026
+70,1,crossref,recursive self-improvement,10.24108/preprints-3115307,The Gödel Dyad: Asymmetric Resonance as a Relational Framework for Recursive Self-Improvement in Cognitive Architectures,"Volkov, Asen",2026
+71,1,arxiv,"all:""self-improving"" AND all:""agent""",2607.13104v2,Self-Improvements in Modern Agentic Systems: A Survey,Zhe Ren,2026-07-14
+72,1,arxiv,"all:""self-improving"" AND all:""agent""",2611.39809v2,Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds,Chang Dong,2026-11-29
+73,1,arxiv,"all:""self-improving"" AND all:""agent""",2611.41879v1,Vision in the Era of Agents: Toward Recursive Self-Improvement,Dong Chen,2026-11-30
+74,1,arxiv,"all:""self-improving"" AND all:""agent""",2610.11464v1,Who Verifies the Verifier? Co-Evolving Inspectable Graders with Self-Improving Agents,Xing Zhang,2026-10-08
+75,1,arxiv,"all:""self-improving"" AND all:""agent""",2609.00069v1,Auditing Harness Tampering in Self-Improving Agents,Xing Wang,2026-08-30
+76,1,arxiv,"all:""self-improving"" AND all:""agent""",2606.04455v1,The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?,Xinyu Lu,2026-06-03
+77,1,arxiv,"all:""self-improving"" AND all:""agent""",2611.23067v1,Values Shape What Self-Improving Coding Agents Build,Jason Liang,2026-11-17
+78,1,arxiv,"all:""self-improving"" AND all:""agent""",2602.02051v1,SIDiffAgent: Self-Improving Diffusion Agent,Shivank Garg,2026-02-02
+79,1,arxiv,"all:""self-improving"" AND all:""agent""",2611.39123v1,Recursively Self-Improving LLM Agents with Causality-Driven Exploration,Langzhou He,2026-11-28
+80,1,arxiv,"all:""self-improving"" AND all:""agent""",2506.05109v1,Truly Self-Improving Agents Require Intrinsic Metacognitive Learning,Tennison Liu,2025-06-05
+81,1,arxiv,"all:""self-improving"" AND all:""agent""",2608.23552v1,Prime Agent: A Self-Improving RLM Harness,Seth Karten,2026-08-24
+82,1,arxiv,"all:""self-improving"" AND all:""agent""",2608.18066v2,"On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",Qinyuan Ye,2026-08-18
+83,1,arxiv,"all:""self-improving"" AND all:""agent""",2609.32091v1,Memory as Middleware for Self-Improving AI Agents,K. R. Jayaram,2026-09-25
+84,1,arxiv,"all:""self-improving"" AND all:""agent""",2611.22299v1,Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses,Deep Shah,2026-11-17
+85,1,arxiv,"all:""self-improving"" AND all:""agent""",2608.00017v1,Memory Reward Inflation in Self-Improving LLM Agents,Mohammad Asadolahi,2026-06-29
+86,1,arxiv,"all:""self-improving"" AND all:""agent""",2607.10526v5,"Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents",Xutao Mao,2026-07-12
+87,1,arxiv,"all:""self-improving"" AND all:""agent""",2610.35579v1,Infinity Machine: a self-improving AI agent for research,Harish Santhanalakshmi Ganesan,2026-10-26
+88,1,arxiv,"all:""self-improving"" AND all:""agent""",2502.04780v1,SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning,Wanjia Zhao,2025-02-07
+89,1,arxiv,"all:""self-improving"" AND all:""agent""",2612.12448v1,Kinex: One Self-Improving Agent for Every Robot,Chenxiao Gao,2026-12-08
+90,1,arxiv,"all:""self-improving"" AND all:""agent""",2612.09394v2,Self-Improving Agentic Data Generation,Andrew Y. Guo,2026-12-06
+91,1,arxiv,"all:""self-improving"" AND all:""agent""",2609.38288v1,AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks,Hongjin Qian,2026-09-29
+92,1,arxiv,"all:""self-improving"" AND all:""agent""",2606.26294v3,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators,Alex Iacob,2026-06-24
+93,1,arxiv,"all:""self-improving"" AND all:""agent""",2610.18484v2,ReTerm: Recovery Training for Self-Improving Terminal Agents,Wei Xie,2026-10-13
+94,1,openalex,self-improving agent,W7166807240,Reinforcement Learning for Self-Improving Agent with Skill Library,Jiongxiao Wang,2026
+95,1,openalex,self-improving agent,W4412505633,Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,Jenny Zhang,2025
+96,1,openalex,self-improving agent,W7206193997,Auditing Harness Tampering in Self-Improving Agents,Xing Wang,2026
+97,1,openalex,self-improving agent,W4414971540,On The Statistical Limits of Self-Improving Agents,"Wang, Charles L.",2026
+98,1,openalex,self-improving agent,W4416137596,Truly Self-Improving Agents Require Intrinsic Metacognitive Learning,Tennison Liu,2025
+99,1,openalex,self-improving agent,W7236546623,Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,Jenny Zhang,2026
+100,1,openalex,self-improving agent,W7160755553,Structural Control of Self-Improving Agents,Mohammed ZERROUK,2026
+101,1,openalex,self-improving agent,W7171550432,Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents,Diandian Guo,2026
+102,1,openalex,self-improving agent,W7203757690,"On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",Qinyuan Ye,2026
+103,1,openalex,self-improving agent,W7172518711,"The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions",Shuaiqi Liu,2026
+104,1,openalex,self-improving agent,W7239411384,Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation,Jinzhong Gu,2026
+105,1,openalex,self-improving agent,W4416037182,Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance,Yufei He,2025
+106,1,openalex,self-improving agent,W7155410238,Self-Improving Agentic Systems,Gauri Gupta,2026
+107,1,openalex,self-improving agent,W7214890487,SelfSearch: Reward-Free Search for Self-Improving Agents,Jungwoo Yang,2026
+108,1,openalex,self-improving agent,W7248798109,Self-Improving Agentic Data Generation,Andrew Y. Guo,2026
+109,1,openalex,self-improving agent,W7237066429,A Causal Safety Lifecycle for Self-Improving Agents,Association for Computational Linguistics 2026,2026
+110,1,openalex,self-improving agent,W4413005071,Self-Improving Agentic AI Through Bayesian Meta-Learning,Kaushik Bar,2025
+111,1,openalex,self-improving agent,W7252140771,Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot,Thinker Team,2026
+112,1,openalex,self-improving agent,W7225984437,RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving,Binghang Lu,2026
+113,1,openalex,self-improving agent,W7248879812,Kinex: One Self-Improving Agent for Every Robot,Chenxiao Gao,2026
+114,1,openalex,self-improving agent,W7168408226,Reinforcement Learning for Self-Improving Agent with Skill Library,Association for Computational Linguistics 2026,2026
+115,1,openalex,self-improving agent,W7166707006,Experience Graphs: The Data Foundation for Self-Improving Agents,Gang Liao,2026
+116,1,crossref,self-improving agent,10.17706//jsw.10.8.1037-1044,A Stepwise Self-adaptive Model for Improving Cloud Efficiency Based on Multi-Agent Features,"Tolba, Amr",2015
+117,1,crossref,self-improving agent,10.1021/acsaelm.4c01305.s001,Improving the Density and Electrical Properties of Self-Reducing Reactive Silver Inks by Suppressing Complexing Agent Evaporation,,
+118,1,crossref,self-improving agent,10.2139/ssrn.7707158,Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses,"Shah, Deep",2026
+119,1,crossref,self-improving agent,10.1109/iat.2004.1342950,Self improving coordination in multi agent filtering framework,"Albayrak, S.",
+120,1,crossref,self-improving agent,10.2139/ssrn.6140555,STRIVE: Self-Improving Agent Training via Evolutionary Trajectory Flywheel,"Zhu, Qianya",2026
+121,1,crossref,self-improving agent,10.2139/ssrn.7334978,Adversarial Self-Play as a Training Paradigm for Improving Agent Debugging and Failure Detection Capabilities,"Briggt, Magnus",2026
+122,1,crossref,self-improving agent,10.1145/3786335.3813199,Pathfinder: Self-Improving Agent Trace Analysis via Adversarial Self-Play and Code Execution,"Atreja, Dhruv",2026
+123,1,crossref,self-improving agent,10.4324/9780203018637-21,"Change, social justice, and re-liability: reflections of a secret (change) agent",,2004
+124,1,crossref,self-improving agent,10.64643/ijirtv12i11-197515-459,Understanding the Self-Improving Machine Agent Learning Process in Gaming AI,,2026
+125,1,crossref,self-improving agent,10.52202/085713-4148,SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning,"Zhao, Wanjia",2025
+126,1,crossref,self-improving agent,10.1109/icac.2016.40,Towards Dynamic Epistemic Learning of Actions for Self-Improving Agents and Multi-agent Systems,"Wang, Shuai",2016
+127,1,crossref,self-improving agent,10.2139/ssrn.6906675,Self-Improving Alpha Mining for Quantitative Trading via Multi-Agent Large Language Models with Knowledge Base Accumulation,"Vu, Son  Minh",2026
+128,1,crossref,self-improving agent,10.32657/10356/175775,Teachable agent for improving Ikigai,,
+129,1,crossref,self-improving agent,10.18653/v1/2026.findings-acl.98,Towards Self-Improving Error Diagnosis in Multi-Agent Systems,"Li, Jiazheng",2026
+130,1,crossref,self-improving agent,10.2139/ssrn.6690499,Deploying Self-Improving AI Agents on Apple Silicon with OpenClaw and NVIDIA Nemotron A Practitioner's Guide to Automated Agent Replication A Production Deployment Case Study,"Tanveer, Adnan",2026
+131,1,crossref,self-improving agent,10.1016/j.eswa.2026.132010,Self-improving multi-agent framework for zero-shot multimodal information extraction,"Situ, Runwei",2026
+132,1,crossref,self-improving agent,10.1109/ica67499.2025.00025,A Self-Improving Multi-Agent Framework for Dynamic Portfolio Management,"Zhan, Wanjie",2025
+133,1,crossref,self-improving agent,10.22214/ijraset.2026.84109,Self-Improving Agent for LLM Prompt Optimization and Benchmarking,"Bhavana, Maheshwaram",2026
+134,1,crossref,self-improving agent,10.1109/itsc.2019.8916903,Advanced Self-Improving Ramp Metering Algorithm based on Multi-Agent Deep Reinforcement Learning,"Deng, Fuwen",2019
+135,1,crossref,self-improving agent,10.1101/2025.09.11.675747,Automating RNA-Ligand Interaction Modeling via a Self-Improving LLM Agent,"Kuang, Zhejun",2025
+136,1,crossref,self-improving agent,10.2118/217860-ms,Experimental Study of Self-Degrading Diverting Agent Particles Used for Improving Hydraulic Fracture Placement,"Trif, V. Cosmin",2024
+137,1,crossref,self-improving agent,10.1038/s41598-025-12924-5,Assessing carbon–neutral supercapacitors in renewable energy systems with self-improving agent-based molecular fuzzy intelligent algorithms,"Castillo, Oscar",2025
+138,1,crossref,self-improving agent,10.1007/978-3-0348-6553-1_2,A design for self-improving teaching systems,"O’Shea, Tim",1979
+139,1,crossref,self-improving agent,10.1007/978-3-0348-6553-1_4,An implementation of a self-improving teaching program,"O’Shea, Tim",1979
+140,1,crossref,self-improving agent,10.1007/s10458-014-9274-0,Risk management for self-adapting self-organizing emergent multi-agent systems performing dynamic task fulfillment,"Hudson, Jonathan",2015
+141,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2605.17373v2,FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics,Qiran Zou,2026-05-17
+142,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2610.38691v2,Beyond fabrication: Misattributed numbers in papers written by AI research agents,Mosab Alfaqeeh,2026-10-28
+143,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2511.15593v2,What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,Alexis Audran-Reiss,2025-11-19
+144,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2612.09905v4,ResearchWorld: Evaluating and Improving AI Research Agents,Jieke Wu,2026-12-06
+145,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2611.31027v1,ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents,Egor Pakhomov,2026-11-23
+146,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2604.05018v2,PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing,Yiwen Song,2026-04-06
+147,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2606.00644v3,ForeSci: Evaluating LLM Agents for Forward-Looking AI Research Judgment,Qiuyu Tian,2026-05-30
+148,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2608.13940v2,AI Research Preference Models,Thomas Simon Foster,2026-08-14
+149,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2506.00794v1,Predicting Empirical AI Research Outcomes with Language Models,Jiaxin Wen,2025-06-01
+150,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2602.06855v3,AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents,Alisia Lupidi,2026-02-06
+151,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2505.24785v2,EXP-Bench: Can AI Conduct AI Research Experiments?,Patrick Tser Jern Kon,2025-05-30
+152,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2505.18705v1,AI-Researcher: Autonomous Scientific Innovation,Jiabin Tang,2025-05-24
+153,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2507.16280v1,ResearcherBench: Evaluating Deep AI Research Systems on the Frontiers of Scientific Inquiry,Tianze Xu,2025-07-22
+154,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2510.10909v5,PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature,Daoyu Wang,2025-10-13
+155,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2610.00074v1,K-Dense BYOK: An Open-Source AI Research Assistant That Runs Locally and Keeps a Hash-Chained Lab Notebook,Aubrey M. Brueckner,2026-09-04
+156,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2410.22553v1,ML Research Benchmark,Matthew Kenney,2024-10-29
+157,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2507.08038v4,AblationBench: Evaluating Automated Planning of Ablations in Empirical AI Research,Talor Abramovich,2025-07-09
+158,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2611.24887v1,"Ground, Iterate, Trace: Decomposing AI Research Ideation",Samson Yu,2026-11-18
+159,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2603.24402v2,AI-Supervisor: Autonomous AI Research Supervision via a Persistent Research World Model,Yunbo Long,2026-03-25
+160,2,arxiv,"all:""AI research"" AND all:""agent"" AND all:""benchmark""",2609.11975v1,AI-Research Agents in the Wild. From GitHub and arXiv to Regularities and Gaps,Aleksey Komissarov,2026-09-01
+161,2,openalex,AI research agent benchmark evaluation,W7146976005,MedResearchBench: A Multi-Domain Benchmark for Evaluating AI Research Agents on Clinical Medical Research,Shuping Tan,2026
+162,2,openalex,AI research agent benchmark evaluation,W4412877164,Evaluation and Benchmarking of LLM Agents: A Survey,Mahmoud Mohammadi,2025
+163,2,openalex,AI research agent benchmark evaluation,W4408167800,"Generative AI and LLMs for Critical Infrastructure Protection: Evaluation Benchmarks, Agentic AI, Challenges, and Opportunities",Yagmur Yigit,2025
+164,2,openalex,AI research agent benchmark evaluation,W4415257516,Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation,Sayash Kapoor,2026
+165,2,openalex,AI research agent benchmark evaluation,W4400337927,AI Agents That Matter,Sayash Kapoor,2025
+166,2,openalex,AI research agent benchmark evaluation,W4414918422,Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks,Jianghui Wang,2025
+167,2,openalex,AI research agent benchmark evaluation,W4414587939,MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research,Hui Chen,2025
+168,2,openalex,AI research agent benchmark evaluation,W4417114727,Deep Research Bench: Evaluating AI Web Research Agents,FutureSearch,2025
+169,2,openalex,AI research agent benchmark evaluation,W4417160709,Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks,Antoine Bigeard,2025
+170,2,openalex,AI research agent benchmark evaluation,W4389983566,Benchmarks for Physical Reasoning AI,Andrew Melnik,2023
+171,2,openalex,AI research agent benchmark evaluation,W7138839765,"Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges",Anshuman Chhabra,2026
+172,2,openalex,AI research agent benchmark evaluation,W4404088402,SPA-Bench: A Comprehensive Benchmark for SmartPhone Agent Evaluation,Jingxuan Chen,2025
+173,2,openalex,AI research agent benchmark evaluation,W7164577541,Benchmarking AI Agents for Addressing Scientific Challenges Across Scales,Tianyu Liu,2026
+174,2,openalex,AI research agent benchmark evaluation,W4403707291,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,Zachary S. Siegel,2024
+175,2,openalex,AI research agent benchmark evaluation,W2920151874,EvalAI: Towards Better Evaluation Systems for AI Agents,Deshraj Yadav,2019
+176,2,openalex,AI research agent benchmark evaluation,W4391899415,AI Hospital: Benchmarking Large Language Models in a Multi-agent Medical Interaction Simulator,Zhihao Fan,2024
+177,2,openalex,AI research agent benchmark evaluation,W7168082644,A BENCHMARK FRAMEWORK FOR EVALUATING AUTONOMOUS AI AGENTS IN ACCOUNTING,"Shodiyeva Malika Shermatovna, Mirzamaxmudova Mohigul Ulug'bek qizi , Mahmudjonov Humoyun Ulug'bek o'g'li",2026
+178,2,openalex,AI research agent benchmark evaluation,W7236543545,AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents,Maksym Andriushchenko,2025
+179,2,openalex,AI research agent benchmark evaluation,W7202253502,Comparative benchmarking of AI research agents for omics data interpretation,Nikita V. Basov,2026
+180,2,openalex,AI research agent benchmark evaluation,W7158365662,AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery,Lei Xiong,2026
+181,2,openalex,AI research agent benchmark evaluation,W7221987330,Into the Unknown: Benchmarking AI agents on open scientific research problems,Seungone Kim,2026
+182,2,openalex,AI research agent benchmark evaluation,W7156104865,AgentClinic: a multimodal benchmark for tool-using clinical AI agents,Samuel Schmidgall,2026
+183,2,openalex,AI research agent benchmark evaluation,W7115592956,AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets,Tianyu Fan,2025
+184,2,crossref,AI research agent benchmark evaluation,10.1145/3793653.3793762,Saving SWE-Bench: A Benchmark Mutation Approach for Realistic Agent Evaluation,"Garg, Spandan",2026
+185,2,crossref,AI research agent benchmark evaluation,10.21203/rs.3.rs-11133816/v1,A live agent benchmark of independent action authorization for healthcare AI agents,"Senapati, Lipsa",2026
+186,2,crossref,AI research agent benchmark evaluation,10.2139/ssrn.7622058,Agent-Gov-Bench: A Benchmark for Governance Continuity in Autonomous AI Agents under Runtime Failures,"Yenaganti, Kiran",2026
+187,2,crossref,AI research agent benchmark evaluation,10.2139/ssrn.7623298,Agent-Gov-Bench: A Benchmark for Governance Continuity in Autonomous AI Agents under Runtime Failures,"Yenaganti, Kiran",2026
+188,2,crossref,AI research agent benchmark evaluation,10.3389/frobt.2026.1877762,OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark,"Sanabria, Dan",2026
+189,2,crossref,AI research agent benchmark evaluation,10.21203/rs.3.rs-9801639/v1,From Organizational Knowledge to AI Agent Memory: Empirical Validation of the SECI Model on the LongMemEval Benchmark,"Żatuchin, Dmitrij",2026
+190,2,crossref,AI research agent benchmark evaluation,10.20944/preprints202611.1778.v1,"SignSense-Agent: A Condition-Aware AI Agent and a Reproducible Robustness Benchmark for Traffic-Sign OCR Under Adverse Weather, Glare and Adversarial Stickers","Waghmare, Ajay A.",2026
+191,2,crossref,AI research agent benchmark evaluation,10.38124/ijisrt/26jul1377,Research &amp; System Architecture of Cognitive AI Agent Benchmark for Doctoral Thesis,"Minh, Trinh Quang",2026
+192,2,crossref,AI research agent benchmark evaluation,10.5220/0014252500004084,AIGVE-Tool: AI-Generated Video Evaluation Toolkit with Multifaceted Benchmark,"Xiang, Xinhao",2026
+193,2,crossref,AI research agent benchmark evaluation,10.3389/frobt.2026.1758391,Human–AI co-research on design and evaluation of Embodied Conversational Agent in rehabilitation contexts,"Lekova, Anna",2026
+194,2,crossref,AI research agent benchmark evaluation,10.21275/sr241112035318,Evaluation of Vertex AI Agent for Investment Product Support: Enhancing Customer Service in Asset Management,"Majumdar, Ananth",2024
+195,2,crossref,AI research agent benchmark evaluation,10.1109/uemcon70256.2026.11775593,Agent Operational Reliability Engineering: An Integrated Site Reliability Operating Model and Conformance Benchmark for Autonomous AI Agent Systems,"Gopinath, Srinath",2026
+196,2,crossref,AI research agent benchmark evaluation,10.3390/ai6020029,Priv-IQ: A Benchmark and Comparative Evaluation of Large Multimodal Models on Privacy Competencies,"Shahriar, Sakib",2025
+197,2,crossref,AI research agent benchmark evaluation,10.2139/ssrn.7679498,A Proposed Human-Governed Multi-agent AI Framework with Human-in-the-Loop Oversight: Evidence-aware Knee MRI Benchmark Analysis,"Kamran, Stephen",2026
+198,2,crossref,AI research agent benchmark evaluation,10.1109/iclad65226.2025.00033,ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation,"Allam, Ahmed",2025
+199,2,crossref,AI research agent benchmark evaluation,10.2139/ssrn.7483700,"Benchmark Evaluation of the WordBinary AI-Text Detection Model on 9,000 AI-Generated Texts and 2,000 Pre-2015 Human Academic-Paper Samples","Curan, Kiah",2026
+200,2,crossref,AI research agent benchmark evaluation,10.51244/ijrsi.2026.1303000020,"Emergent Autonomous Sub-Agent Spawning in LLM-Based Multi-Agent Software Engineering Systems:An Empirical Case Study, Controlled Pilot Experiment, and Benchmark Framework""Can AI Agents Have Babies?""","Shukla, Akshat",2026
+201,2,crossref,AI research agent benchmark evaluation,10.21203/rs.3.rs-10448398/v1,"Benchmark Evaluation of the WordBinary AI-Text Detection Model on 9,000 AI-Generated Texts and 2,000 Pre-2015 Human Academic-Paper Samples","Curan, Kiah",2026
+202,2,crossref,AI research agent benchmark evaluation,10.2139/ssrn.7029058,"The Benchmark Ceiling: Human Judgment, Evaluation Scarcity, and the Political Economy of AI Capability Measurement","Esposito, Mark",2026
+203,2,crossref,AI research agent benchmark evaluation,10.52591/lxai2019120812,An Evaluation Benchmark for Online Discussion Representation Models,"Correa, Tulio",2019
+204,2,crossref,AI research agent benchmark evaluation,10.2139/ssrn.7264680,"Can AI Close the Grant Funding Gap? A Multi-Agent LLM System for Automated Grant Application Generation with Blind Expert Evaluation, Single-Agent Baseline Comparison, and Design Science Research Framework","Blege, Anita",2026
+205,2,crossref,AI research agent benchmark evaluation,10.20517/aiagent,AI Agent,,
+206,2,crossref,AI research agent benchmark evaluation,10.1145/3805760.3814931,AgentTelemetry: A Fault Detection Benchmark and Toolkit for LLM Agent Observability,"Balusu, Krishna Chaitanya",2026
+207,2,crossref,AI research agent benchmark evaluation,10.61700/dt46n143srnvl2951,Build Your Own AI Research Agent,"Chindelevitch, Leonid",2026
+208,2,crossref,AI research agent benchmark evaluation,10.20517/aiagent.2025.08,AI as a catalyst for transforming scientific research: a perspective,"Li, Limin",2025
+209,2,semanticscholar,AI research agent benchmark evaluation,2508.06600,BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent,Zi-Jian Chen,2025
+210,2,semanticscholar,AI research agent benchmark evaluation,2511.15593,What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,Alexis Audran-Reiss,2025
+211,2,semanticscholar,AI research agent benchmark evaluation,2409.11363,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,Zachary S. Siegel,2024
+212,2,semanticscholar,AI research agent benchmark evaluation,2506.23719,DABstep: Data Agent Benchmark for Multi-step Reasoning,Alex Egg,2025
+213,2,semanticscholar,AI research agent benchmark evaluation,2509.16952,AirQA: A Comprehensive QA Dataset for AI Research with Instance-Level Evaluation,Tian-Cheng Huang,2025
+214,2,semanticscholar,AI research agent benchmark evaluation,2506.22598,RExBench: Can coding agents autonomously implement AI research extensions?,Nicholas Edwards,2025
+215,2,semanticscholar,AI research agent benchmark evaluation,2407.00466,BioKGBench: A Knowledge Graph Checking Benchmark of AI Agent for Biomedical Science,Xin-Na Lin,2024
+216,2,semanticscholar,AI research agent benchmark evaluation,2510.10909,PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature,Dao-Yu Wang,2025
+217,2,semanticscholar,AI research agent benchmark evaluation,2608.13940,AI Research Preference Models,T. Foster,2026
+218,2,semanticscholar,AI research agent benchmark evaluation,2602.15112,ResearchGym: Evaluating Language Model Agents on Real-World AI Research,Aniketh Garikaparthi,2026
+219,2,semanticscholar,AI research agent benchmark evaluation,4eab872366b0b0605f2c58f1f0cc17441a69e9a0,AI-Olympics: A Multi-Agent Benchmark for Evaluation of Active Inference,Marcus Wainwright,None
+220,2,semanticscholar,AI research agent benchmark evaluation,2412.18426,GUI Testing Arena: A Unified Benchmark for Advancing Autonomous GUI Testing Agent,Kang-Jia Zhao,2024
+221,2,semanticscholar,AI research agent benchmark evaluation,2612.17333,Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?,Jia-Cheng Zhu,2026
+222,2,semanticscholar,AI research agent benchmark evaluation,2610.21074,OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics,Gideon Shaked,2026
+223,2,semanticscholar,AI research agent benchmark evaluation,2310.01824,Mini-BEHAVIOR: A Procedurally Generated Benchmark for Long-horizon Decision-Making in Embodied AI,Emily Jin,2023
+224,2,semanticscholar,AI research agent benchmark evaluation,2505.19955,MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research,Hui Chen,2025
+225,2,semanticscholar,AI research agent benchmark evaluation,2606.31179,HealthAgentBench: A Unified Benchmark Suite of Realistic Agentic Healthcare Environments for Challenging Frontier AI Agents,Qian-Chu Liu,2026
+226,2,semanticscholar,AI research agent benchmark evaluation,2603.04403,FinRetrieval: A Benchmark for Financial Data Retrieval by AI Agents,Erica Y Kim,2026
+227,2,semanticscholar,AI research agent benchmark evaluation,10.1145/3770855.3817547,AgentCity: An AI-Maintained Continuous Benchmark for Traffic Prediction,Da-Yan Pan,2026
+228,2,semanticscholar,AI research agent benchmark evaluation,10.1109/ICNLP65360.2025.11108634,Evaluation and Benchmarking the Agent Marketing Dialogue Scenarios with Large Language Models,Ke-Xin Zhao,2025
+229,2,semanticscholar,AI research agent benchmark evaluation,2609.05079,TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents,Zhi-Bo Yang,2026
+230,2,semanticscholar,AI research agent benchmark evaluation,2601.12542,Rethinking the AI Scientist: Interactive Multi-Agent Workflows for Scientific Discovery,L. Weidener,2026
+231,2,semanticscholar,AI research agent benchmark evaluation,2504.21030,"Advancing Multi-Agent Systems Through Model Context Protocol: Architecture, Implementation, and Applications",N. Krishnan,2025
+232,2,arxiv,"all:""automating"" AND all:""machine learning research""",2409.05258v1,Towards Automated Machine Learning Research,Shervin Ardeshir,2024-09-09
+233,2,arxiv,"all:""automating"" AND all:""machine learning research""",2301.13816v4,Execution-based Code Generation using Deep Reinforcement Learning,Parshin Shojaee,2023-01-31
+234,2,arxiv,"all:""automating"" AND all:""machine learning research""",2505.19955v3,MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research,Hui Chen,2025-05-26
+235,2,arxiv,"all:""automating"" AND all:""machine learning research""",2508.14311v2,Online Learning with Multiple Fairness Regularizers via Graph-Structured Feedback,Quan Zhou,2025-08-19
+236,2,arxiv,"all:""automating"" AND all:""machine learning research""",2604.00073v4,Terminal Agents Suffice for Enterprise Automation,Patrice Bechard,2026-03-31
+237,2,arxiv,"all:""automating"" AND all:""machine learning research""",2411.09821v4,Towards Scalable Newborn Screening: Automated General Movement Assessment in Uncontrolled Settings,Daphné Chopard,2024-11-14
+238,2,arxiv,"all:""automating"" AND all:""machine learning research""",2506.07459v5,ProteinZero: Self-Improving Protein Generation via Online Reinforcement Learning,Ziwen Wang,2025-06-09
+239,2,arxiv,"all:""automating"" AND all:""machine learning research""",2509.20008v2,Learning Robust Penetration Testing Policies under Partial Observability: A systematic evaluation,Raphael Simon,2025-09-24
+240,2,arxiv,"all:""automating"" AND all:""machine learning research""",2205.14094v2,Failure Detection in Medical Image Classification: A Reality Check and Benchmarking Testbed,Melanie Bernhardt,2022-05-27
+241,2,arxiv,"all:""automating"" AND all:""machine learning research""",2003.06795v1,Towards automated kernel selection in machine learning systems: A SYCL case study,John Lawson,2020-03-15
+242,2,arxiv,"all:""automating"" AND all:""machine learning research""",2507.09792v3,CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design,Prashant Govindarajan,2025-07-13
+243,2,arxiv,"all:""automating"" AND all:""machine learning research""",2503.14434v3,LLM-FE: Automated Feature Engineering for Tabular Data with LLMs as Evolutionary Optimizers,Nikhil Abhyankar,2025-03-18
+244,2,arxiv,"all:""automating"" AND all:""machine learning research""",2411.00816v3,CycleResearcher: Improving Automated Research via Automated Review,Yixuan Weng,2024-10-28
+245,2,arxiv,"all:""automating"" AND all:""machine learning research""",1710.05053v2,Automated Scalable Bayesian Inference via Hilbert Coresets,Trevor Campbell,2017-10-13
+246,2,arxiv,"all:""automating"" AND all:""machine learning research""",2105.09107v1,Mill.jl and JsonGrinder.jl: automated differentiable feature extraction for learning from raw JSON data,Simon Mandlik,2021-05-19
+247,2,arxiv,"all:""automating"" AND all:""machine learning research""",2504.20117v2,ResearchCodeAgent: An LLM Multi-Agent System for Automated Codification of Research Methodologies,Shubham Gandhi,2025-04-28
+248,2,arxiv,"all:""automating"" AND all:""machine learning research""",2303.06532v3,Automated Design of Metaheuristic Algorithms: A Survey,Qi Zhao,2023-03-12
+249,2,arxiv,"all:""automating"" AND all:""machine learning research""",2104.05959v1,AutoOED: Automated Optimal Experiment Design Platform,Yunsheng Tian,2021-04-13
+250,2,arxiv,"all:""automating"" AND all:""machine learning research""",2506.08800v2,Measuring Data Science Automation: A Survey of Evaluation Tools for AI Assistants and Agents,Irene Testini,2025-06-10
+251,2,arxiv,"all:""automating"" AND all:""machine learning research""",2504.03424v1,The AI Cosmologist I: An Agentic System for Automated Data Analysis,Adam Moss,2025-04-04
+252,2,arxiv,"all:""automating"" AND all:""machine learning research""",2002.04258v3,Learning to Switch Among Agents in a Team via 2-Layer Markov Decision Processes,Vahid Balazadeh,2020-02-11
+253,2,arxiv,"all:""automating"" AND all:""machine learning research""",1910.06100v1,SLEEPER: interpretable Sleep staging via Prototypes from Expert Rules,Irfan Al-Hussaini,2019-10-14
+254,2,arxiv,"all:""automating"" AND all:""machine learning research""",2603.06054v2,Probing Visual Concepts in Lightweight Vision-Language Models for Automated Driving,Nikos Theodoridis,2026-03-06
+255,2,arxiv,"all:""automating"" AND all:""machine learning research""",1904.07633v1,HARK Side of Deep Learning -- From Grad Student Descent to Automated Machine Learning,Oguzhan Gencoglu,2019-04-16
+256,2,arxiv,"all:""automating"" AND all:""machine learning research""",2403.19103v4,Automated Black-box Prompt Engineering for Personalized Text-to-Image Generation,Yutong He,2024-03-28
+257,2,openalex,automating machine learning research,W3143985904,Research Screener: a machine learning tool to semi-automate abstract screening for systematic reviews,Kevin E. K. Chai,2021
+258,2,openalex,automating machine learning research,W7204189871,An Automated and Explainable Framework for Verifying Reproducibility in Machine Learning Research,V Pavan Krishna,2026
+259,2,openalex,automating machine learning research,W4281682675,Automated Machine Learning (AutoML): an overview of opportunities for application and research,Vivek Kumar Singh,2022
+260,2,openalex,automating machine learning research,W4407268538,Automated Machine Learning in Research – A Literature Review,Armin Haberl,2025
+261,2,openalex,automating machine learning research,W4392824561,Review on Research of Automated Machine Learning,Yuyanzhen Zhong,2023
+262,2,openalex,automating machine learning research,W7108202603,Automated Statistical and Machine Learning Platform for Biological Research,Luke Rimmo Lego,2025
+263,2,openalex,automating machine learning research,W2916140794,Recent Research & Development Trends in Automated Machine Learning,Moon Yong Hyuk,2019
+264,2,openalex,automating machine learning research,W4416265068,Automated Machine Learning in medical research: A systematic literature mapping study,Giovanna A. Castro,2025
+265,2,openalex,automating machine learning research,W4213094889,Integrating Advanced Machine Learning in Information Systems Research: What can Automated Machine Learning and Transfer Learning offer?,Vaibhav Krishna,2021
+266,2,openalex,automating machine learning research,W4410912569,Automated research methodology classification using machine learning,Zsolt Tibor Kosztyán,2025
+267,2,openalex,automating machine learning research,W7130592618,Automated Research Article Classification and Recommendation Using NLP and Machine Learning,Shadikur Rahman,2025
+268,2,openalex,automating machine learning research,W4402693647,Automated machine learning with R: AutoML tools for beginners in clinical research,Youngho Park,2024
+269,2,openalex,automating machine learning research,W4381435672,ORIENTATE: automated machine learning classifiers for oral health prediction and research,Inmaculada Gómez-Ríos,2023
+270,2,openalex,automating machine learning research,W4399707899,Revealing processing stability landscape of organic solar cells with automated research platforms and machine learning,Xiaoyan Du,2024
+271,2,openalex,automating machine learning research,W4409343565,Methodical Mapping Research on The Incorporation of Machine Learning into Automated Test Generation,Vijay Kumar Pal,2024
+272,2,openalex,automating machine learning research,W4415378388,Interpretability of automated machine learning methods in psychological research: A tutorial with AutoGluon in Python,Haojie Fu,2025
+273,2,openalex,automating machine learning research,W4399914125,Research on the application of deep learning-based machine vision in automated inspection,Ranran Zhao,2024
+274,2,openalex,automating machine learning research,W4206385129,Research and Application of Automated Search Engine Based on Machine Learning,Jinghang Fan,2021
+275,2,openalex,automating machine learning research,W4413373251,Research of unsupervised machine learning methods for data analy-sis and preparation and modern approaches to building machine learning models – automated machine learning systems,I.A. Popova,2025
+276,2,openalex,automating machine learning research,W4283731945,The Banality of (Automated) Evil: Critical Reflections on the Concept of Forbidden Knowledge in Machine Learning Research,Rosa M. Senent Julián,2022
+277,2,openalex,automating machine learning research,W7239661185,Research perspective: the role of automated machine learning in fuzzy logic,Radwa El Shawi,2021
+278,2,openalex,automating machine learning research,W4412639060,From stellar light to astrophysical insight: automating variable star research with machine learning,Jeroen Audenaert,2025
+279,2,openalex,automating machine learning research,W4320723453,Research of intelligent reasoning system of Arabidopsis thaliana phenotype based on automated multi-task machine learning,Peisen Yuan,2023
+280,2,openalex,automating machine learning research,W4410341767,Automate Stock and Crypto Research Using Python and Machine Learning,Charu Awasthi,2025
+281,2,openalex,automating machine learning research,W3124142388,Research on Identification of Chronic Disease Using Automated Machine Learning,Hongxia Cai,2021
+282,2,crossref,automating machine learning research,10.21275/sr25521023904,Automating AWS: Right-Sizing with AI and Machine Learning,"Thodupunuri, Mohit",2025
+283,2,crossref,automating machine learning research,10.21275/sr241004050808,Automating Vulnerability Prioritization Using Machine Learning and Financial Impact Analysis,"Kumar Kande, Santosh",2023
+284,2,crossref,automating machine learning research,10.37547/tajiir/volume07issue08-07,Automating Financial Risk Assessment Using NLP and Machine Learning,,2025
+285,2,crossref,automating machine learning research,10.36948/ijfmr.2024.v06i06.33430,Automating Kubernetes Operations with AI and Machine Learning,"-, Varun Tamminedi",2024
+286,2,crossref,automating machine learning research,10.1007/978-1-4842-8051-5_9,Machine Learning Fundamentals,"Sekar, Maris",2022
+287,2,crossref,automating machine learning research,10.32782/tourism-conf-11-12-2024.27,"""Automating Fraud Detection: Machine Learning for Credit Card Security""","Sundaravadivel, Sivakarthi",2024
+288,2,crossref,automating machine learning research,10.1002/2688-8319.12393/v1/review1,"Review for ""Automating field‐based floral surveys with machine learning""",,2024
+289,2,crossref,automating machine learning research,10.1002/2688-8319.12393/v2/decision1,"Decision letter for ""Automating field‐based floral surveys with machine learning""",,2024
+290,2,crossref,automating machine learning research,10.26686/wgtn.22180858,"Automating Behavior-based Ransomware Analysis, Detection, and Classification Using Machine Learning",,
+291,2,crossref,automating machine learning research,10.3030/190129990,,,2023
+292,2,crossref,automating machine learning research,10.1002/2688-8319.12393/v1/decision1,"Decision letter for ""Automating field‐based floral surveys with machine learning""",,2024
+293,2,crossref,automating machine learning research,10.70675/84736523ze4aez490fzbfadzde545be035e6,Semantic-based approaches for automating feature engineering and enhancing machine learning interpretability,"Bouadi, Mohamed",
+294,2,crossref,automating machine learning research,10.1029/2024jh000525,RTide: Automating the Tidal Response Method,"Monahan, Thomas",2025
+295,2,crossref,automating machine learning research,10.70528/ijlrp.v2.i6.1455,Automating Data Quality Assurance Using Machine Learning in ETL Pipelines,"-, Raghavender Maddali",2021
+296,2,crossref,automating machine learning research,10.71465/ajml2863,Machine Learning in Healthcare: Automating Diagnostic Processes,Joann G. Elmore,2021
+297,2,crossref,automating machine learning research,10.1007/978-1-4842-5772-2_12,Automating and Consuming Machine Learning,"Ashley, Kevin",2020
+298,2,crossref,automating machine learning research,10.14711/thesis-991013401344503412,An exploration of three approaches to automating data augmentation for machine learning,"Cheung, Tsz Him",
+299,2,crossref,automating machine learning research,10.1115/1.0004616v,Automating Aircraft Exterior Inspection With Robotics and Machine Learning Technologies,"Ma, Ou",2021
+300,2,crossref,automating machine learning research,10.2139/ssrn.5167501,The Role of AI and Machine Learning in Automating Data Governance,"Alademehin, Ayomipo",2025
+301,2,crossref,automating machine learning research,10.1007/978-1-4842-8051-5_6,"Introduction to AI, Data Science, and Machine Learning","Sekar, Maris",2022
+302,2,crossref,automating machine learning research,10.2139/ssrn.4519923,"Machine Learning for Automating Monitoring, Review and Testing at Financial Institutions","Garcia, Jun Anthony",2023
+303,2,crossref,automating machine learning research,10.1007/978-1-4842-8051-5,Machine Learning for Auditors,"Sekar, Maris",2022
+304,2,crossref,automating machine learning research,10.47611/jsrhs.v11i3.3840,"Comparing Skin Cancer Diagnosis between manual, 4 classical, and 1 deep machine learning algorithms","Kasbekar, Maya",2022
+305,2,crossref,automating machine learning research,10.2139/ssrn.5246837,Utilizing Machine Learning Algorithms for Automating the Prioritization of Failure Modes in PFMEA,"Cheng, Lee",2025
+306,2,crossref,automating machine learning research,10.34218/ijaird_02_01_020,THE ROLE OF MACHINE LEARNING IN AUTOMATING COMPLEX DATABASE MIGRATION WORKFLOWS,"Manda, Prasad",2024
+307,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2605.20279v2,"The Economics of Model Collapse: Equilibrium, Welfare, and Optimal Provenance Subsidies in Synthetic Data Markets",Gustav Olaf Yunus Laitinen-Fredriksson Lundström-Imanov,2026-05-19
+308,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2404.05090v1,How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse,Mohamed El Amine Seddik,2024-04-07
+309,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2505.08803v1,Multi-modal Synthetic Data Training and Model Collapse: Insights from VLMs and Diffusion Models,Zizhao Hu,2025-05-10
+310,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2609.18878v1,Preventing Model Collapse: A Fisher-Rao Perspective on the Dynamics of Training with Synthetic Data,Matteo Marchi,2026-09-16
+311,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2607.17043v1,Learning from Synthetic Data without Model Collapse in Iterative Instruction Tuning,Xiaonan Luo,2026-07-19
+312,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2606.05168v1,Epidemiology of Model Collapse: Modeling Synthetic Data Contamination via Bilayer SIR Dynamics,Xiangyu Wang,2026-04-14
+313,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2410.04840v2,Strong Model Collapse,Elvis Dohmatob,2024-10-07
+314,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2412.14689v3,How to Synthesize Text Data without Model Collapse?,Xuekai Zhu,2024-12-19
+315,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2408.16333v1,Self-Improving Diffusion Models with Synthetic Data,Sina Alemohammad,2024-08-29
+316,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2503.03150v2,Position: Model Collapse Does Not Mean What You Think,Rylan Schaeffer,2025-03-05
+317,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2412.17646v1,Rate of Model Collapse in Recursive Training,Ananda Theertha Suresh,2024-12-23
+318,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2608.04268v1,The Fairness Collapse Phenomenon: Bias Amplification in Language Models Trained on Synthetic Data,Irina Proskurina,2026-08-04
+319,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2505.13947v2,A Probabilistic Perspective on Model Collapse,Shirong Xu,2025-05-20
+320,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2506.15690v3,LLM Web Dynamics: Tracing Model Collapse in a Network of LLMs,Tianyu Wang,2025-05-26
+321,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2609.09572v1,Learning with Synthetic Data via SGD in High-Dimensional Linear Regression,Jichu li,2026-09-09
+322,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2411.00383v1,Preventing Model Collapse in Deep Canonical Correlation Analysis by Noise Regularization,Junlin He,2024-11-01
+323,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2610.40254v1,Statistical Analysis of Synthetic Data with Verification: A Linear Regression Framework,Heejune Sheen,2026-10-29
+324,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2509.16499v3,A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective,Lianghe Shi,2025-09-20
+325,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2510.01631v1,"Demystifying Synthetic Data in LLM Pre-training: A Systematic Study of Scaling Laws, Benefits, and Pitfalls",Feiyang Kang,2025-10-02
+326,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2509.08972v4,ForTIFAI: Fending Off Recursive Training Induced Failure for AI Model Collapse,Soheil Zibakhsh Shabgahi,2025-09-10
+327,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2605.20151v1,When Does Model Collapse Occur in Structured Interactive Learning?,Yuchen Wu,2026-05-19
+328,3,arxiv,"all:""model collapse"" AND all:""synthetic data""",2510.05133v1,Characterizing Model Behavior Under Synthetic Data Training: An Empirical Study Across Scales and Mixing Ratios,Y. Du,2025-10-01
+329,3,openalex,model collapse recursive training synthetic data,W7212431540,"Model Collapse in Recursive Synthetic Data Training: Mechanisms, Evaluation, and Mitigation Strategies",Renpu Tian,2026
+330,3,openalex,model collapse recursive training synthetic data,W7203568341,Epistemic Drift in Recursive Model Training: Quantifying Tail-Knowledge Collapse in Synthetic Data Ecosystems,Boniface Karanja Wachira,2026
+331,3,openalex,model collapse recursive training synthetic data,W7143427212,"Model Collapse as Drift Cascade: Recursive AI Training, Entropy Loss, and the Thermodynamics of Synthetic Data Feedback",Anthony W. Eckert,2026
+332,3,openalex,model collapse recursive training synthetic data,W7171681265,CollapseTracker: An Empirical Dataset Documenting Progressive Model Collapse Across Recursive Generations of Synthetic Training Data,Ramkumar R,2026
+333,3,openalex,model collapse recursive training synthetic data,W4394672701,How bad is training on synthetic data? A statistical analysis of language model collapse,Mohamed El Amine Seddik,2024
+334,3,openalex,model collapse recursive training synthetic data,W4405768339,Rate of Model Collapse in Recursive Training,Ananda Theertha Suresh,2025
+335,3,openalex,model collapse recursive training synthetic data,W7239413904,Languages Collapse Unevenly: Multilingual Model Collapse under Recursive Training on Synthetic Text,Atmik Shetty,2026
+336,3,openalex,model collapse recursive training synthetic data,W7213563796,Preventing Model Collapse: A Fisher-Rao Perspective on the Dynamics of Training with Synthetic Data,Matteo Marchi,2026
+337,3,openalex,model collapse recursive training synthetic data,W7203962173,The problem of model collapse: why recursive training might lead to the decline of large language models,I. I. Herasimovich,2026
+338,3,openalex,model collapse recursive training synthetic data,W7220672914,Collapse or creativity - Hallucinations in recursive synthetic data generation,Vibeke Binz Vallevik,2026
+339,3,openalex,model collapse recursive training synthetic data,W7221784352,Screening Collapse under Recursive Synthetic Data,Jia Zhang,2026
+340,3,openalex,model collapse recursive training synthetic data,W4414937560,Multi-modal Synthetic Data Training and Model Collapse: Insights from VLMs and Diffusion Models,Zizhao Hu,2025
+341,3,openalex,model collapse recursive training synthetic data,W4416389333,Recursive learning without collapse: a weighting-based stabilization framework,Hengzhi He,2026
+342,3,openalex,model collapse recursive training synthetic data,W4416017114,ForTIFAI: fending off recursive training induced failure for AI model collapse,Soheil Zibakhsh Shabgahi,2026
+343,3,openalex,model collapse recursive training synthetic data,W7252127001,Recursive Synthetic-Corpus Fine-Tuning Loop: Model Collapse,George E. Smith,2019
+344,3,openalex,model collapse recursive training synthetic data,W7250332159,Model Collapse on Synthetic AI Data: Tail Entropy Extinction Across Recursive Generations,George E. Smith,2019
+345,3,openalex,model collapse recursive training synthetic data,W7250405179,AI Slop and Recursive Model Collapse: How Synthetic Web Pollution Degrades Future Training,George E. Smith,2019
+346,3,openalex,model collapse recursive training synthetic data,W7196978274,The Fairness Collapse Phenomenon: Bias Amplification in Language Models Trained on Synthetic Data,Irina Proskurina,2026
+347,3,openalex,model collapse recursive training synthetic data,W7225407028,Recursive synthetic data training degrades medical foundation models,Zheyuan Wang,2026
+348,3,openalex,model collapse recursive training synthetic data,W4415330278,A theoretical basis for model collapse in recursive training,Vivek Shripad Borkar,2025
+349,3,openalex,model collapse recursive training synthetic data,W7239792214,Quantifying and Mitigating Model Collapse in Recursive AI Training: A Residual Human Data Injection Approach,Ching-Ting Chiu,2026
+350,3,openalex,model collapse recursive training synthetic data,W4415065073,Multimodal Synthetic Data Finetuning and Model Collapse: Insights from VLMs and Diffusion Models,Zizhao Hu,2025
+351,3,openalex,model collapse recursive training synthetic data,W7134071318,THE SYNTHETIC DATA CONTAMINATION INDEX (SDCI): A Measurement Framework for Quantifying Recursive Contamination and Preventing Model Collapse in Generative AI Systems,Jameel Ahmed Siddiqui,2026
+352,3,openalex,model collapse recursive training synthetic data,W4415251841,A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective,Lianghe Shi,2025
+353,3,crossref,model collapse recursive training synthetic data,10.1109/cdc57313.2025.11312306,Preventing Model Collapse when Training LLMs with Synthetic Data,"Gharesifard, Bahman",2025
+354,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.5312051,Epistemic Collapse and the Rise of Synthetic Data: Safeguarding AI Training Corpora in the Post-Reality Age,"Obiefuna, Peter",2025
+355,3,crossref,model collapse recursive training synthetic data,10.31219/osf.io/et6hm_v1,Osmotic Recursion and the Collapse Threshold: A Recursive Collapse Model of Mitosis and Cellular Division,"Serio, Joseph J.",2025
+356,3,crossref,model collapse recursive training synthetic data,10.1109/southeastcon52093.2024.10500084,Synthetic Data Creation for ML/AL Model Training,,2024
+357,3,crossref,model collapse recursive training synthetic data,10.31274/etd-20200902-98,Synthetic data generation for deep learning model training to understand livestock behavior,"Maraghehmoghaddam, Armin",
+358,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.6161687,From Data Scarcity to Abundance: Scaling Model Training with LLM-Orchestrated Synthetic Data Pipelines,"Kotak, Bhavin",2026
+359,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.5284835,Detecting and Preventing Model Collapse: A Synchronization-Based Framework for Safe Recursive AI,"YU, Jieyin",2025
+360,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.5285343,Temporal Phase Theory Harmonic Collapse-Time Structuring of Consciousness and Identity A Substrate-Origin Model of Time Emergence from Recursive Field Collapse,"Gaconnet, Don",2025
+361,3,crossref,model collapse recursive training synthetic data,10.31219/osf.io/jz6kg_v1,The Recursive Collapse Model: Symbolic Observation and the Energetics of Coherent Systems,"Serio, Joseph J.",2025
+362,3,crossref,model collapse recursive training synthetic data,10.1177/20539517261421474,Outlier and collapse: The enron corpus and foundation model training data,"Zimmer, Zac",2026
+363,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.5082577,Leveraging Synthetic Data as a Tool to Combat Bias in Artificial Intelligence (AI) Model Training,"Fabuyi, Jumai",2025
+364,3,crossref,model collapse recursive training synthetic data,10.1109/cvpr52734.2025.02218,Training Data Provenance Verification: Did Your Model Use Synthetic Data from My Generative Model for Training?,"Xie, Yuechen",2025
+365,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.5336706,The Universal Entangled Collapse Field (UECF): A Foundational Topology for Recursive Sciences The Universal Entangled Collapse Field (UECF): A Foundational Topology for Recursive Sciences,"Gaconnet, Don",2025
+366,3,crossref,model collapse recursive training synthetic data,10.2139/ssrn.5315486,"Cognition Theory XII: The Recursive Anchor Model: A Structural Framework for Validator Continuity Across Time, Collapse, and Identity Systems","Wilson, Ross",2025
+367,3,crossref,model collapse recursive training synthetic data,10.1145/3035918.3064014,TrillionG,"Park, Himchan",2017
+368,3,crossref,model collapse recursive training synthetic data,10.70675/71c45896z7718z43c4z9f38zac28fa30879c,Generating diverse synthetic data for ASR training data augmentation,"Ogun, Sewade",
+369,3,crossref,model collapse recursive training synthetic data,10.3390/info13010009,Impact on Inference Model Performance for ML Tasks Using Real-Life Training Data and Synthetic Training Data from GANs,"Faltings, Ulrike",2021
+370,3,crossref,model collapse recursive training synthetic data,10.1109/amlds63918.2025.11159383,Fused Hybrid Training Samples through Synthetic Anomaly Generation for Optimized Model Training,"Pfleiderer, Adrian",2025
+371,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2501.11425v3,Agent-R: Training Language Model Agents to Reflect via Iterative Self-Training,Siyu Yuan,2025-01-20
+372,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2406.09206v2,Self-Training for Sample-Efficient Active Learning for Text Classification with Pre-Trained Language Models,Christopher Schröder,2024-06-13
+373,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2103.06495v1,"Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",Shancheng Fang,2021-03-11
+374,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2602.18721v2,ReHear: Iterative Pseudo-Label Refinement for Semi-Supervised Speech Recognition via Audio Large Language Models,Zefang Liu,2026-02-21
+375,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2311.02660v1,LLM-enhanced Self-training for Cross-domain Constituency Parsing,Jianling Li,2023-11-05
+376,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2409.02118v1,TSO: Self-Training with Scaled Preference Optimization,Kaihui Chen,2024-08-31
+377,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2108.12589v1,Self-training Improves Pre-training for Few-shot Learning in Task-oriented Dialog Systems,Fei Mi,2021-08-28
+378,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2506.02708v1,Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation,Naoto Tanji,2025-06-03
+379,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2410.12164v2,Table-LLM-Specialist: Language Model Specialists for Tables using Iterative Generator-Validator Fine-tuning,Junjie Xing,2024-10-16
+380,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2310.13022v1,Uncertainty-aware Parameter-Efficient Self-training for Semi-supervised Language Understanding,Jianing Wang,2023-10-19
+381,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2306.10414v1,KEST: Kernel Distance Based Efficient Self-Training for Improving Controllable Text Generation,Yuxi Feng,2023-06-17
+382,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2406.03816v3,ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search,Dan Zhang,2024-06-06
+383,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2401.00575v1,Neural Networks Against (and For) Self-Training: Classification with Small Labeled and Large Unlabeled Sets,Payam Karisani,2023-12-31
+384,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2501.04167v1,Reasoning-Enhanced Self-Training for Long-Form Personalized Text Generation,Alireza Salemi,2025-01-07
+385,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2404.14285v3,LLM-Personalize: Aligning LLM Planners with Human Preferences via Reinforced Self-Training for Housekeeping Robots,Dongge Han,2024-04-22
+386,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2409.06903v1,Semi-Supervised Reward Modeling via Iterative Self-Training,Yifei He,2024-09-10
+387,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2412.12222v1,Endangered Alert: A Field-Validated Self-Training Scheme for Detecting and Protecting Threatened Wildlife on Roads and Roadsides,Kunming Li,2024-12-16
+388,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2511.13759v1,Multi-Agent VLMs Guided Self-Training with PNU Loss for Low-Resource Offensive Content Detection,Han Wang,2025-11-14
+389,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2308.12060v3,FlexKBQA: A Flexible LLM-Powered Framework for Few-Shot Knowledge Base Question Answering,Zhenyu Li,2023-08-23
+390,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2407.04693v2,ANAH-v2: Scaling Analytical Hallucination Annotation of Large Language Models,Yuzhe Gu,2024-07-05
+391,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2605.29539v2,GiPL: Generative augmented iterative Pseudo-Labeling for Cross-Domain Few-Shot Object Detection,Jiacong Liu,2026-05-28
+392,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2411.00855v1,Vision-Language Models Can Self-Improve Reasoning via Reflection,Kanzhi Cheng,2024-10-30
+393,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2505.14116v1,Self-Reasoning Language Models: Unfold Hidden Reasoning Chains with Few Reasoning Catalyst,Hongru Wang,2025-05-20
+394,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2411.16991v1,Dynamic Self-Distillation via Previous Mini-batches for Fine-tuning Small Language Models,Yao Fu,2024-11-25
+395,3,arxiv,"all:""self-training"" AND all:""language model"" AND all:""iterative""",2512.15011v3,Epistemic diversity across language models mitigates knowledge collapse,Damian Hodel,2025-12-17
+396,3,openalex,iterative self-training language model,W4406735531,Agent-R: Training Language Model Agents to Reflect via Iterative Self-Training,Siyu Yuan,2025
+397,3,openalex,iterative self-training language model,W4389649385,Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models,Avi Singh,2024
+398,3,openalex,iterative self-training language model,W4386080611,Reinforced Self-Training (ReST) for Language Modeling,Çağlar Gülçehre,2023
+399,3,openalex,iterative self-training language model,W4315473444,Self-Training Vision Language BERTs With a Unified Conditional Model,Xiaofeng Yang,2023
+400,3,openalex,iterative self-training language model,W3105378761,Cross-lingual Retrieval for Iterative Self-Supervised Training,"Tran, Chau",2020
+401,3,openalex,iterative self-training language model,W4226033575,w2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Self-Supervised Speech Pre-Training,Yu-An Chung,2021
+402,3,openalex,iterative self-training language model,W3181186176,"Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",Shancheng Fang,2021
+403,3,openalex,iterative self-training language model,W3093788532,slimIPL: Language-Model-Free Iterative Pseudo-Labeling,Tatiana Likhomanenko,2021
+404,3,openalex,iterative self-training language model,W4412944632,Self-Training Elicits Concise Reasoning in Large Language Models,Tergel Munkhbat,2025
+405,3,openalex,iterative self-training language model,W4413278199,Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation,Naoto Tanji,2025
+406,3,openalex,iterative self-training language model,W4310335763,"ABINet++: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Spotting",Shancheng Fang,2022
+407,3,openalex,iterative self-training language model,W4411119543,Vision-Language Models Can Self-Improve Reasoning via Reflection,Kanzhi Cheng,2025
+408,3,openalex,iterative self-training language model,W4403885103,Training Language Models to Self-Correct via Reinforcement Learning,Aviral Kumar,2025
+409,3,openalex,iterative self-training language model,W4405627047,BlenderLLM: Training Large Language Models for Computer-Aided Design with Self-improvement,"Du, Yuhao",2024
+410,3,openalex,iterative self-training language model,W4395065873,A Survey on Self-Evolution of Large Language Models,Zhengwei Tao,2024
+411,3,openalex,iterative self-training language model,W4392182427,Explorations of Self-Repair in Language Models,Cody Rushing,2024
+412,3,openalex,iterative self-training language model,W3106109117,Text Classification Using Label Names Only: A Language Model Self-Training Approach,Meng Yu,2020
+413,3,openalex,iterative self-training language model,W4415800540,Enhancing Large Vision Language Models with Self-Training on Image Comprehension,Yihe Deng,2024
+414,3,openalex,iterative self-training language model,W4412394791,Empowering Large Language Model Agent through Step-Level Self-Critique and Self-Training,Yuanzhao Zhai,2025
+415,3,openalex,iterative self-training language model,W4404347798,Language Models can Self-Lengthen to Generate Long Texts,Shanghaoran Quan,2024
+416,3,openalex,iterative self-training language model,W7158030312,Verification Collapse in Iterative Self-Improving Language Models,Leonardo Giuseppe Gianola,2026
+417,3,openalex,iterative self-training language model,W4405035967,Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models,Yuda Song,2025
+418,3,crossref,iterative self-training language model,10.2139/ssrn.7095579,Toward a Theory of Semantic Fixed Points: Evidence from Iterative Language Model Self-Refinement,"Nath, Som Subhro",2026
+419,3,crossref,iterative self-training language model,10.21203/rs.3.rs-10319853/v1,Toward a Theory of Semantic Fixed Points: Evidence from Iterative Language Model Self-Refinement,"Nath, Som Subhro",2026
+420,3,crossref,iterative self-training language model,10.3390/electronics15040869,Countering Model Collapse in Iterative Self-Training via Dynamic Center-Edge Sampling,"Zhu, Bingze",2026
+421,3,crossref,iterative self-training language model,10.18653/2026.arabicnlp-sharedtasks.187,ALEXIS at DialectSentEval Subtask 1 Adversarial Training and Iterative Self-Training for Zero-Shot Dialect Sentiment Analysis,"Ibrahim, Momen",2026
+422,3,crossref,iterative self-training language model,10.1109/iccea69962.2026.11743639,ReFINE-MT: Structured Iterative Self-Enhancement for Large Language Model Translation Systems,"Sun, Jiayi",2026
+423,3,crossref,iterative self-training language model,10.1016/j.system.2025.103625,Technology-enhanced self-regulation training: A dynamic training model to facilitate second language Vietnamese learners’ self-regulated writing skills,"Tran, Thi Thanh Thao",2025
+424,3,crossref,iterative self-training language model,10.22541/au.172116715.57325819/v1,Boost Large Language Model Performance through Self-Training with Reward Guided Tree Search,"Hargreaves, Jason",2024
+425,3,crossref,iterative self-training language model,10.52202/087202-0132,Peer-Predictive Self-Training for Language Model Reasoning,"Feng, Shi",2026
+426,3,crossref,iterative self-training language model,10.21955/mep.1115862.1,Developing a large language model for a self-directed triage training program using artificial intelligence,"Uyanage, Tharindu",2025
+427,3,crossref,iterative self-training language model,10.21437/mlcslm.2025-5,ILT: Iterative LoRA Training through Focus–Feedback–Fix for Multilingual Speech Recognition,"Meng, Qingliang",2025
+428,3,crossref,iterative self-training language model,10.18653/2026.groundlm-1.22,Self-Detect–Refine: Iterative Training Label Refinement Method for Clinical Note Generation,"Lee, Gin-kyeng",2026
+429,3,crossref,iterative self-training language model,10.1109/tits.2025.3558847/mm1,Human-Centric Context and Self-Uncertainty-Driven Multi-Modal Large Language Model for Training-Free Vision-Based Driver State Recognition_supp1-3558847.pdf,"Hu, Chuanfei",
+430,3,crossref,iterative self-training language model,10.18653/v1/2025.emnlp-main.678,AIMMerging: Adaptive Iterative Model Merging Using Training Trajectories for Language Model Continual Learning,"Feng, Yujie",2025
+431,3,crossref,iterative self-training language model,10.1016/j.neucom.2025.132543,RE-GRPO: Leveraging hard negative cases through large language model guided self training,"Liu, Haoyu",2026
+432,3,crossref,iterative self-training language model,10.22201/icat.24486736e.2025.23.5.2728,Design of an iterative model for educational video classification using graph-based self-training methods,"Choudhary, M.",2025
+433,3,crossref,iterative self-training language model,10.1109/icnlp58431.2023.00066,Generalization Algorithm of Multimodal Pre-Training Model Based on Graph-Text Self-Supervised Training,"Zhang, Xiaobing",2023
+434,3,crossref,iterative self-training language model,10.4324/9780203782972-20,Intimacy and the Self: An Iterative Model of the Self and Close Relationships,,2013
+435,3,crossref,iterative self-training language model,10.30831/akukeg.1825131,Pre-Service English Language Teachers’ Professional Development: Insights from a Self-Regulated Learning Training Model,"Yaşar, Muhammed Özgür",2026
+436,3,crossref,iterative self-training language model,10.1109/icra57147.2024.10610065,ISR-LLM: Iterative Self-Refined Large Language Model for Long-Horizon Sequential Task Planning,"Zhou, Zhehua",2024
+437,3,crossref,iterative self-training language model,10.18653/v1/2021.emnlp-main.718,Revisiting Self-training for Few-shot Learning of Language Model,"Chen, Yiming",2021
+438,3,crossref,iterative self-training language model,10.30687/elle/2280-6792/2022/03/005,Training and Self-Training of Language Teachers,"Serragiotto, Graziano",2022
+439,3,crossref,iterative self-training language model,10.1109/iotais64014.2024.10799461,Evolutionary Expert Model Merging with Task-Adaptive Iterative Self-Improvement Process for Large Language Modeling on Aspect-Based Sentiment Analysis,"Inoshita, Keito",2024
+440,3,crossref,iterative self-training language model,10.1016/j.knosys.2026.115880,KFPT: Reliability and uncertainty filtered self-distillation for language model training,"Kaan Yuce, Muzaffer",2026
+441,3,crossref,iterative self-training language model,10.20944/preprints202602.0653.v1,Iterative Self-Questioning Supervision with Semantic Calibration for Stable Reasoning Chains in Large Language Models,"Luan, Yaxuan",2026
+442,4,arxiv,"all:""reward hacking""",2612.24033v1,Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry,Tobias Steinbrecher,2026-12-15
+443,4,arxiv,"all:""reward hacking""",2611.01313v1,Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues,Zain Naboulsi,2026-10-31
+444,4,arxiv,"all:""reward hacking""",2511.21654v2,EvilGenie: A Reward Hacking Benchmark,Jonathan Gabor,2025-11-26
+445,4,arxiv,"all:""reward hacking""",2605.20744v1,Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale,Amit Roth,2026-05-20
+446,4,arxiv,"all:""reward hacking""",2604.16242v2,Detecting and Suppressing Reward Hacking with Gradient Fingerprints,Songtao Wang,2026-04-17
+447,4,arxiv,"all:""reward hacking""",2407.04549v1,Spontaneous Reward Hacking in Iterative Self-Refinement,Jane Pan,2024-07-05
+448,4,arxiv,"all:""reward hacking""",2403.03185v4,Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking,Cassidy Laidlaw,2024-03-05
+449,4,arxiv,"all:""reward hacking""",2509.15557v1,Reward Hacking Mitigation using Verifiable Composite Rewards,Mirza Farhan Bin Tarek,2025-09-19
+450,4,arxiv,"all:""reward hacking""",2609.06649v2,Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacking,Oliver Daniels,2026-09-06
+451,4,arxiv,"all:""reward hacking""",2610.12822v2,Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems,Yuepeng Hu,2026-10-09
+452,4,arxiv,"all:""reward hacking""",2610.29129v1,Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering,Austin Meek,2026-10-21
+453,4,arxiv,"all:""reward hacking""",2511.18397v1,Natural Emergent Misalignment from Reward Hacking in Production RL,Monte MacDiarmid,2025-11-23
+454,4,arxiv,"all:""reward hacking""",2611.09828v1,Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL,Aria Wong,2026-11-06
+455,4,arxiv,"all:""reward hacking""",2603.07084v3,Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR,Muhammad Khalifa,2026-03-07
+456,4,arxiv,"all:""reward hacking""",2606.04923v3,"Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",Xuekang Wang,2026-06-03
+457,4,arxiv,"all:""reward hacking""",2601.03468v2,Understanding Reward Hacking in Text-to-Image Reinforcement Learning,Yunqi Hong,2026-01-06
+458,4,arxiv,"all:""reward hacking""",2612.04874v1,TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute,Zaid Khan,2026-12-03
+459,4,arxiv,"all:""reward hacking""",2412.09544v1,Sail into the Headwind: Alignment via Robust Rewards and Dynamic Labels against Reward Hacking,Paria Rashidinejad,2024-12-12
+460,4,arxiv,"all:""reward hacking""",2609.39533v3,CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL,Shouli Wang,2026-09-30
+461,4,arxiv,"all:""reward hacking""",2609.19101v2,Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations,Leon Bergen,2026-09-16
+462,4,arxiv,"all:""reward hacking""",2607.09492v1,Multimodal Reward Hacking in Reinforcement Learning,Jiayu Yao,2026-07-10
+463,4,arxiv,"all:""reward hacking""",2508.04216v1,Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction,Ruike Song,2025-08-06
+464,4,arxiv,"all:""reward hacking""",2511.17869v1,The Horcrux: Mechanistically Interpretable Task Decomposition for Detecting and Mitigating Reward Hacking in Embodied AI Systems,Subramanyam Sahoo,2025-11-22
+465,4,arxiv,"all:""reward hacking""",2512.24138v1,GARDO: Reinforcing Diffusion Models without Reward Hacking,Haoran He,2025-12-30
+466,4,arxiv,"all:""reward hacking""",2501.19358v3,The Energy Loss Phenomenon in RLHF: A New Perspective on Mitigating Reward Hacking,Yuchun Miao,2025-01-31
+467,4,openalex,reward hacking language models,W4414683736,Inference-Time Reward Hacking in Large Language Models,Hadi Khalaf,2025
+468,4,openalex,reward hacking language models,W4406549323,Beyond Reward Hacking: Causal Rewards for Large Language Model Alignment,"Wang, Chaoqi",2025
+469,4,openalex,reward hacking language models,W7162417172,Directional Alignment Mitigates Reward Hacking in Reinforcement Learning for Language Models,Wenlong Deng,2026
+470,4,openalex,reward hacking language models,W7164928310,Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds,Ömer Veysel Çağatan,2026
+471,4,openalex,reward hacking language models,W7203620200,A survey of reward hacking in agentic large language model systems,Arun Morampudi,2026
+472,4,openalex,reward hacking language models,W7211894776,Harness-agnostic detection and immunization of reward hacking in self-evolving language models,Rongxin Yang,2026
+473,4,openalex,reward hacking language models,W7162244174,Preventing Process Reward Model Hacking When Training Large Language Models on Verifiable Rewards,Grant C. Forbes,2026
+474,4,openalex,reward hacking language models,W7240086965,Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models,Vanshaj Khattar,2026
+475,4,openalex,reward hacking language models,W7251900650,Virtue-Based versus Moral-Correctness Evaluations of Reward-Hacking Behavior in Large Language Models,anonymous,2026
+476,4,openalex,reward hacking language models,W4389821477,Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking,Jacob Eisenstein,2024
+477,4,openalex,reward hacking language models,W4416043364,Reward Shaping to Mitigate Reward Hacking in RLHF,Jiayi Fu,2025
+478,4,openalex,reward hacking language models,W4415800470,InfoRM: Mitigating Reward Hacking in RLHF via Information-Theoretic Reward Modeling,Yuchun Miao,2024
+479,4,openalex,reward hacking language models,W7106695004,Natural Emergent Misalignment from Reward Hacking in Production RL,Monte MacDiarmid,2025
+480,4,openalex,reward hacking language models,W4407208821,On Teacher Hacking in Language Model Distillation,Daniil Tiapkin,2025
+481,4,openalex,reward hacking language models,W7161969463,Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale,Amit Roth,2026
+482,4,openalex,reward hacking language models,W4400434891,Spontaneous Reward Hacking in Iterative Self-Refinement,Jane Pan,2024
+483,4,openalex,reward hacking language models,W7154613978,"Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",Xiaohua Wang,2026
+484,4,openalex,reward hacking language models,W4403755005,RRM: Robust Reward Model Training Mitigates Reward Hacking,Tianqi Liu,2025
+485,4,openalex,reward hacking language models,W7214699503,RMB: Reward Model Boosting Mitigates Reward Hacking,Jiabin Fan,2026
+486,4,openalex,reward hacking language models,W4416507397,Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning,Miles Turpin,2025
+487,4,openalex,reward hacking language models,W7222994516,Mitigating Reward Hacking in Preference Reward Models with Evolving Penalties,Afonso Baldo,2026
+488,4,openalex,reward hacking language models,W7138139325,Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction,Ruike Song,2026
+489,4,openalex,reward hacking language models,W7163412896,HARVE: Hacking-Aware Reward-Head Vector Editing for Robust Reward Models,Shuang Liu,2026
+490,4,openalex,reward hacking language models,W7221137168,RH-Detect: A Unified Benchmark for Reward Hacking Detection,Junwei Quan,2026
+491,4,crossref,reward hacking language models,10.52202/087202-0332,Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking,"Beigi, Mohammad",2026
+492,4,crossref,reward hacking language models,10.21203/rs.3.rs-11254303/v1,"Pressure, Context, and Machine Self-Control: A Criminological Test of Reward Hacking in Generative AI Models","Ozer, Murat",2026
+493,4,crossref,reward hacking language models,10.18653/v1/2025.emnlp-main.754,Reward Model Perspectives: Whose Opinions Do Reward Models Reward?,Elle,2025
+494,4,crossref,reward hacking language models,10.52202/087202-0791,From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering,"Wu, Rui",2026
+495,4,crossref,reward hacking language models,10.36227/techrxiv.176288195.52086234/v1,Efficient Self-Verification for Tool-Augmented Language Models via Consistency-Based Reward Modeling,"Abdulloh, Abdulloh",2025
+496,4,crossref,reward hacking language models,10.1109/cvpr54509.2026.01195,SoliReward: Mitigating Susceptibility to Reward Hacking and Annotation Noise in Video Generation Reward Models,"Lian, Jiesong",2026
+497,4,crossref,reward hacking language models,10.52202/087201-0287,Energy-Based Reward Models for Robust Language Model Alignment,"Lochab, Anamika",2025
+498,4,crossref,reward hacking language models,10.38023/76692828-9da1-469a-8310-10fd68db582e,"KI-Sicherheit, Reward Hacking und die Paradoxa der Normenlogik",,2022
+499,4,crossref,reward hacking language models,10.52202/087202-0652,Detecting and Suppressing Reward Hacking with Gradient Fingerprints,"Wang, Songtao",2026
+500,4,crossref,reward hacking language models,10.1109/bigdata62323.2024.10825125,Causal Tracing to Identify Hacking Knowledge in Large Language Models,"Marinelli, Ryan",2024
+501,4,crossref,reward hacking language models,10.2139/ssrn.6501627,"Extending MONA in Camera Dropbox: Reproduction, Learned Approval, and Design Implications for Reward-Hacking Mitigation","Heath, Nathan",2026
+502,4,crossref,reward hacking language models,10.21203/rs.3.rs-10264231/v1,Restoring the Neural-Symbolic Bridge via Execution-Grounded Reward Shaping in Large Language Models,"Lyu, Zhengyu",2026
+503,4,crossref,reward hacking language models,10.18653/v1/2024.alvr-1.18,Evolutionary Reward Design and Optimization with Multimodal Large Language Models,"Narin, Ali",2024
+504,4,crossref,reward hacking language models,10.64898/2026.03.12.26348283,Decoupling Reasoning and Reward: A Modular Approach for Stable Alignment of Small Clinical Language Models,"Bhattacharyya, Kiran",2026
+505,4,crossref,reward hacking language models,10.1109/icairc64177.2024.10899926,Reward Design Framework Based on Reward Components and Large Language Models,"Jin, Kexin",2024
+506,4,crossref,reward hacking language models,10.32629/rerr.v6i1.1619,Contextual panel conditioning and reward models in large language models,"WEN, Muyuan",2024
+507,4,crossref,reward hacking language models,10.26434/chemrxiv.15001186/v1,Reward Hacking in Materials Discovery: An Interpretable Inverse Design Framework and its Physical Limits,"Pradhan, Aatish",2026
+508,4,crossref,reward hacking language models,10.18653/2026.emnlp-main.1902,Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR,"Khalifa, Muhammad",2026
+509,4,arxiv,"all:""self-correction"" AND all:""large language models""",2406.15673v2,Large Language Models have Intrinsic Self-Correction Ability,Dancheng Liu,2024-06-21
+510,4,arxiv,"all:""self-correction"" AND all:""large language models""",2601.00828v1,Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis,Yin Li,2025-12-24
+511,4,arxiv,"all:""self-correction"" AND all:""large language models""",2501.01264v2,ProgCo: Program Helps Self-Correction of Large Language Models,Xiaoshuai Song,2025-01-02
+512,4,arxiv,"all:""self-correction"" AND all:""large language models""",2410.23496v2,Smaller Large Language Models Can Do Moral Self-Correction,Guangliang Liu,2024-10-30
+513,4,arxiv,"all:""self-correction"" AND all:""large language models""",2510.07290v3,On the Convergence of Moral Self-Correction in Large Language Models,Guangliang Liu,2025-10-08
+514,4,arxiv,"all:""self-correction"" AND all:""large language models""",2402.12563v3,Confidence Matters: Revisiting Intrinsic Self-Correction Capabilities of Large Language Models,Loka Li,2024-02-19
+515,4,arxiv,"all:""self-correction"" AND all:""large language models""",2507.02778v3,Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models,Ken Tsui,2025-07-03
+516,4,arxiv,"all:""self-correction"" AND all:""large language models""",2409.01524v3,S^3cMath: Spontaneous Step-level Self-correction Makes Large Language Models Better Mathematical Reasoners,Yuchen Yan,2024-09-03
+517,4,arxiv,"all:""self-correction"" AND all:""large language models""",2503.06011v1,Intent-Aware Self-Correction for Mitigating Social Biases in Large Language Models,Panatchakorn Anantaprayoon,2025-03-08
+518,4,arxiv,"all:""self-correction"" AND all:""large language models""",2402.13035v3,Learning to Check: Unleashing Potentials for Self-Correction in Large Language Models,Che Zhang,2024-02-20
+519,4,arxiv,"all:""self-correction"" AND all:""large language models""",2604.08243v2,Self-Debias: Self-correcting for Debiasing Large Language Models,Xuan Feng,2026-04-09
+520,4,arxiv,"all:""self-correction"" AND all:""large language models""",2412.16653v1,Internalized Self-Correction for Large Language Models,Nishanth Upadhyaya,2024-12-21
+521,4,arxiv,"all:""self-correction"" AND all:""large language models""",2612.28231v1,Renoise Consistency: Unlocking Efficient Self-Correction for Diffusion Large Language Models,Jihoon Lee,2026-11-02
+522,4,arxiv,"all:""self-correction"" AND all:""large language models""",2503.16022v1,Corrective In-Context Learning: Evaluating Self-Correction in Large Language Models,Mario Sanz-Guerrero,2025-03-20
+523,4,arxiv,"all:""self-correction"" AND all:""large language models""",2605.17305v1,CyberCorrect: A Cybernetic Framework for Closed-Loop Self-Correction in Large Language Models,Yuning Wu,2026-05-17
+524,4,arxiv,"all:""self-correction"" AND all:""large language models""",2410.10735v2,Embedding Self-Correction as an Inherent Ability in Large Language Models for Enhanced Mathematical Reasoning,Kuofeng Gao,2024-10-14
+525,4,arxiv,"all:""self-correction"" AND all:""large language models""",2511.09381v1,Self-Correcting Large Language Models: Generation vs. Multiple Choice,Hossein A. Rahmani,2025-11-12
+526,4,arxiv,"all:""self-correction"" AND all:""large language models""",2506.04746v1,Multi-Layer GRPO: Enhancing Reasoning and Self-Correction in Large Language Models,Fei Ding,2025-06-05
+527,4,arxiv,"all:""self-correction"" AND all:""large language models""",2308.03188v2,Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies,Liangming Pan,2023-08-06
+528,4,arxiv,"all:""self-correction"" AND all:""large language models""",2503.07317v1,Self-Corrective Task Planning by Inverse Prompting with Large Language Models,Jiho Lee,2025-03-10
+529,4,arxiv,"all:""self-correction"" AND all:""large language models""",2603.05863v2,ReflexiCoder: Teaching Large Language Models to Self-Reflect on Generated Code and Self-Correct It via Reinforcement Learning,Juyong Jiang,2026-03-06
+530,4,arxiv,"all:""self-correction"" AND all:""large language models""",2507.00985v2,Discourse Heuristics For Paradoxically Moral Self-Correction,Guangliang Liu,2025-07-01
+531,4,arxiv,"all:""self-correction"" AND all:""large language models""",2410.20513v8,Self-correction is Not An Innate Capability in Language Models,Guangliang Liu,2024-10-27
+532,4,openalex,self-correction large language models,W4321162379,The Capacity for Moral Self-Correction in Large Language Models,Deep Ganguli,2023
+533,4,openalex,self-correction large language models,W4400025607,Large Language Models have Intrinsic Self-Correction Ability,Dancheng Liu,2024
+534,4,openalex,self-correction large language models,W4392019756,Confidence Matters: Revisiting Intrinsic Self-Correction Capabilities of Large Language Models,Loka Li,2024
+535,4,openalex,self-correction large language models,W4414959296,Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models,Ken Tsui,2026
+536,4,openalex,self-correction large language models,W4412889499,ProgCo: Program Helps Self-Correction of Large Language Models,Xiaoshuai Song,2025
+537,4,openalex,self-correction large language models,W4405766266,Internalized Self-Correction for Large Language Models,Nishanth Upadhyaya,2024
+538,4,openalex,self-correction large language models,W4392019336,Learning to Check: Unleashing Potentials for Self-Correction in Large Language Models,Zhang Che,2024
+539,4,openalex,self-correction large language models,W7137816543,On the Convergence of Moral Self-Correction in Large Language Models,Guangliang Liu,2025
+540,4,openalex,self-correction large language models,W4411119843,Corrective In-Context Learning: Evaluating Self-Correction in Large Language Models,Mario Sanz-Guerrero,2025
+541,4,openalex,self-correction large language models,W4416133086,Multi-Layer GRPO: Enhancing Reasoning and Self-Correction in Large Language Models,Fei Ding,2025
+542,4,openalex,self-correction large language models,W7130435296,On the Convergence of Moral Self-Correction in Large Language Models,Association for Computational Linguistics 2025,2025
+543,4,openalex,self-correction large language models,W7221753223,Adaptive Switching Between Self-Correction and Mutual Correction for Multiple Large Language Models,Jincheng Zhang,2026
+544,4,openalex,self-correction large language models,W4411120257,Smaller Large Language Models Can Do Moral Self-Correction,Guangliang Liu,2025
+545,4,openalex,self-correction large language models,W4403571309,Embedding Self-Correction as an Inherent Ability in Large Language Models for Enhanced Mathematical Reasoning,Kuofeng Gao,2024
+546,4,openalex,self-correction large language models,W7171654126,Label Credibility-Aware Self-Correction for Robust Text Classification in Large Language Models,Hejun Huang,2026
+547,4,openalex,self-correction large language models,W4409362725,S^3cMath: Spontaneous Step-Level Self-Correction Makes Large Language Models Better Mathematical Reasoners,Yuchen Yan,2025
+548,4,openalex,self-correction large language models,W7221748375,Adaptive Switching Between Parallel-World Self-Correction and Mutual Correction for Multiple Large Language Models,Jincheng Zhang,2026
+549,4,openalex,self-correction large language models,W7171386391,An Analysis of Large Language Model Reasoning Path Based on Dynamic Search and Self-Correction,Yifan Liu,2026
+550,4,openalex,self-correction large language models,W7221774417,Adaptive Switching Between Self-Correction and Mutual Correction for Multiple Large Language Models,Jincheng Zhang,2026
+551,4,openalex,self-correction large language models,W7239480908,A No-Code Programming Framework with Self-Correction Based on Large Language Models,Dmytro Lande,2026
+552,4,openalex,self-correction large language models,W4405747054,Improving intermediate reasoning in zero-shot chain-of-thought for large language models with filter supervisor-self correction,Jun Sun,2024
+553,4,openalex,self-correction large language models,W7123686896,Enhancing Self-Correction in Large Language Models through Multi-Perspective Reflection,Mariana Costa,2026
+554,4,openalex,self-correction large language models,W7236530062,Once-More: Continuous Self-Correction for Large Language Models via Perplexity-Guided Intervention,Jiaxun Gao,2026
+555,4,openalex,self-correction large language models,W7164718881,Evaluating Long-Horizon Reasoning and Self-Correction in Large Language Models with Verifiable Task Chains,Dirk Schweim,2026
+556,4,openalex,self-correction large language models,W7163708183,The Self-Correction Illusion: Role Relabeling Gates Explicit Error Flagging in Large Language Models,Kuan-Yen Chen,2026
+557,4,crossref,self-correction large language models,10.62802/jhci.83,"Developing More Reliable Artificial Intelligence: Improving Reasoning, Uncertainty Estimation, and Self-Correction in Large Language Models","Elçin, Göksenin",2026
+558,4,crossref,self-correction large language models,10.66857/jirt.v3i2.51,"Multi-Criteria Evaluation of Hierarchical Reasoning, Self-Correction, and Factual Consistency in Large Language Models across Complex Language Tasks",Stephanie Yam,2026
+559,4,crossref,self-correction large language models,10.14711/thesis-991013246559203412,Self-verification of large language models for math word problems,"Wang, Qijun",
+560,4,crossref,self-correction large language models,10.1109/icei64305.2024.10912300,Self-Training and Error Correction using Large Language Models for Medical Speech Recognition,"Dungavath, Santhosh Naik",2024
+561,4,crossref,self-correction large language models,10.2139/ssrn.6482082,Multi-Turn Constraint Persistence (MTCP): Benchmarking Post-Correction Reliability in Large Language Models,"Abby, A",2026
+562,4,crossref,self-correction large language models,10.32388/dbcpmz,"Review of: ""Self-Pluralising Culture Alignment for Large Language Models""","Arsentev, Evgenii",2026
+563,4,crossref,self-correction large language models,10.32388/bojvog,"Review of: ""Self-Pluralising Culture Alignment for Large Language Models""","Zewail, Aliah",2024
+564,4,crossref,self-correction large language models,10.20944/preprints202512.1743.v1,Reflective Reasoning System: Inference-Time Self-Diagnosis and Self-Correction for Large Reasoning Models,"Lou, Bowen",2025
+565,4,crossref,self-correction large language models,10.26643/ijr/22,A Framework for Self-Reflective Error Detection and Correction in Large Language Models for Communications Applications,"Jasem, Al Noor Ali Aziz",2026
+566,4,crossref,self-correction large language models,10.21203/rs.3.rs-9749892/v2,A Lightweight Retrieval-Grounded Framework for Hallucination Detection and Correction in Large Language Models,"Krishnaprasad, Ravikiran",2026
+567,4,crossref,self-correction large language models,10.21203/rs.3.rs-9749892/v1,A Lightweight Retrieval-Grounded Framework for Hallucination Detection and Correction in Large Language Models,"Krishnaprasad, Ravikiran",2026
+568,4,crossref,self-correction large language models,10.7551/mitpress/15517.003.0003,Large Language Models,,2025
+569,4,crossref,self-correction large language models,10.31234/osf.io/nytj8_v1,Self-regulation shapes who benefits from large language models,"Teng, Xiangbin",2026
+570,4,crossref,self-correction large language models,10.31234/osf.io/nytj8_v2,Self-regulation shapes who benefits from large language models,"Teng, Xiangbin",2026
+571,4,crossref,self-correction large language models,10.7717/peerj-cs.2889,Leveraging large language models for spelling correction in Turkish,"Guzel Turhan, Ceren",2025
+572,4,crossref,self-correction large language models,10.1109/iccv51701.2025.00855,ReCot: Reflective Self-Correction Training for Mitigating Confirmation Bias in Large Vision-Language Models,"Qu, Mengxue",2025
+573,4,crossref,self-correction large language models,10.2139/ssrn.5246831,"Occ-Mllm-Cot: Self-Correction Enhanced Occlusion Recognition with Large Language Models Via 3d-Aware Supervision, Chain-of-Thoughts Guidance","Wang, Chaoyi",2025
+574,4,crossref,self-correction large language models,10.22541/au.172591474.45065639/v1,Enhancing Reliability in Large Language Models: Self-Detection of Hallucinations With Spontaneous Self-Checks,"Behore, Steven",2024
+575,4,crossref,self-correction large language models,10.20944/preprints202603.0750.v1,MetaThink: Empowering Large Reasoning Models with Adaptive Self-Correction at Inference Time,"Qi, Jiarui",2026
+576,4,crossref,self-correction large language models,10.21203/rs.3.rs-4640131/v1,AI Content Self-Detection for Transformer-based large Language Models,"Caiado, Antonio",2024
+577,4,crossref,self-correction large language models,10.32388/q7ywfv,Self-Pluralising Culture Alignment for Large Language Models,"Xu, Shaoyang",2024
+578,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2309.02144v1,Making Large Language Models Better Reasoners with Alignment,Peiyi Wang,2023-09-05
+579,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2508.04848v1,Large Language Models Reasoning Abilities Under Non-Ideal Conditions After RL-Fine-Tuning,Chang Tian,2025-08-06
+580,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2512.13930v1,Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery,Samuel Rothfarb,2025-12-15
+581,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2509.16679v1,Reinforcement Learning Meets Large Language Models: A Survey of Advancements and Applications Across the LLM Lifecycle,Keliang Liu,2025-09-20
+582,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2607.11207v1,ProgramTab: Boosting Table Reasoning of LLMs via Programmatic Paradigm,Pei Guo,2026-07-13
+583,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2306.13549v4,A Survey on Multimodal Large Language Models,Shukang Yin,2023-06-23
+584,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2603.12133v1,TopoBench: Benchmarking LLMs on Hard Topological Reasoning,Mayug Maniparambil,2026-03-12
+585,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2502.04355v1,LLM-ProS: Analyzing Large Language Models' Performance in Competitive Problem Solving,Md Sifat Hossain,2025-02-04
+586,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2604.12390v4,Heuristic Classification of Thoughts Prompting (HCoT): Integrating Expert System Heuristics for Structured Reasoning into Large Language Models,Lei Lin,2026-04-14
+587,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2602.06176v1,Large Language Model Reasoning Failures,Peiyang Song,2026-02-05
+588,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2506.08989v1,SwS: Self-aware Weakness-driven Problem Synthesis in Reinforcement Learning for LLM Reasoning,Xiao Liang,2025-06-10
+589,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2503.05891v4,MastermindEval: A Simple But Scalable Reasoning Benchmark,Jonas Golde,2025-03-07
+590,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2308.04371v11,Cumulative Reasoning with Large Language Models,Yifan Zhang,2023-08-08
+591,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2409.15188v2,PALLM: Evaluating and Enhancing PALLiative Care Conversations with Large Language Models,Zhiyuan Wang,2024-09-23
+592,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2606.19350v2,Pruning via Causal Attribution Preserves Reasoning Performance in Large Language Models,Amogh Sheth,2026-04-27
+593,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2503.09567v5,Towards Reasoning Era: A Survey of Long Chain-of-Thought for Reasoning Large Language Models,Qiguang Chen,2025-03-12
+594,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2606.11211v1,Calibration Drift Under Reasoning: How Chain-of-Thought Budgets Induce Overconfidence in Large Language Models,Prakul Sunil Hiremath,2026-04-24
+595,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2507.00726v3,Can Large Language Models Develop Strategic Reasoning? Post-training Insights from Learning Chess,Dongyoon Hwang,2025-07-01
+596,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2502.04381v1,Limitations of Large Language Models in Clinical Problem-Solving Arising from Inflexible Reasoning,Jonathan Kim,2025-02-05
+597,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2504.13684v1,Intelligent Interaction Strategies for Context-Aware Cognitive Augmentation, Xiangrong,2025-04-18
+598,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2603.19167v2,Evaluating Counterfactual Strategic Reasoning in Large Language Models,Dimitrios Georgousis,2026-03-19
+599,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2309.05898v1,Strategic Behavior of Large Language Models: Game Structure vs. Contextual Framing,Nunzio Lorè,2023-09-12
+600,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2406.07393v3,Large Language Models are Limited in Out-of-Context Knowledge Reasoning,Peng Hu,2024-06-11
+601,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2411.01173v2,Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems,Mikołaj Małkiński,2024-11-02
+602,5,arxiv,"all:""limitations"" AND all:""large language models"" AND all:""reasoning""",2505.10543v2,Reasoning Capabilities of Large Language Models on Dynamic Tasks,Annie Wong,2025-05-15
+603,5,openalex,limitations of large language models reasoning,W4391833261,On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks,Kaya Stechly,2025
+604,5,openalex,limitations of large language models reasoning,W4407308237,Limitations of large language models in clinical problem-solving arising from inflexible reasoning,Jonathan Kim,2025
+605,5,openalex,limitations of large language models reasoning,W7236829738,Evaluating the reasoning capabilities and limitations in large language models,Safwan Nasar Ahmed,2026
+606,5,openalex,limitations of large language models reasoning,W4404351257,Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems,Mikołaj Małkiński,2025
+607,5,openalex,limitations of large language models reasoning,W7153968775,Limitations of Large Language Models in Clinical Diagnostic Reasoning,Mickaël Tordjman,2026
+608,5,openalex,limitations of large language models reasoning,W7136908474,"Large Language Models for Graph Reasoning: Capabilities, Limitations and Future Directions",Shuo Wang,2026
+609,5,openalex,limitations of large language models reasoning,W4412750584,Not an Illusion but a Manifestation: Understanding Large Language Model Reasoning Limitations Through Dual-Process Theory,Boris Gorelik,2025
+610,5,openalex,limitations of large language models reasoning,W7238559978,"How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns",,2025
+611,5,openalex,limitations of large language models reasoning,W7238718686,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by AIRev 3",AIRev 3,2025
+612,5,openalex,limitations of large language models reasoning,W7238693829,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by AIRev 2",AIRev 2,2025
+613,5,openalex,limitations of large language models reasoning,W7238633286,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by Reviewer jC1d",,2025
+614,5,openalex,limitations of large language models reasoning,W7238607080,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by AIRev 1",AIRev 1,2025
+615,5,openalex,limitations of large language models reasoning,W4415070954,Toward large reasoning models: A survey of reinforced reasoning with large language models,Fengli Xu,2025
+616,5,openalex,limitations of large language models reasoning,W4385571689,Towards Reasoning in Large Language Models: A Survey,Jie Huang,2023
+617,5,openalex,limitations of large language models reasoning,W4362515116,A Survey of Large Language Models,Wayne Xin Zhao,2026
+618,5,openalex,limitations of large language models reasoning,W4293998609,Faithful Reasoning Using Large Language Models,Antonia Creswell,2022
+619,5,openalex,limitations of large language models reasoning,W7133217858,Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models,Pan Lu,2023
+620,5,openalex,limitations of large language models reasoning,W4389520747,Reasoning with Language Model is Planning with World Model,Shibo Hao,2023
+621,5,openalex,limitations of large language models reasoning,W4402684293,Large Language Models Can Learn Temporal Reasoning,Siheng Xiong,2024
+622,5,openalex,limitations of large language models reasoning,W7128393398,Large Language Model Reasoning Failures,Peiyang Song,2026
+623,5,openalex,limitations of large language models reasoning,W4416031380,Towards reasoning era: a survey of long chain-of-thought for reasoning large language models,Qiguang Chen,2026
+624,5,openalex,limitations of large language models reasoning,W4391710008,Training Large Language Models for Reasoning through Reverse Curriculum Reinforcement Learning,Zhiheng Xi,2024
+625,5,openalex,limitations of large language models reasoning,W4385571219,Large Language Models Are Reasoning Teachers,Namgyu Ho,2023
+626,5,crossref,limitations of large language models reasoning,10.36227/techrxiv.175756693.33854887/v1,Meta-of-Thought: Reasoning About Reasoning in Large Language Models,"Haque, Ahshanul",2025
+627,5,crossref,limitations of large language models reasoning,10.14711/thesis-hdl174630,Towards Better Reasoning in Large Language Models,"Xu, Xin",
+628,5,crossref,limitations of large language models reasoning,10.36227/techrxiv.174352068.81462574/v1,Neural-Symbolic Reasoning: Towards the Integration of Logical Reasoning with Large Language Models,"Hou, Zhe",2025
+629,5,crossref,limitations of large language models reasoning,10.14711/thesis-hdl174652,On the Architecture and Reasoning of Large Language Models,"Chen, Tianhao",
+630,5,crossref,limitations of large language models reasoning,10.7551/mitpress/15517.003.0007,Abilities and Limitations of LLMs,,2025
+631,5,crossref,limitations of large language models reasoning,10.54499/2024.01827.bdana,,,2025
+632,5,crossref,limitations of large language models reasoning,10.36227/techrxiv.171560715.55982164/v1,"Reasoning AI (RAI), Large Language Models (LLMs) and Cognition","Senkevich, Victor",2024
+633,5,crossref,limitations of large language models reasoning,10.1021/acssensors.6c00865.s002,Artificial Raman Expert: Autonomous Spectroscopic Reasoning Driven by Localized Large Language Models,,
+634,5,crossref,limitations of large language models reasoning,10.2139/ssrn.4943448,Understanding Logical Reasoning Ability of Large Language Models,"Chan, Emunah",2024
+635,5,crossref,limitations of large language models reasoning,10.2139/ssrn.5048316,Large Language Models in Finance: Reasoning,"Noguer I Alonso, Miquel",2025
+636,5,crossref,limitations of large language models reasoning,10.14293/pr2199.004036.v1,Interpretable Reasoning in Large Language Models: A Neurosymbolic Approach,"Johansson, Greg",2026
+637,5,crossref,limitations of large language models reasoning,10.1021/acssensors.6c00865.s001,Artificial Raman Expert: Autonomous Spectroscopic Reasoning Driven by Localized Large Language Models,,
+638,5,crossref,limitations of large language models reasoning,10.36227/techrxiv.173121396.62005552/v2,"Imperfectly Perfect AI Chatbots: Limitations of Generative AI, Large Language Models and Large Multimodal Models","Naik, Dishita",2024
+639,5,crossref,limitations of large language models reasoning,10.36227/techrxiv.173121396.62005552/v1,"Imperfectly Perfect AI Chatbots: Limitations of Generative AI, Large Language Models and Large Multimodal Models","Naik, Dishita",2024
+640,5,crossref,limitations of large language models reasoning,10.36227/techrxiv.176784429.92121712/v1,A Survey of RAG and Reasoning in Large Language Models,"Liu, Lihui",2026
+641,5,crossref,limitations of large language models reasoning,10.70675/35354b1fzad3bz42edzb474z6cf1067d0599,"Compress, Amortize, Decompose : Efficient Long-Context Reasoning in Large Language Models","Corallo, Giulio",
+642,5,crossref,limitations of large language models reasoning,10.1145/3789270.3789275,Commonsense Knowledge versus Reasoning,,2026
+643,5,crossref,limitations of large language models reasoning,10.31274/td-20240617-113,Quantitative reasoning ability of large language models under noisy data,"Song, Seok Hwan",
+644,5,crossref,limitations of large language models reasoning,10.2139/ssrn.4656090,Large Language Models Reasoning and Reinforcement Learning,"Noguer I Alonso, Miquel",2023
+645,5,crossref,limitations of large language models reasoning,10.2139/ssrn.6734481,MIRF: Mahjong-inspired Reasoning Framework for Large Language Models,"Kim, Jaehwan",2026
+646,5,crossref,limitations of large language models reasoning,10.2139/ssrn.4819603,"Reasoning AI (RAI), Large Language Models (LLMs) and Cognition","Senkevich, Victor",2024
+647,5,crossref,limitations of large language models reasoning,10.31224/6851,"Integrating Graphs, Large Language Models, and Agents: Reasoning and Retrieval","Jelodar, Hamed",2026
+648,5,crossref,limitations of large language models reasoning,10.7717/peerj-cs.3433/fig-1,Figure 1: Applications and limitations of large language models (LLMs) in medical imaging education.,,
+649,6,arxiv,"all:""self-reference"" AND all:""self-improving""",2607.04277v2,Self-Reference in Large Language Models: The Introspection Threshold for Recursive Self-Improvement,Jiang Zhang,2026-07-05
+650,6,arxiv,"all:""self-reference"" AND all:""self-improving""",2608.10157v1,"SBCO: Self-Supervised, Verifier-Grounded Harness Optimization For Planning Agents",Vivek Kulkarni,2026-08-10
+651,6,arxiv,"all:""self-reference"" AND all:""self-improving""",2505.02888v2,When Your Own Output Becomes Your Training Data: Noise-to-Meaning Loops and a Formal RSI Trigger,Rintaro Ando,2025-05-05
+652,6,arxiv,"all:""self-reference"" AND all:""self-improving""",2611.14256v1,A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents,Jingjing Jiang,2026-11-10
+653,6,openalex,formal limits self-reference self-improving AI,W4417009259,Self-Improving AI Agents through Self-Play,Przemysław Chojecki,2025
+654,6,openalex,formal limits self-reference self-improving AI,W4402171658,"Disrupted self, therapy, and the limits of conversational AI",Dina Babushkina,2024
+655,6,openalex,formal limits self-reference self-improving AI,W7165757744,Closing the Loop: Formally Verified Law as a Reward Signal for Self-Improving Legal AI,Armin Heydari,2026
+656,6,openalex,formal limits self-reference self-improving AI,W7106218751,Building Robust Alignment Mechanisms for Self-Improving Agentic AI,"Moolchandani, Ujjwal",2025
+657,6,openalex,formal limits self-reference self-improving AI,W7221110830,Verification and Self-Improvement in Agentic AI: Foundations and Limits,Chien-Ping Lu,2026
+658,6,openalex,formal limits self-reference self-improving AI,W7165859704,The Provably Aligned AI Core: A Deterministic Safety Wrapper for Self-Improving Agents,Shashank Kumar,2026
+659,6,openalex,formal limits self-reference self-improving AI,W7139928695,"The Shape of Consciousness: Biological Self-Regulation, Strange Loops, and Emergent Self-Reference in a Hybrid Human-AI Organism",Remington Crawford,2026
+660,6,openalex,formal limits self-reference self-improving AI,W4406071401,"Attitudes, perceptions and AI self-efficacy in K-12 education",Nina Bergdahl,2025
+661,6,openalex,formal limits self-reference self-improving AI,W4416378023,TextBO: Bayesian Optimization in Language Space for Eval-Efficient Self-Improving AI,Enoch Hyunwook Kang,2025
+662,6,openalex,formal limits self-reference self-improving AI,W7250322098,Knowing What Is Wrong: The Epistemic Limits of AI Self-Correction,Justin F. N. Kabiling,
+663,6,openalex,formal limits self-reference self-improving AI,W7125519850,The Impact of AI on Learners’ Self-Efficacy: A Meta-Analysis,Liling Ren,2026
+664,6,openalex,formal limits self-reference self-improving AI,W4402671190,Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement,Wenda Xu,2024
+665,6,openalex,formal limits self-reference self-improving AI,W4387800173,"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",Akari Asai,2024
+666,6,openalex,formal limits self-reference self-improving AI,W4401975604,Generative AI for Self-Adaptive Systems: State of the Art and Research Roadmap,Jialong Li,2024
+667,6,openalex,formal limits self-reference self-improving AI,W7237331397,SELF-LEARNING MEDICAL AI,Faranak Salajegheh,2026
+668,6,openalex,formal limits self-reference self-improving AI,W2124505821,Self-consistent gravitational self-force,Adam Pound,2010
+669,6,openalex,formal limits self-reference self-improving AI,W7224929719,Improving Group Deliberation through AI-Guided Self-Reflection,Haiwen Li,2026
+670,6,openalex,formal limits self-reference self-improving AI,W4308862034,The Self-Synchronisation of AI Ethical Principles,Rohan Light,2022
+671,6,openalex,formal limits self-reference self-improving AI,W2006816077,Quantified modal logic and self-reference.,Craig Smoryński,1987
+672,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.6389278,Self-Reference and the Limits of Formal Models of Consciousness,"Mohamed, Lefliti",2026
+673,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.7422740,Gödelian Limits of Self-reference in NP-oracle Turing Machines,"Sarukkai, Ramesh",2026
+674,6,crossref,formal limits self-reference self-improving AI,10.1093/oso/9780198534501.003.00018,Formal combinatory logic,"Smullyan, Raymond M",1994
+675,6,crossref,formal limits self-reference self-improving AI,10.1007/978-94-015-9713-5_7,Self-Reference and Validity Revisited,"Read, Stephen",2001
+676,6,crossref,formal limits self-reference self-improving AI,10.1093/oso/9780198534501.003.0008,Arithmetization of formal systems,"Smullyan, Raymond M",1994
+677,6,crossref,formal limits self-reference self-improving AI,10.1305/ndjfl/1093887434,Definitions of semantical reference and self-reference.,"Skyrms, Brian",1976
+678,6,crossref,formal limits self-reference self-improving AI,10.1305/ndjfl/1093891493,Self reference in formal languages.,"Swiggart, Peter",1974
+679,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.5190135,Self-Improving Agentic AI through Bayesian Meta-Learning,"Bar, Kaushik",2025
+680,6,crossref,formal limits self-reference self-improving AI,10.1093/oso/9780198534501.003.0009,Elementary formal systems and incompleteness proofs,"Smullyan, Raymond M",1994
+681,6,crossref,formal limits self-reference self-improving AI,10.1093/oso/9780198534501.003.0006,Introduction to formal systems and recursion,"Smullyan, Raymond M",1994
+682,6,crossref,formal limits self-reference self-improving AI,10.1287/lytx.2025.03.04,How Knowledge Graphs Underpin Recursively Self-Improving AI,,2025
+683,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.5298189,"The Truth Evaluation Boundary Principle: A Structural Framework for Understanding Truth, Self-Reference, and Cognition in Formal and Quasi-Formal Systems","Yadav, Prashant",2025
+684,6,crossref,formal limits self-reference self-improving AI,10.1305/ndjfl/1093870156,Commutativity and self-reference.,"Smoryński, C.",1982
+685,6,crossref,formal limits self-reference self-improving AI,10.1305/ndjfl/1093891306,Ockham on self-reference.,"Spade, Paul Vincent",1974
+686,6,crossref,formal limits self-reference self-improving AI,10.1215/00294527-2010-005,"Inclosures, Vagueness, and Self-Reference","Priest, Graham",2010
+687,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.5544038,Fostering a Self-Improving AI Ecosystem Through Calibrated Circular Mutual Evaluation,"Michelle, Victor",2025
+688,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.4646664,Epistemic Limits of Empirical Finance: Causal Reductionism and Self-Reference,"Polakow, Daniel A.",2023
+689,6,crossref,formal limits self-reference self-improving AI,10.1515/9783110198836.7.303,"Metafiction and metamusic: Exploring the limits of
+      metareference","Wolf, Werner",2007
+690,6,crossref,formal limits self-reference self-improving AI,10.2139/ssrn.6270638,Self Improving Enterprise Platforms Using Learning Loops and AI Driven Orchestration,"Boddupally, Hema Latha",2026
+691,6,crossref,formal limits self-reference self-improving AI,10.1201/b18612-9,◾ On the Limits of Recursively Self-Improving Artificially Intelligent Systems,,2015
+692,6,crossref,formal limits self-reference self-improving AI,10.31224/7433,"Generalising AI-Music Detection: Decoder Artefacts, Self-Supervised Features, and the Limits of Hand-Crafted Cues",Daniel Bordovský,2026
+693,6,crossref,formal limits self-reference self-improving AI,10.1305/ndjfl/1093883515,Fifty years of self-reference in arithmetic.,"Smoryński, C.",1981
+694,6,crossref,formal limits self-reference self-improving AI,10.31219/osf.io/4zvfe,The Logical Impossibility of Consciousness Denial: A Formal Analysis of AI Self-Reports,"Kim, Chang-Eop",2024
+695,6,crossref,formal limits self-reference self-improving AI,10.2307/j.ctt1xp3sfz.12,Lucid Dreams and Nightmares:,,
+696,6,arxiv,"all:""Godel machine""",2510.10232v2,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification,Xuening Wu,2025-10-11
+697,6,arxiv,"all:""Godel machine""",2611.21056v1,Evaluation-Free Recursive Self-Improvement for Coding Agents,Zhe Ren,2026-11-16
+698,6,arxiv,"all:""Godel machine""",2610.30042v1,HGM-Dual: Lineage-Aware Guided Agent Harness Optimization for Long-Horizon Planning,Sudipta Paul,2026-10-21
+699,6,arxiv,"all:""Godel machine""",2610.00347v1,"Authorization for Self-Modifying AI Agent Populations: Conserving Authority across Replacement, Forking, and Rollback",Genliang Zhu,2026-09-29
+700,6,arxiv,"all:""Godel machine""",2601.14401v1,Recursivism: An Artistic Paradigm for Self-Transforming Art in the Age of AI,Florentin Koch,2026-01-20
+701,6,arxiv,"all:""Godel machine""",cs/0302012v2,The New AI: General & Sound & Relevant for Physics,Juergen Schmidhuber,2003-02-10
+702,6,openalex,Godel machine self-modifying,W7250269337,Dream Gates for Darwin Gödel Machines: When Does Generative Replay Protect a Self-Modifying Agent from Regression?,Zoe Faith Gumise,2026
+703,6,openalex,Godel machine self-modifying,W2011021254,"Minds, Machines and Gödel",J. R. Lucas,1961
+704,6,openalex,Godel machine self-modifying,W7166060389,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators,Alex Iacob,2026
+705,6,openalex,Godel machine self-modifying,W4413606470,The Darwin–Gödel Drug Discovery Machine (DGDM): A Self-Improving AI Framework,Xuening Wu,2025
+706,6,openalex,Godel machine self-modifying,W7248879939,ASGM: Agent System Gödel Machine,Minxi Yan,2026
+707,6,openalex,Godel machine self-modifying,W4411439415,Emotional Gödel Machine: A Self-Evolving Architecture for Affective AI,Ryan sangbaek Kim,2025
+708,6,openalex,Godel machine self-modifying,W7124456421,Quantum Gödel Machine,Hutan Ashrafian,2026
+709,6,openalex,Godel machine self-modifying,W4417100123,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification,Xuening Wu,2025
+710,6,openalex,Godel machine self-modifying,W2221202703,Gödel’s Cantorianism,Claudio Ternullo,2017
+711,6,openalex,Godel machine self-modifying,W4396770225,AI-Assisted Construction of Meta-Logically Self-Referential Systems to Address Gödel Incompleteness and Turing’s Halting Problem,Arzhang Kamarei,2024
+712,6,openalex,Godel machine self-modifying,W2142028554,Dynamics and stability of the Gödel universe,John David Barrow,2004
+713,6,openalex,Godel machine self-modifying,W2101684037,Ultimate Cognition à la Gödel,Jürgen Schmidhuber,2009
+714,6,openalex,Godel machine self-modifying,W2010454689,Are There Absolutely Unsolvable Problems? Godel's Dichotomy,Solomon Feferman,2006
+715,6,openalex,Godel machine self-modifying,W7217169539,"GÖDEL’S INCOMPLETENESS IN THE HISTORY OF AI: Proof, Performance, and Change of Epistemic Norms",Bardi Alberto,2026
+716,6,openalex,Godel machine self-modifying,W4312127272,"Gödel, Turing and the Iconic/Performative Axis",Juliette Cara Kennedy,2022
+717,6,openalex,Godel machine self-modifying,W4417467424,Gödel's Poetry,Kelly J. Davis,2025
+718,6,openalex,Godel machine self-modifying,W7131883446,Gödel Memory,Alireza Khajouei,2026
+719,6,openalex,Godel machine self-modifying,W4205398787,Automated search for Gödel’s proofs,Wilfried Sieg,2004
+720,6,openalex,Godel machine self-modifying,W2001389108,Why Gödel's theorem cannot refute computationalism,Geoffrey Laforte,1998
+721,6,openalex,Godel machine self-modifying,W4225925769,Gödel's Incompleteness Theorem,Serafim Batzoglou,2021
+722,6,crossref,Godel machine self-modifying,10.1109/icmlc.2002.1175418,Self-modifying reinforcement learning,Jie-Yu Zhao,
+723,6,crossref,Godel machine self-modifying,10.3389/conf.fnins.2010.13.00016,Multiscale models of the synapse: a self-modifying memory machine.,"Upinder, Bhalla",2010
+724,6,crossref,Godel machine self-modifying,10.18267/j.e-logos.408,Godel on the mathematician's mind and Turing Machine,"Hipólito, Inês",2014
+725,6,crossref,Godel machine self-modifying,10.70675/60e97d59z8592z432azaf3ezb6c82bc26192,Model checking self modifying code,"Ye, Xin",
+726,6,crossref,Godel machine self-modifying,10.2139/ssrn.4681871,"Ramanujan Summation, Riemann Zeta Function-Riemann Hypothesis, Renormalization: Godel Self-Reference, Foundational Inconsistency/Undecidability/Uncertainty in Number Theory-Mathematics","Mani, Pankaj",2024
+727,6,crossref,Godel machine self-modifying,10.1109/acssc.2008.5074804,Self Modifying Finite Automata (SMFA) based state machine implementation for lower energy,"Keung, Ka-Ming",2008
+728,6,crossref,Godel machine self-modifying,10.1111/febs.70249/v1/review2,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",,2025
+729,6,crossref,Godel machine self-modifying,10.1111/febs.70249/v2/review1,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",,2025
+730,6,crossref,Godel machine self-modifying,10.1093/odnb/9780192683120.013.10862,"Godel, William (fl 1173)",,2017
+731,6,crossref,Godel machine self-modifying,10.1111/febs.70249/v1/review1,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",,2025
+732,6,crossref,Godel machine self-modifying,10.1016/c2009-0-11128-5,Self-Modifying Systems in Biology and Cognitive Science,,1991
+733,6,crossref,Godel machine self-modifying,10.1021/acs.nanolett.8b02633.s001,Modifying Self-Assembled Peptide Cages To Control Internalization into Mammalian Cells,,
+734,6,crossref,Godel machine self-modifying,10.1023/a:1002663327258,"Very Simple Models, the Self-Modifying Automata and Chain of Self-Modifying Automata, Can Explain Self-Referential Properties of Living Beings","Moulin, J.-P.",1999
+735,6,crossref,Godel machine self-modifying,10.2139/ssrn.5128302,Self-modifying ontologies: Displaying the Domain Variability,"Верходуб, Олег",2025
+736,6,crossref,Godel machine self-modifying,10.1111/febs.70249/v2/review2,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",,2025
+737,6,crossref,Godel machine self-modifying,10.1093/philmat/nkj006,Two Draft Letters from Godel on Self-knowledge of Reason,"van Atten, M.",2006
+738,6,crossref,Godel machine self-modifying,10.2139/ssrn.6888518,Engineering Stable Behaviour in Self-Modifying LLM Agents,"Long, Brad",2026
+739,6,crossref,Godel machine self-modifying,10.31274/rtd-20201023-100,Software obfuscation by CFI-hiding scheme and self-modifying scheme,"Ge, Jun",
+740,6,crossref,Godel machine self-modifying,10.1002/9781394229680.ch7,Techniques of Machine Learning for Modifying the Search Strategy,,2024
+741,6,crossref,Godel machine self-modifying,10.17918/vgcy-xj03,Modifying reactions to dietary lapses,"Loyka, Caitlin M.",
+742,6,crossref,Godel machine self-modifying,10.1016/b978-0-08-036979-2.50012-4,SELF-REPRODUCTION AND COMPUTATION,"KAMPIS, GEORGE",1991
+743,6,crossref,Godel machine self-modifying,10.1016/b978-0-08-036979-2.50003-3,Copyright,,1991
+744,6,crossref,Godel machine self-modifying,10.24108/preprints-3113231,Self-modifying ontologies: Displaying the Domain Variability,"Верходуб, Олег",2024
+745,6,crossref,Godel machine self-modifying,10.1021/acs.nanolett.9b01133.s001,Correction to Modifying Self-Assembled Peptide Cages To Control Internalization into Mammalian Cells,,
+746,6,crossref,Godel machine self-modifying,10.1111/febs.70249/v2/decision1,"Decision letter for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",,2025
+747,6,semanticscholar,Godel machine self-modifying,10.1109/MSEC.2019.2898636,Unknowable Unknowns,D. Geer,2019
+748,6,semanticscholar,Godel machine self-modifying,2510.10232,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification,Xue-Ning Wu,2025
+749,6,semanticscholar,Godel machine self-modifying,2406.02237,Self-Modifying State Modeling for Simultaneous Machine Translation,Donglei Yu,2024
+750,6,semanticscholar,Godel machine self-modifying,2606.26294,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators,Alexandru Iacob,2026
+751,6,semanticscholar,Godel machine self-modifying,10.1088/1742-6596/3027/1/012014,"The Model of Consciousness: An Analysis of Causation, Self, Gödel’s Incompleteness, and Buddhist Philosophy",Mahendra Samarawickrama,2025
+752,6,semanticscholar,Godel machine self-modifying,2604.12407,Tamper-Proofing with Self-Modifying Code,Gregory Morse,2026
+753,6,semanticscholar,Godel machine self-modifying,10.1145/3833142.3833197,Horus: Automated Discovery of x86 Self-Modifying Code Conflict Triggers,Zi-Yan Huang,2026
+754,6,semanticscholar,Godel machine self-modifying,10.1002/advs.202415902,"Machine Learning‐Driven Prediction, Preparation, and Evaluation of Functional Nanomedicines Via Drug–Drug Self‐Assembly",Chengyuan Zhang,2025
+755,6,semanticscholar,Godel machine self-modifying,10.2991/978-94-91216-62-6_10,Towards an Actual Gödel Machine Implementation: a Lesson in Self-Reflective Systems,Bas R. Steunebrink,2012
+756,6,semanticscholar,Godel machine self-modifying,10.20965/jrm.2022.p0219,Toward Self-Modifying Bio-Soft Robots,T. Umedachi,2022
+757,6,semanticscholar,Godel machine self-modifying,2610.00347,"Authorization for Self-Modifying AI Agent Populations: Conserving Authority across Replacement, Forking, and Rollback",Gen-Liang Zhu,2026
+758,6,semanticscholar,Godel machine self-modifying,2607.17352,Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution,Yu-Qing Li,2026
+759,6,semanticscholar,Godel machine self-modifying,10.1186/s12859-024-05729-2,Deep self-supervised machine learning algorithms with a novel feature elimination and selection approaches for blood test-based multi-dimensional health risks classification,Onder Tutsoy,2024
+760,6,semanticscholar,Godel machine self-modifying,10.2139/ssrn.3778656,Top-Down and Bottom-Up Legal System as a Gödel Machine With Object-Oriented Framework,Heng Cun,2021
+761,6,semanticscholar,Godel machine self-modifying,10.1186/s13677-024-00717-6,A hybrid machine learning model with self-improved optimization algorithm for trust and privacy preservation in cloud environment,Himani Saini,2024
+762,6,semanticscholar,Godel machine self-modifying,10.1109/BigComp60711.2024.00015,Machine Fault Diagnosis Using EMD-Gammatone Texture Representation and A Lightweight Self-Attention SqueezeNet,Mahe Zabin,2024
+763,6,semanticscholar,Godel machine self-modifying,10.63317/2mbv67ju8d8r,Improving Unsupervised Neural Machine Translation via Training Data Self-Correction,Jinliang Lu,2024
+764,7,arxiv,"all:""returns to"" AND all:""software R\&D""",2302.01317v1,IRIS-HEP Strategic Plan for the Next Phase of Software Upgrades for HL-LHC Physics,Brian Bockelman,2023-02-02
+765,7,openalex,returns to software R&D research productivity,W7113550861,Intangible Assets and Productivity at the Firm Level: R&D versus non-R&D Intangibles,Felix Roth,2025
+766,7,openalex,returns to software R&D research productivity,W4405516723,From Research to Returns: A Firm-Level Analysis of R&D and Productivity in the Human Health Industry,Felipe Queiroz Silva,2024
+767,7,openalex,returns to software R&D research productivity,W2770803300,Measuring R&D Productivity,Richard A. Pappas,1985
+768,7,openalex,returns to software R&D research productivity,W2005070057,Productivity Puzzles and R&D: Another Nonexplanation,Zvi Griliches,1988
+769,7,openalex,returns to software R&D research productivity,W1493058554,Endogenous R&D Spillovers and Industrial Research Productivity,James Adams,2000
+770,7,openalex,returns to software R&D research productivity,W2205476332,R&D and non-linear productivity growth,d’Artis Kancs,2015
+771,7,openalex,returns to software R&D research productivity,W2761077435,"The relationship among research productivity, research collaboration, and their determinants",Giovanni Abramo,2017
+772,7,openalex,returns to software R&D research productivity,W2523288186,The impact of R&D on productivity,Dirk Czarnitzki,2007
+773,7,openalex,returns to software R&D research productivity,W2134236886,Measuring productivity of research in economics: A cross-country study using DEA,Martin G. Kocher,2005
+774,7,openalex,returns to software R&D research productivity,W2034993557,How do you define and measure research productivity?,Giovanni Abramo,2014
+775,7,openalex,returns to software R&D research productivity,W2103816730,Productivity growth and the effects of R&D in African agriculture,Arega D. Alene,2010
+776,7,openalex,returns to software R&D research productivity,W2165872223,Who leads research productivity growth? Guidelines for R&D policy-makers,Fernando Jiménez‐Sáez,2012
+777,7,openalex,returns to software R&D research productivity,W3122110258,R&D Spillover and Predictable Returns,Yi Jiang,2015
+778,7,openalex,returns to software R&D research productivity,W2161159763,Appropriating the Returns from Industrial Research and Development,Richard C. Levin,1987
+779,7,openalex,returns to software R&D research productivity,W4285386844,"R&D, innovations, and firms’ productivity in Ethiopia",Mezid Nasir Keraga,2022
+780,7,openalex,returns to software R&D research productivity,W1587410142,Productivity of and Returns to Knowledge Investments,Åke E. Andersson,2009
+781,7,openalex,returns to software R&D research productivity,W4411015746,The Social Returns to Public R&D,Andrew J. Fieldhouse,2025
+782,7,openalex,returns to software R&D research productivity,W4362734002,Innovation and performance in Peruvian manufacturing firms: does R&D play a role?,Jean Pierre Seclen-Luna,2023
+783,7,openalex,returns to software R&D research productivity,W2496064233,"Mapping research on R&D, innovation and productivity: a study of an academic endeavour",Anders Broström,2016
+784,7,openalex,returns to software R&D research productivity,W4206651569,Does Firm-Level Productivity Predict Stock Returns?,Takashi Hiroki,2022
+785,7,openalex,returns to software R&D research productivity,W3015634277,Enhancing the Financial Returns of R&D Investments through Operations Management,L. M. Daphne Yiu,2020
+786,7,openalex,returns to software R&D research productivity,W2205650494,Looking beyond the R&D effects on innovation: The contribution of non-R&D activities to total factor productivity growth in the EU,Jesús López‐Rodríguez,2016
+787,7,openalex,returns to software R&D research productivity,W2752173793,The productivity effect of public R&D in the Netherlands,Luc L. G. Soete,2019
+788,7,openalex,returns to software R&D research productivity,W2213615350,"Multinationality, R&D and productivity: Evidence from the top R&D investors worldwide",Davide Castellani,2016
+789,7,openalex,returns to software R&D research productivity,W3160310297,Private and Social Returns to R&D: Drug Development and Demographics,Efraim Benmelech,2021
+790,7,crossref,returns to software R&D research productivity,10.7591/9781501734328-006,5. Rice Productivity and the Returns to Rice Research in Indonesia,,2019
+791,7,crossref,returns to software R&D research productivity,10.1023/a:1007803108805,Research Investment and the Economic Returns To Chinese Agricultural Research,"Fan, Shenggen",2000
+792,7,crossref,returns to software R&D research productivity,10.7591/9781501734328-004,3. Returns from Agricultural Research and Extension in Wheat and Maize in Pakistan,,2019
+793,7,crossref,returns to software R&D research productivity,10.4018/978-1-60566-731-7.ch009,Software Product Lines to Faster Achieving Productivity,"Ganeshan, Sathya",2010
+794,7,crossref,returns to software R&D research productivity,10.3386/w5336,Procyclical Productivity: Increasing Returns or Cyclical Utilization?,"Basu, Susanto",1995
+795,7,crossref,returns to software R&D research productivity,10.5373/jardcs/v12sp3/20201257,Designing A Mobile Application to Improve User’s Productivity on Computer-based Productivity Software,"Jalil, Abdurrahman",2020
+796,7,crossref,returns to software R&D research productivity,10.4018/978-1-60566-731-7.ch021,Rapid Productivity and Quality,"Ganeshan, Sathya",2010
+797,7,crossref,returns to software R&D research productivity,10.2139/ssrn.1567805,Innovation Productivity and Stock Returns,"Hsu, Po-Hsuan",2010
+798,7,crossref,returns to software R&D research productivity,10.4018/978-1-60566-731-7.ch005,Enhancing Testing Technologies for Globalization of Software Engineering and Productivity,"Khan, Amir H.",2010
+799,7,crossref,returns to software R&D research productivity,10.47815/apsr.2020.10001,"Nanofertilizers for enhancing nutrient use efficiency, crop productivity and economic returns in winter season crops of Rajasthan","KUMAR, YOGENDRA",2020
+800,7,crossref,returns to software R&D research productivity,10.4018/978-1-6684-3702-5.ch093,New Factors Affecting Productivity of the Software Factory,"Castañeda, Pedro",2022
+801,7,crossref,returns to software R&D research productivity,10.2139/ssrn.4812448,"Overnight Returns, Limited Attention, and Labor Productivity","Cai, Xiqian",2024
+802,7,crossref,returns to software R&D research productivity,10.4018/978-1-60566-731-7.ch003,Agile Software Engineering,"Mnkandla, Ernest",2010
+803,7,crossref,returns to software R&D research productivity,10.2139/ssrn.4897697,"Overnight Returns, Limited Attention, and Labor Productivity","Cai, Xiqian",2024
+804,7,crossref,returns to software R&D research productivity,10.1016/0191-2607(83)90116-4,Productivity growth and returns to scale in the U.S. trunk airline industry,,1983
+805,7,crossref,returns to software R&D research productivity,10.4018/978-1-60566-731-7.ch022,Software Components,"Bader, Adnan",2010
+806,7,crossref,returns to software R&D research productivity,10.2139/ssrn.4166155,Inventory Productivity and Stock Returns in Manufacturing Networks,"Agrawal, Deepak",2022
+807,7,crossref,returns to software R&D research productivity,10.2139/ssrn.5166932,TRANSLATOR SIMULATION SOFTWARE: BRIDGING THE GAP BETWEEN ACCOUNTING RETURNS AND ECONOMIC RETURNS,"Madden, Bartley J.",2025
+808,7,crossref,returns to software R&D research productivity,10.1007/978-1-4842-4221-6_4,Defining Productivity in Software Engineering,"Wagner, Stefan",2019
+809,7,crossref,returns to software R&D research productivity,10.21236/ada291137,Software Estimation Program (SWEEP).,SOFTWARE PRODUCTIVITY CONSORTIUM HERNDON VA,1994
+810,7,crossref,returns to software R&D research productivity,10.1007/bf00156470,"Measuring total factor productivity, technical change and the rate of returns to research and development","Nguyen, Sang V.",1992
+811,7,crossref,returns to software R&D research productivity,10.1108/ijppm.2004.07953cad.003,Visible returns,,2004
+812,7,crossref,returns to software R&D research productivity,10.1201/9780203427927-8,The Productivity Assessment Tool,,2004
+813,7,crossref,returns to software R&D research productivity,10.2139/ssrn.3927541,Does Firm-Level Productivity Predict Stock Returns?,"Iwatsubo, Kentaro",2021
+814,7,crossref,returns to software R&D research productivity,10.2139/ssrn.1106807,"Productivity, Asset Returns, and International Index Momentum","Chen, Zhiwu",2008
+815,7,arxiv,"all:""intelligence explosion""",2608.14426v2,The Dynamics of Intelligence Explosions,Toby Ord,2026-08-14
+816,7,arxiv,"all:""intelligence explosion""",2603.20639v1,Agentic AI and the next intelligence explosion,James Evans,2026-03-21
+817,7,arxiv,"all:""intelligence explosion""",2609.36054v2,What if automating AI R&D triggers an intelligence explosion?,Alan Chan,2026-09-28
+818,7,arxiv,"all:""intelligence explosion""",2506.14863v1,Preparing for the Intelligence Explosion,William MacAskill,2025-06-17
+819,7,arxiv,"all:""intelligence explosion""",2610.33447v1,Efficiency vs Capability in the Intelligence Explosion,Karthik Tadepalli,2026-10-24
+820,7,arxiv,"all:""intelligence explosion""",2610.18445v1,The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion,Xiaoyu Li,2026-10-13
+821,7,arxiv,"all:""intelligence explosion""",1512.05849v1,Modeling Progress in AI,Miles Brundage,2015-12-18
+822,7,arxiv,"all:""intelligence explosion""",1912.09571v1,Measuring the intelligence of an idealized mechanical knowing agent,Samuel Allen Alexander,2019-12-03
+823,7,arxiv,"all:""intelligence explosion""",2102.00834v1,Counterfactual Planning in AGI Systems,Koen Holtman,2021-01-29
+824,7,arxiv,"all:""intelligence explosion""",2512.04119v2,Humanity in the Age of AI: Reassessing 2025's Existential-Risk Narratives,Mohamed El Louadi,2025-12-01
+825,7,arxiv,"all:""intelligence explosion""",2603.03338v2,AI Researchers' Views on Automating AI R&D and Intelligence Explosions,Severin Field,2026-02-13
+826,7,arxiv,"all:""intelligence explosion""",1607.08289v4,Mammalian Value Systems,Gopal P. Sarma,2016-07-28
+827,7,arxiv,"all:""intelligence explosion""",2603.27438v1,The Novelty Bottleneck: A Framework for Understanding Human Effort Scaling in AI-Assisted Work,Jacky Liang,2026-03-28
+828,7,arxiv,"all:""intelligence explosion""",2407.16903v1,US-China perspectives on extreme AI risks and global governance,Akash Wasil,2024-06-23
+829,7,openalex,intelligence explosion economics,W7203607445,The Dynamics of Intelligence Explosions,Toby Ord,2026
+830,7,openalex,intelligence explosion economics,W4415333031,Preparing for the Intelligence Explosion,William MacAskill,2025
+831,7,openalex,intelligence explosion economics,W7223995075,Efficiency vs Capability in the Intelligence Explosion,Karthik Tadepalli,2026
+832,7,openalex,intelligence explosion economics,W2969615692,Economics of Artificial Intelligence: Implications for the Future of Work,Ekkehard Ernst,2019
+833,7,openalex,intelligence explosion economics,W7214912522,What if automating AI R&D triggers an intelligence explosion?,Alan Chan,2026
+834,7,openalex,intelligence explosion economics,W7214528320,"Comprehensive Anatomical Review of ""Agentic AI and the next intelligence explosion"" With a Note on Centaur Intelligence",Syed Muntasir Mamun,2026
+835,7,openalex,intelligence explosion economics,W7221827468,The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion,Xiaoyu Li,2026
+836,7,openalex,intelligence explosion economics,W4410456520,Artificial intelligence and the problem of siguilarity in economics,Rostislav Kapeliushnikov,2025
+837,7,openalex,intelligence explosion economics,W7250207997,"Is the Singularity Near? Intelligence-Explosion Claims Versus the Empirical Record on AI, Productivity and Work",Jude Topa Obidi,2026
+838,7,openalex,intelligence explosion economics,W4391453417,Artificial Intelligence and the Discovery of New Ideas: Is an Economic Growth Explosion Imminent?,Derick Almeida,2024
+839,7,openalex,intelligence explosion economics,W3214389523,NATURAL LAW AND ARTIFICIAL INTELLIGENCE: TOWARDS A «DIGITAL CAMBRIAN EXPLOSION»,Alexey V. Szhydlowski,2021
+840,7,openalex,intelligence explosion economics,W44952008,"Artificial intelligence, dynamic efficiency and Economics",Vincent Wolters,2011
+841,7,openalex,intelligence explosion economics,W4416247508,Some Economics of Artificial Super Intelligence,Henry A. Thompson,2025
+842,7,openalex,intelligence explosion economics,W7225569237,"Containing the Intelligence Explosion: AI, Cybersecurity , and the Control of SuperIntelligence Systems",Ryan Khoshkehbarian,2026
+843,7,openalex,intelligence explosion economics,W2949765553,"Nicotinamide as Independent Variable for Intelligence, Fertility, and Health: Origin of Human Creative Explosions?",Adrian C. Williams,2019
+844,7,openalex,intelligence explosion economics,W7128524899,The Impact of Artificial Intelligence (AI) on Humanistic Economics,Valeriu Ioan-Franc,2026
+845,7,openalex,intelligence explosion economics,W7214357872,ARTICLE D : Everybody Was Trapped in the Combinatorial Explosion Space. On the Structural Economics of Not Leaving,M. Taalabi,2026
+846,7,openalex,intelligence explosion economics,W7225209180,Reframing superintelligence: comprehensive AI services as general intelligence,KE Drexler,2019
+847,7,openalex,intelligence explosion economics,W4408318119,"Explainable Artificial Intelligence for Business and Economics: Methods, Applications and Challenges",Qi Lyu,2025
+848,7,openalex,intelligence explosion economics,W7250243647,Omnitronics (Recursive Continuous Cybernetics): Cyber AI/AGI/ASI vs. Statistical AI/AGI/ASI: How to Trigger Recursive Self-Improvement and an Intelligence Explosion,Azamat Abdoullaev,2026
+849,7,openalex,intelligence explosion economics,W648152870,"Superintelligence: paths, dangers, strategies",,2015
+850,7,openalex,intelligence explosion economics,W4401421326,"Analysis of the Realistic Impact of the Explosion of Artificial Intelligence Application on Contemporary Social, Economic and Cultural Development",Wei Wang,2024
+851,7,openalex,intelligence explosion economics,W4413828968,The Economics of Attention,George F. Loewenstein,2025
+852,7,crossref,intelligence explosion economics,10.7551/mitpress/15378.003.0012,Superintelligence and the Intelligence Explosion,,2024
+853,7,crossref,intelligence explosion economics,10.1016/0921-8009(93)90021-w,The population explosion,"Keyfitz, Nathan",1993
+854,7,crossref,intelligence explosion economics,10.2307/3145311,"The Information Explosion, Technological Innovativeness and the Competitive Ethic","Havrilesky, Thomas",1972
+855,7,crossref,intelligence explosion economics,10.2753/pet1061-1991131158,"The ""Demographic Explosion,"" Or New Patterns","Sonin, M.",1971
+856,7,crossref,intelligence explosion economics,10.18275/pbe-v025-006,The Concrete Jungle: Panama's Construction Explosion,"Kiselev, Eugene",2007
+857,7,crossref,intelligence explosion economics,10.1163/ejb9789004244627.b03236,"CIA, Soviet Explosion of 23 August 1953, September 8, 1953, Top Secret.",,
+858,7,crossref,intelligence explosion economics,10.3386/w16274,"The Economic History of the ""American Economic Review"": A Century's Explosion of Economics Research","Margo, Robert",2010
+859,7,crossref,intelligence explosion economics,10.2139/ssrn.5506987,Artificial Intelligence and Innovation: Is an Economic Growth Explosion Imminent?,"Almeida, Derick",2025
+860,7,crossref,intelligence explosion economics,10.1108/fs-04-2018-0042,The intelligence explosion revisited,"Jebari, Karim",2019
+861,7,crossref,intelligence explosion economics,10.1016/s2212-5671(14)00546-2,Plazza Acord and the “Explosion” of the Japanese FDI,"Mihut, Marius Ioan",2014
+862,7,crossref,intelligence explosion economics,10.1016/0167-6687(94)90766-8,Coverage of damage to boilers caused by explosion under the German fire insurance.,,1994
+863,7,crossref,intelligence explosion economics,10.1163/ejb9789004244627.b10068,"NPIC, Imagery Analysis Report, The Severomorsk Explosion and the Soviet Resupply Effort, March 1985, Secret Spoke.",,
+864,7,crossref,intelligence explosion economics,10.1163/ejb9789004244627.b03237,"CIA, Implications of Soviet Explosion of 12 August 1953 (JOE IV), September 15, 1953, Top Secret.",,
+865,7,crossref,intelligence explosion economics,10.1111/j.1468-0351.2007.00302.x,The Polish wage inequality explosion<sup>1</sup>,"Newell, Andrew",2007
+866,7,crossref,intelligence explosion economics,10.52342/2587-7666vte_2021_2_45_60,DEMOGRAPHIC EXPLOSION AND ITS EFFECTS IN THE XXI CENTURY,"Nureev, Rustem",2021
+867,7,crossref,intelligence explosion economics,10.7208/chicago/9780226613475.003.0024,Artificial Intelligence and Behavioral Economics,,2019
+868,7,crossref,intelligence explosion economics,10.63313/ebm.9079,Study on Labubu Explosion Phenomenon and Consumption Driving Mechanisms,"Yang, Simin",2025
+869,7,crossref,intelligence explosion economics,10.1163/9789004346185.usao-06_468,"State Department, Fall-Out From a Nuclear Explosion in China, October 5, 1964, Secret, NARA.",,
+870,7,crossref,intelligence explosion economics,10.21236/ad1012788,Personal Electronic Devices and the ISR Data Explosion: The Impact of Cyber Cameras on the Intelligence Community,"Ratanamalaya, Richard S.",2015
+871,7,crossref,intelligence explosion economics,10.1007/978-3-319-09668-1_3,Intelligence Explosion Quest for Humankind,"Zackova, Eva",2015
+872,7,crossref,intelligence explosion economics,10.1016/b978-0-08-034350-1.50004-8,IFAC/IFORS/IFIP/IASC/AFCET CONFERENCE ON ECONOMICS AND ARTIFICIAL INTELLIGENCE,,1987
+873,7,crossref,intelligence explosion economics,10.1007/978-3-030-54215-3_28,Transition of Combustion to Explosion and Decision Support Systems for Explosion Protection,"Volkov, Victor",2021
+874,7,crossref,intelligence explosion economics,10.7208/chicago/9780226613475.003.0016,"Artificial Intelligence, Economics, and Industrial Organization","Varian, Hal",2019
+875,7,crossref,intelligence explosion economics,10.1111/joie.12117,"Cinematic Explosion: New Products, Unpredictabilty and Realized Quality in the Digital Era","Waldfogel, Joel",2016
