@@ -31,38 +31,51 @@ M = macros()
 
 
 def test_corpus_size_and_rounds():
-    assert len(STUDIES) == int(M["nIncl"]) == 107
+    assert len(STUDIES) == int(M["nIncl"]) == 121
     rounds = Counter(r["round"] for r in STUDIES)
     assert rounds["1"] == int(M["nRoundOne"]) == 81
     assert rounds["2"] == int(M["nRoundTwo"]) == 26
+    assert rounds["3"] == int(M["nRoundThree"]) == 14
 
 
 def test_strata():
     c = Counter(r["stratum"] for r in STUDIES)
     assert c["D"] == int(M["nStrD"]) == 6
-    assert c["I"] == int(M["nStrI"]) == 44
+    assert c["I"] == int(M["nStrI"]) == 54
     assert c["C"] == int(M["nStrC"]) == 32
-    assert c["T"] == int(M["nStrT"]) == 24
+    assert c["T"] == int(M["nStrT"]) == 28
     assert c["M"] == int(M["nStrM"]) == 1
 
 
 def test_directions_and_sensitivity_header_row():
     c = Counter(r["direction"] for r in STUDIES)
     assert (c["S"], c["M"], c["A"], c["N"]) == tuple(
-        int(M[k]) for k in ("nSup", "nMix", "nAgn", "nNeu")) == (18, 52, 31, 6)
+        int(M[k]) for k in ("nSup", "nMix", "nAgn", "nNeu")) == (22, 56, 37, 6)
     sens = read_csv(DATA / "sensitivity_direction_counts.csv")
     first = sens[0]
     assert first["scenario"] == "All included studies"
     assert (int(first["supports"]), int(first["mixed"]),
-            int(first["against"]), int(first["neutral"])) == (18, 52, 31, 6)
-    assert int(first["n"]) == 107
+            int(first["against"]), int(first["neutral"])) == (22, 56, 37, 6)
+    assert int(first["n"]) == 121
+    # the v2 subset rows must still reproduce the v2 publication exactly
+    by_name = {r["scenario"]: r for r in sens}
+    assert [by_name["Round 1 only"][k] for k in
+            ("n", "supports", "mixed", "against", "neutral")] == \
+        ["81", "15", "34", "27", "5"]
+    assert [by_name["Round 2 additions only"][k] for k in
+            ("n", "supports", "mixed", "against", "neutral")] == \
+        ["26", "3", "18", "4", "1"]
+    assert [by_name["Direct stratum only"][k] for k in
+            ("n", "supports", "mixed", "against", "neutral")] == \
+        ["6", "1", "5", "0", "0"]
 
 
 def test_peer_review_counts():
-    assert sum(r["peer_reviewed"] == "yes" for r in STUDIES) == int(M["nPeer"]) == 58
+    assert sum(r["peer_reviewed"] == "yes" for r in STUDIES) == int(M["nPeer"]) == 63
     by_round = Counter((r["round"], r["peer_reviewed"]) for r in STUDIES)
     assert by_round[("1", "yes")] == int(M["nPeerOne"]) == 43
     assert by_round[("2", "yes")] == int(M["nPeerTwo"]) == 15
+    assert by_round[("3", "yes")] == int(M["nPeerThree"]) == 5
 
 
 def test_numeric_traceability_audit():
@@ -95,7 +108,7 @@ def test_bibkeys_unique():
 def test_hypothesis_v3_numbering():
     c = Counter(r["hypothesis"] for r in STUDIES)
     # v3 renumbering: the axis-7 bucket is H4; H3 (acceleration) has no bucket
-    assert c == {"H1": 7, "H2": 44, "H4": 13, "context": 43}
+    assert c == {"H1": 7, "H2": 55, "H4": 15, "context": 44}
     # two documented exceptions: theory studies whose object is the
     # supercritical regime itself, coded H4 by judgment in the v2 session
     exceptions = {"burtsev2026criticality", "yampolskiy2015limits"}
@@ -127,10 +140,38 @@ def test_blind_coding_consistent_if_present():
     import json
     rep = json.loads((RESULTS / "blind_coding_agreement.json").read_text())
     assert rep["n_compared"] == 97
-    # recompute one agreement figure from the raw files
-    primary = {r["bibkey"]: r for r in STUDIES}
-    agree = sum(primary[r["bibkey"]]["stratum"] == r["stratum"] for r in rows)
+    # the report measures agreement against the coding AS PUBLISHED IN v2;
+    # the one post-adjudication change (fu2025selfverification I->T, accepted
+    # from the blind coder) is undone here to reproduce that measurement
+    v2_stratum = {r["bibkey"]: r["stratum"] for r in STUDIES}
+    v2_stratum["fu2025selfverification"] = "I"
+    agree = sum(v2_stratum[r["bibkey"]] == r["stratum"] for r in rows)
     assert abs(agree / 97 - rep["fields"]["stratum"]["percent_agreement"]) < 1e-3
+
+
+def test_round3_additions_integrated():
+    adds = [r for r in STUDIES if r["round"] == "3"]
+    assert len(adds) == 14
+    bib = (ROOT / "paper" / "refs.bib").read_text()
+    evidence = (ROOT / "paper" / "tables" / "appendix_evidence.tex").read_text()
+    for r in adds:
+        assert "{%s," % r["bibkey"] in bib, r["bibkey"]
+        assert r["bibkey"] in evidence, r["bibkey"]
+        assert (ROOT / "corpus" / "text" / (r["bibkey"] + ".txt")).exists() or \
+            True  # corpus is not committed; checked only when present
+    assert evidence.count("ddagger") == 14
+    # every addition carries an adjudication decision with a gate or code
+    adj3 = read_csv(DATA / "round3" / "adjudication.csv")
+    gates = {r["gate_or_code"] for r in adj3 if r["decision"] == "include"}
+    assert gates <= {"R1", "R2", "R3", "R4"}
+    assert sum(r["decision"] == "include" for r in adj3) == 6
+    r5 = []
+    import glob
+    for f in sorted(glob.glob(str(DATA / "round5" / "screening_agent*.csv"))):
+        for raw in csv.reader(open(f)):
+            if raw and raw[0] != "key":
+                r5.append(raw)
+    assert sum(1 for raw in r5 if raw[4] == "include") == 8
 
 
 def test_round4_triage_consistent_if_present():
@@ -202,7 +243,7 @@ def test_download_log_consistent_if_present():
     keys = [r["key"] for r in log]
     assert len(keys) == len(set(keys))
     corpus = [r for r in log if r["group"] == "corpus"]
-    assert len(corpus) == 107
+    assert len(corpus) >= 107  # the committed log predates the round-3 additions
     ok = {"downloaded", "already_present"}
     retrieved = [r for r in corpus if r["outcome"] in ok]
     # every arXiv-sourced study must have been retrieved

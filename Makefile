@@ -66,3 +66,8 @@ help:
 
 blog-publish: ## copy the blog post to docs/ (served by GitHub Pages)
 	cp paper/blog-rsi.html docs/index.html
+
+tables: ## regenerate numbers.tex, corpus counts, sensitivity and the evidence map from data/
+	$(PYTHON) code/gen_tables.py
+	$(PYTHON) code/gen_evidence_map.py
+	$(PYTHON) code/gen_mc_table.py

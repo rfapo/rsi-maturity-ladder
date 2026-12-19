@@ -42,22 +42,27 @@ generalized across them.
 
 ## The corpus in numbers
 
-107 studies across seven axes, read at the source (every quoted number carries
-its `read_mode`; 124 of 130 audited values found verbatim in the source PDFs —
-see `data/traceability_numeric.csv`).
+121 studies across seven axes (81 from round 1, 26 from round 2, 14 added in
+round 3 under a published relevance gate), read at the source (every quoted
+number carries its `read_mode`; 124 of 130 + 99 of 103 audited values found
+verbatim in the source texts — `data/traceability_numeric.csv`,
+`results/numeric_audit_extension.csv`).
 
 | Stratum | n | What it informs |
 |---|---:|---|
 | **Direct** | 6 | contrasts between earlier and later improvers |
-| **Indirect** | 44 | products or components of the loop |
+| **Indirect** | 54 | products or components of the loop |
 | **Contextual** | 32 | capabilities and limits of current models |
-| **Theoretical** | 24 | theorems, calibrated models, estimates |
+| **Theoretical** | 28 | theorems, calibrated models, estimates |
 | **Meta-research** | 1 | quality of RSI evaluations |
 
-Directions (descriptive only, never used as evidence weight): 18 support,
-52 mixed, 31 against, 6 neutral — with sensitivity scenarios in
+Directions (descriptive only, never used as evidence weight): 22 support,
+56 mixed, 37 against, 6 neutral — with sensitivity scenarios in
 `data/sensitivity_direction_counts.csv`. Peer review confirmed in a registry
-(OpenAlex/Crossref/proceedings) for 58 of 107.
+(OpenAlex/Crossref/proceedings) for 63 of 121. The round-3 additions and
+every exclusion, each with a predefined code and justification, are in
+`data/round3/adjudication.csv`, `data/round5/` and
+`data/round5/SELECTION_CRITERIA.md`.
 
 **The synthesis the evidence supports today:** product-level self-improvement
 is established; localized improver gains exist but are sensitive to controls;
@@ -122,9 +127,17 @@ established by the corpus examined.
    committed data, the hypothesis rule, the blind-coding consistency and the
    Monte Carlo case-A/case-B properties (`tests/`), run in CI together with a
    from-source build of the manuscript.
-10. **A gap report** ([GAPS.md](GAPS.md)): what each review gap received in
-    this package and what remains — chiefly the human adjudication and the
-    human review that no automation can replace (G2, G16, G17).
+10. **An adjudicated corpus expansion (round 3)**: the screening backlog and
+    the new search yield were decided under an explicit relevance gate
+    (R1–R4) with nine predefined exclusion codes
+    (`data/round5/SELECTION_CRITERIA.md`), adding 14 studies (corpus
+    107 → 121) while excluding everything that would not change a sentence
+    of the paper; the 124 blind-coding disagreements were adjudicated with
+    one change accepted. Adjudication was automated, at the author's
+    explicit instruction, and every decision is a single auditable CSV row.
+11. **A gap report** ([GAPS.md](GAPS.md)): what each review gap received in
+    this package and what remains — chiefly the human review that no
+    automation can replace (G16, the human half of G2, G17).
 
 ## Reproducing
 

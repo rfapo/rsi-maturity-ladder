@@ -1,5 +1,13 @@
 # Human adjudication worksheet
 
+> **Status update (19 Dec 2026):** at the author's explicit instruction, items
+> 2, 3 and 5 were adjudicated by an automated reviewer under the published
+> relevance gate (`data/round5/SELECTION_CRITERIA.md`); the decisions live in
+> `data/round3/adjudication.csv`, `data/coding/adjudication_coder3.csv` and
+> `data/round5/`. The corpus is now 121 studies. Any row can be overturned by
+> editing those files and re-running `make tables test`. Items 1, 4, 6 and 7
+> still need a human.
+
 Everything in this package that waits on a human decision, in the order the
 v2 reviewer prioritized. Each item points at the exact artifact. Nothing
 here was decided by automation: proposals are marked as proposals.

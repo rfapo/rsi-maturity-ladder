@@ -3,7 +3,7 @@
 
 \subsection{Design}
 
-This is a structured review of evidence carried out in two rounds, with an external review between them. It is not a systematic review in the sense of the PRISMA 2020 statement: the first search was not logged, no protocol was registered, and no person screened or extracted independently. We report against PRISMA 2020 \citep{page2021prisma}, its extension for searches \citep{rethlefsen2021prismas} and the guideline for synthesis without meta-analysis \citep{campbell2020swim} wherever an item applies, and state which items are not met (\cref{app:reporting}).
+This is a structured review of evidence carried out in three rounds, with an external review after each of the first two. It is not a systematic review in the sense of the PRISMA 2020 statement: the first search was not logged, no protocol was registered, and no person screened or extracted independently. We report against PRISMA 2020 \citep{page2021prisma}, its extension for searches \citep{rethlefsen2021prismas} and the guideline for synthesis without meta-analysis \citep{campbell2020swim} wherever an item applies, and state which items are not met (\cref{app:reporting}).
 
 \subsection{Question and eligibility}
 
@@ -49,7 +49,12 @@ The first reviewer then assessed all 27 candidates and the 5 works named in the 
 \label{fig:flow}
 \end{figure}
 
-\subsection{Coding}
+\subsection{Round 3 (this version)}
+\label{sec:round3}
+
+The round of this version closed the two retrieval debts of round 1 and added a relevance gate so that the corpus would not grow without bound. First, the 29 records of round 1 that had never been opened were resolved against registries with logged queries, retrieved where an open-access text exists, and screened in full text: 24 were eligible, 1 was already in the corpus, 2 are behind access walls and 3 could not be identified. Second, a fresh search with 13 literal, logged query strings was run against five registries (arXiv API, OpenAlex, Crossref, DBLP, Semantic Scholar), returning 914 unique records, of which 37 were already in the corpus; the remainder were screened at title level and 13 were read in full text.
+
+Because most of what is eligible adds citations without changing any sentence, inclusion in this round required passing a relevance gate, published with the data: a study enters only if it is a direct improver contrast (R1), fills a mechanism, formal-result or measurement gap that no included study covers (R2), contradicts or materially qualifies a conclusion of this manuscript (R3), or is the foundational statement of a concept the manuscript uses (R4, at most two). Everything else is excluded under one of nine predefined codes (duplicate, family-redundant, not primary, off-axis, inaccessible, identity unresolved, domain instance, superseded, metadata suspect), each decision carrying a one-line justification. Fourteen studies entered: six from the round-1 backlog and eight from the new search. The screening, the gate decisions and the extraction forms were produced by automated readers, and the final adjudication was made by an automated reviewer at the author's explicit instruction; no person screened, read or adjudicated, and the full decision files, including every exclusion, are in the replication package.
 
 The strength grade of the first version (A, B, C) combined three things that vary independently: whether a study was peer reviewed, what kind of evidence it offers, and how sound its design is. A reviewed paper can have narrow external validity, a preprint can report a careful experiment, and a correct theorem can have little bearing on real systems. The grade is retired, and each study now carries the separate fields of \cref{tab:coding}; the old grades remain in the data file as a record.
 
@@ -98,11 +103,15 @@ published coding: evidence type 94.8\% (Cohen's $\kappa=0.85$), hypothesis
 76.3\% ($\kappa=0.64$), axis 70.1\% ($\kappa=0.64$), stratum 69.1\%
 ($\kappa=0.56$), direction 61.9\% ($\kappa=0.45$). The moderate agreement on
 stratum and direction quantifies how sensitive these codes are to the
-reader, supports the external review's insistence on human adjudication, and
-is the reason the published codes are kept unchanged in this version: every
-disagreement is listed, study by study, in
-\texttt{results/blind\_coding\_agreement.json} for a human adjudicator, and
-the blind codes themselves are in \texttt{data/coding/blind\_coding.csv}.
+reader. The disagreements were then adjudicated --- by an automated reviewer,
+at the author's explicit instruction --- against the operational definitions:
+one was accepted (a theorems paper misfiled as indirect,
+\citealp{fu2025selfverification}, now stratum T) and the rest keep the
+published code, with a one-line rationale per decision in
+\texttt{data/coding/adjudication\_coder3.csv}. The agreement figures above
+are measured against the coding as published in version 2, before that
+adjudication; the blind codes themselves are in
+\texttt{data/coding/blind\_coding.csv}.
 
 \subsection{Audit of publication status}
 
@@ -118,4 +127,4 @@ The studies measure different outcomes on different scales, so no meta-analysis 
 
 \subsection{What was not done}
 
-No person screened, extracted or coded independently, and no agreement between human reviewers was measured. Subscription databases (Scopus, Web of Science, IEEE Xplore, ACM Digital Library) were not searched, and proceedings were reached only through web search and OpenAlex. No protocol was registered. Certainty of evidence was not graded formally. \Cref{sec:limits} states what these omissions imply.
+No person screened, extracted, coded or adjudicated independently, and no agreement between human reviewers was measured. Subscription databases (Scopus, Web of Science, IEEE Xplore, ACM Digital Library) were not searched, and proceedings were reached only through web search, the registries of \cref{sec:round3} and OpenAlex. No protocol was registered before round 1; the relevance gate of round 3 was written before its screening. Certainty of evidence was not graded formally. \Cref{sec:limits} states what these omissions imply.
