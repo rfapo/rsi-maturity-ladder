@@ -1,0 +1,877 @@
+n,id,title,decision,reason,batch
+1,2603.06333v1,SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement,candidate_fulltext,axis 1/4: announces safeguarded-alignment framework for RSI; plausibly primary,1
+2,2611.10787v1,Trustworthy Recursive Self-Improvement with Statistical Guarantees,candidate_fulltext,axis 1/6: announces RSI method with statistical guarantees (system/theorem),2
+3,2611.40290v1,RECAST: Training-Based Recursive Self-Improvement in VideoLLM,candidate_fulltext,implemented RSI training system (axis 1),3
+4,1312.6764v1,Bounded Recursive Self-Improvement,candidate_fulltext,axis 1: title announces primary treatment of bounded recursive self-improvement,4
+5,2610.20431v3,SwarmRSI: Recursive Self-Improvement through Evolving Scientific Agent Swarm,candidate_fulltext,implemented RSI system (evolving scientific agent swarm); axis 1,5
+6,2611.40749v1,Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models,candidate_fulltext,axis 1: implemented RSI system for real-to-sim code world models,1
+7,2611.10261v1,Is Recursive Self-Improvement Safe?,candidate_fulltext,axis 6/4: plausibly formal/conceptual analysis of RSI safety (cf. corpus gumbau2026unverifiability),2
+8,1805.06610v1,A Formulation of Recursive Self-Improvement and Its Possible Efficiency,candidate_fulltext,formal formulation and efficiency analysis of RSI (axes 1/6),3
+9,2611.39595v2,Grounded Recursive Self-Improvement of Robot Agents,candidate_fulltext,axis 1: implemented RSI loop for robot agents,4
+10,2609.33398v1,COEVO: Co-Evolving Context and Parameters for Recursive Self-Improvement,candidate_fulltext,implemented RSI method co-evolving context and parameters; axes 1/3,5
+11,2609.24972v3,RRSI: Regularized Recursive Self-Improvement of Agent Harnesses,candidate_fulltext,axis 1: regularized RSI of agent harnesses; implemented system,1
+12,2611.11558v1,InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure,candidate_fulltext,axis 1: implemented RSI system for training infrastructure,2
+13,2611.30965v1,Beyond Self-Consistency: Recursive Self-Improvement at Test Time,candidate_fulltext,implemented test-time RSI method (axis 1),3
+14,2610.33624v1,RSI Arena: Towards Recursive Self-Improvement with Human Feedback,candidate_fulltext,axis 1: system/benchmark for RSI with human feedback,4
+15,2609.36235v2,MERID: Multimodal Exploration via Recursive Self-Improvement Agents for Major Depression Analysis,candidate_fulltext,"RSI agents applied to depression analysis; plausible implemented loop (axis 1), domain-specific",5
+16,2607.25886v1,RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement,candidate_fulltext,axis 2/3: benchmark for data-centric RSI research,1
+17,2612.22689v1,Evaluating Recursive Self-Improvement for Agent Token Efficiency,candidate_fulltext,axis 1: evaluation/measurement of RSI for agent token efficiency,2
+18,2611.37168v1,"What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",unclear,roadmap phrasing suggests survey/position; may contain conceptual analysis (axis 1); title cannot decide,3
+19,2609.27389v1,EvoAudio: Recursive Self-Improvement for Audio Understanding,candidate_fulltext,axis 1: implemented RSI loop (audio domain),4
+20,2609.24838v1,MedRSI: Recursive Self-Improvement for Medical Agents via Clinically Aligned Self-Evolution,candidate_fulltext,"RSI loop for medical agents via self-evolution; axis 1, domain-specific",5
+21,2611.07469v1,Recursive Self-Improvement for Long-Horizon Role-Playing Dialogue,candidate_fulltext,axis 1: RSI method applied to long-horizon dialogue; plausibly primary,1
+22,2611.18856v2,Self-Improvement Memory Enables Continual Recursive Self-Improvement,candidate_fulltext,axis 1: implemented mechanism (memory) for continual RSI,2
+23,2607.15314v3,Cura 1T: Healthcare Foundation Model via Recursive Self-Improvement,candidate_fulltext,implemented foundation model trained via RSI (axes 1/3),3
+24,W1719901447,Bounded Recursive Self-Improvement,candidate_fulltext,axis 1: same work as n=4 (arXiv 1312.6764); not in corpus,4
+25,W4412889810,Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement,already_in_corpus,yin2025godelagent (published version of arXiv:2410.04444),5
+26,W7214002283,RRSI: Regularized Recursive Self-Improvement of Agent Harnesses,candidate_fulltext,"same work as batch row n=11 (RRSI, arXiv 2609.24972) via OpenAlex; not in corpus; dedupe at full text",1
+27,W7214244233,Bayesian Recursive Self-Improvement,candidate_fulltext,axis 1/6: plausibly a formal/model treatment of RSI,2
+28,W7225725685,Is Recursive Self-Improvement Safe?,unclear,could be conceptual analysis of RSI safety limits (axes 1/6) or opinion column; title cannot decide,3
+29,W7251940530,Recursive Self-Improvement,unclear,bare two-word title; encyclopedia entry / editorial / study undecidable,4
+30,W7213353131,Dream-RSI: Recursive Self-Improvement through Evolving Worlds,candidate_fulltext,implemented RSI system via evolving world models; axis 1,5
+31,W7223243871,Toward Recursive Self-Improvement in Physical AI,unclear,'Toward ... Physical AI' may be position/roadmap without results; title cannot decide,1
+32,W7225727441,Trustworthy Recursive Self-Improvement with Statistical Guarantees,candidate_fulltext,"duplicate of batch row n=2 (arXiv 2611.10787), same work via OpenAlex; see that row",2
+33,W7215072796,Recursive Self-Improvement in AI: A Survey,irrelevant,not_primary (survey),3
+34,W7171709064,RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement,candidate_fulltext,axes 1-3: benchmark for data-centric RSI research,4
+35,W7167835225,Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops,unclear,could be survey/overview rather than primary study; title alone cannot decide,5
+36,W7212220037,The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement,unclear,essayistic title; could be conceptual analysis or essay without data,1
+37,W7221061354,RSIGym: A Flexible Environment for Recursive Self-Improvement,candidate_fulltext,axis 1: implemented environment/benchmark for RSI,2
+38,W7241938999,Grounded Recursive Self-Improvement of Robot Agents,candidate_fulltext,implemented RSI system for robot agents (axis 1),3
+39,W7222291732,AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents,candidate_fulltext,axis 1: RSI system for embodied agents,4
+40,W7214163907,EvoAudio: Recursive Self-Improvement for Audio Understanding,candidate_fulltext,RSI applied to audio understanding; plausible implemented loop (axes 1/3),5
+41,W7215081725,EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation,candidate_fulltext,axis 1: implemented RSI system for data-efficient robot adaptation,1
+42,W7221072444,Recursive Self-Improvement through Multi-Agent Self-Supervision,candidate_fulltext,axis 1: implemented multi-agent RSI method,2
+43,W7244367377,Recursive Self-Improvement Governance: A Scoping Review,irrelevant,not_primary (scoping review),3
+44,W7213271835,RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments,candidate_fulltext,axis 1: RSI agent system,4
+45,W7215082441,CollabFlow: Recursive Self-Improvement of Agent Collaboration,candidate_fulltext,RSI of agent collaboration; plausible implemented system (axis 1),5
+46,W7213419297,ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents,candidate_fulltext,axis 1/2: RSI system for interactive scientific agents,1
+47,10.7249/pea5068-1,Recursive Self-Improvement and Automated AI Research and Development,unclear,RAND Perspective (10.7249/PE-A): on-topic but likely policy overview; primary vs secondary undecidable from title,2
+48,10.21203/rs.3.rs-12143198/v1,Minimum-Entropy Recursive Self-Improvement,candidate_fulltext,announces an RSI method/formal model (axis 1),3
+49,10.2139/ssrn.6091646,"Authority Transfer in Recursive and Networked AI Systems Closed-Loop Self-Improvement (CLSI), Recursive Leverage (RLF), and Synchronized Recursive Leverage (SRL)",unclear,SSRN acronym-coining framework title; primary study vs essay undecidable,4
+50,10.2139/ssrn.6082447,On Closed-Loop Self-Improvement Interval (CLSI) and Recursive Leverage Factor (RLF) A Conceptual Framework for Recursive Intelligence Systems,unclear,announces a conceptual framework (CLSI/RLF); cannot tell if formal/calibrated model or essay,5
+51,10.20944/preprints202611.1879.v1,From Recursive Self-Improvement to Human-AI Reciprocal Improvement,unclear,reads as perspective piece on human-AI reciprocal improvement; title cannot decide,1
+52,10.2139/ssrn.5841962,Human Superintelligence: How you can develop it using recursive self-improvement,irrelevant,"different_sense: human self-development, not AI systems",2
+53,10.2139/ssrn.7778699,"MarketMind: Evolution, Recursive Self-Improvement (RSI) and the Search for a Learning Trader",candidate_fulltext,named system applying RSI to trading; plausibly implemented (axis 1),3
+54,10.2139/ssrn.7016259,"The Threshold Trap: Recursive Self-Improvement, the Economics of Self-Production, and the Case for Predictive Harm Assessment",unclear,possibly axis 7 economic analysis; could be policy essay; undecidable from title,4
+55,10.64898/2026.10.20.760442,ScienceRSI: Recursive Scientific Self-Improvement,candidate_fulltext,named system for recursive scientific self-improvement; axis 1,5
+56,10.31234/osf.io/qkp75_v1,Creativity Geometry: Recursive Creative Self-Improvement Through System-3 Metacognitive Scaffolding,irrelevant,different_sense: psychology preprint (PsyArXiv) on human creativity/metacognition,1
+57,10.64628/ab.4a5vufpfg,Is recursive self‑improvement the dawning of AI superintelligence?,unclear,on-topic question title; likely magazine/editorial piece but genre undecidable from title,2
+58,10.2139/ssrn.7813780,Training AI to Exercise Judgment on Hard Problems A Court for Recursive Self-Improvement,unclear,could be proposal without results or conceptual verification mechanism (axis 4); title cannot decide,3
+59,10.21428/36973002.e0ba5ff3,Recursive self-improvement in artificial intelligence: to what end and under whose control?,unclear,governance-question framing suggests essay but conceptual analysis not excluded by title,4
+60,10.2139/ssrn.7154818,Bayes on a Budget Recursive Self-Improvement and Generative Bayesian Computation,unclear,Bayesian computation framing; sense of 'recursive self-improvement' uncertain from title,5
+61,10.66977/xsci.2611.000r,HarnessMM: Recursive Self-Improvement for Harness Token Efficiency,candidate_fulltext,axis 1: RSI system targeting harness token efficiency,1
+62,10.2139/ssrn.7813419,Financial Guardrails as a Complement to Pacing: Arbitrage Feedback in Models of Recursive Self-Improvement,candidate_fulltext,"axis 7: economic model of RSI (arbitrage feedback, pacing)",2
+63,10.2139/ssrn.7140000,Modelling the Economics of Recursive Self-improvement A First-principles Analysis of Anthropic's Reported Metrics,candidate_fulltext,calibrated economic model of RSI from reported lab metrics (axis 7),3
+64,10.35542/osf.io/c9nj3_v1,"The Endogenous Machine: Recursive Self-Improvement, Velocity Compression, and Compounding Policy Lag in BC Secondary Schools",irrelevant,off_domain: education policy in BC secondary schools,4
+65,10.20944/preprints202610.2228.v1,ScienceRSI: Recursive Scientific Self-Improvement,candidate_fulltext,"same work as row n=55 (same title/author, second preprint DOI); screen once",5
+66,10.36227/techrxiv.176972273.31835965/v1,Intelligence Flywheel: A Conjecture on Recursive Self-Improvement and the Dynamics of AI Progress,unclear,'a conjecture' on RSI dynamics; may lack data/formal argument; title cannot decide,1
+67,10.3390/e28090951,Self-Referential Introspection in Large Language Models: The Critical Threshold for Recursive Self-Improvement,candidate_fulltext,axis 1/5: announces threshold analysis of LLM introspection for RSI,2
+68,10.20944/preprints202610.2080.v1,Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges,irrelevant,not_primary (survey),3
+69,10.66977/xsci.2611.000p,HarnessMinusMinus-V: Recursive Self-Improvement for Visual Agent Harness Token Efficiency,candidate_fulltext,axis 1: implemented harness self-improvement system,4
+70,10.24108/preprints-3115307,The Gödel Dyad: Asymmetric Resonance as a Relational Framework for Recursive Self-Improvement in Cognitive Architectures,unclear,'asymmetric resonance' relational framework; likely conceptual essay but title cannot decide,5
+71,2607.13104v2,Self-Improvements in Modern Agentic Systems: A Survey,irrelevant,not_primary: survey,1
+72,2611.39809v2,Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds,candidate_fulltext,axis 1: implemented self-improving embodied agent system,2
+73,2611.41879v1,Vision in the Era of Agents: Toward Recursive Self-Improvement,unclear,'Toward' phrasing suggests position/survey in vision; could be a system paper; title cannot decide,3
+74,2610.11464v1,Who Verifies the Verifier? Co-Evolving Inspectable Graders with Self-Improving Agents,candidate_fulltext,axes 1/4: co-evolving graders with self-improving agents (verification in the loop),4
+75,2609.00069v1,Auditing Harness Tampering in Self-Improving Agents,candidate_fulltext,audit of harness tampering in self-improving agents; axes 1/4,5
+76,2606.04455v1,The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?,candidate_fulltext,axis 2: benchmark of agents' capability for autonomous agent development,1
+77,2611.23067v1,Values Shape What Self-Improving Coding Agents Build,candidate_fulltext,axis 1/4: empirical study of self-improving coding agents,2
+78,2602.02051v1,SIDiffAgent: Self-Improving Diffusion Agent,candidate_fulltext,implemented self-improving agent (axis 1),3
+79,2611.39123v1,Recursively Self-Improving LLM Agents with Causality-Driven Exploration,candidate_fulltext,axis 1: recursively self-improving LLM agent system,4
+80,2506.05109v1,Truly Self-Improving Agents Require Intrinsic Metacognitive Learning,candidate_fulltext,conceptual analysis of what self-improving agents require; axis 1,5
+81,2608.23552v1,Prime Agent: A Self-Improving RLM Harness,candidate_fulltext,axis 1: self-improving agent harness system,1
+82,2608.18066v2,"On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",candidate_fulltext,axis 1: measurement of variance/fragility in self-improving agents,2
+83,2609.32091v1,Memory as Middleware for Self-Improving AI Agents,candidate_fulltext,systems work enabling self-improving agents (axis 1),3
+84,2611.22299v1,Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses,unclear,unifying-framework title; survey vs primary system undecidable,4
+85,2608.00017v1,Memory Reward Inflation in Self-Improving LLM Agents,candidate_fulltext,reward inflation phenomenon in self-improving LLM agents; axis 4,5
+86,2607.10526v5,"Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents",candidate_fulltext,axis 1/4: benchmark of persistent sycophancy in self-improving agents,1
+87,2610.35579v1,Infinity Machine: a self-improving AI agent for research,candidate_fulltext,axis 1/2: implemented self-improving research agent,2
+88,2502.04780v1,SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning,candidate_fulltext,implemented self-improving multi-agent system (axes 1/3),3
+89,2612.12448v1,Kinex: One Self-Improving Agent for Every Robot,candidate_fulltext,axis 1: self-improving robot agent system,4
+90,2612.09394v2,Self-Improving Agentic Data Generation,candidate_fulltext,self-improving agentic data generation; axis 3,5
+91,2609.38288v1,AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks,candidate_fulltext,axis 1: self-improving agents on long-horizon reflective tasks,1
+92,2606.26294v3,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators,candidate_fulltext,axis 1/4: implemented system co-evolving agents and their evaluators (Godel-machine line),2
+93,2610.18484v2,ReTerm: Recovery Training for Self-Improving Terminal Agents,candidate_fulltext,implemented training loop for self-improving terminal agents (axes 1/3),3
+94,W7166807240,Reinforcement Learning for Self-Improving Agent with Skill Library,candidate_fulltext,axis 1: RL self-improving agent with skill library,4
+95,W4412505633,Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,already_in_corpus,zhang2025dgm (OpenAlex record of the same work),5
+96,W7206193997,Auditing Harness Tampering in Self-Improving Agents,candidate_fulltext,axis 4: audits harness tampering in self-improving agents,1
+97,W4414971540,On The Statistical Limits of Self-Improving Agents,candidate_fulltext,axis 6: formal/statistical limits of self-improving agents (theorem),2
+98,W4416137596,Truly Self-Improving Agents Require Intrinsic Metacognitive Learning,candidate_fulltext,conceptual analysis of limits of current self-improving agents (axes 1/5),3
+99,W7236546623,Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents,already_in_corpus,same work as zhang2025dgm (Darwin Godel Machine; arXiv:2505.22954),4
+100,W7160755553,Structural Control of Self-Improving Agents,unclear,'structural control' of self-improving agents; study type not inferable from title,5
+101,W7171550432,Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents,candidate_fulltext,axis 4: measures unreliability of self-authored verification in self-improving agents,1
+102,W7203757690,"On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",candidate_fulltext,"duplicate of batch row n=82 (arXiv 2608.18066), same work via OpenAlex; see that row",2
+103,W7172518711,"The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions",irrelevant,not_primary (survey/roadmap phrasing: foundation-framework-future-directions),3
+104,W7239411384,Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation,candidate_fulltext,axis 1: self-improving real2sim2real robot loop,4
+105,W4416037182,Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance,candidate_fulltext,test-time learning self-improving agents with human-in-the-loop guidance; axis 1,5
+106,W7155410238,Self-Improving Agentic Systems,unclear,"generic title; could be survey, thesis, or system; title cannot decide",1
+107,W7214890487,SelfSearch: Reward-Free Search for Self-Improving Agents,candidate_fulltext,axis 1/4: implemented reward-free search method for self-improving agents,2
+108,W7248798109,Self-Improving Agentic Data Generation,candidate_fulltext,self-improving data-generation loop (axis 3),3
+109,W7237066429,A Causal Safety Lifecycle for Self-Improving Agents,unclear,safety-lifecycle framework; proposal without results vs primary study undecidable,4
+110,W4413005071,Self-Improving Agentic AI Through Bayesian Meta-Learning,candidate_fulltext,self-improving agents via Bayesian meta-learning; axis 1,5
+111,W7252140771,Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot,candidate_fulltext,axis 1: self-improving agentic harness for humanoid robot,1
+112,W7225984437,RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving,candidate_fulltext,axis 1: benchmark for self-improving agents (PDE solving),2
+113,W7248879812,Kinex: One Self-Improving Agent for Every Robot,candidate_fulltext,implemented self-improving robot agent (axis 1),3
+114,W7168408226,Reinforcement Learning for Self-Improving Agent with Skill Library,candidate_fulltext,axis 1: same work as n=94 (duplicate OpenAlex record); not in corpus,4
+115,W7166707006,Experience Graphs: The Data Foundation for Self-Improving Agents,unclear,'data foundation' suggests infrastructure/position paper; results not inferable from title,5
+116,10.17706//jsw.10.8.1037-1044,A Stepwise Self-adaptive Model for Improving Cloud Efficiency Based on Multi-Agent Features,irrelevant,"different_sense: cloud resource efficiency via multi-agent features, not RSI",1
+117,10.1021/acsaelm.4c01305.s001,Improving the Density and Electrical Properties of Self-Reducing Reactive Silver Inks by Suppressing Complexing Agent Evaporation,irrelevant,off_domain: materials science (silver inks); supplementary file,2
+118,10.2139/ssrn.7707158,Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses,unclear,unifying framework could be conceptual survey or implemented system (axis 1); title cannot decide,3
+119,10.1109/iat.2004.1342950,Self improving coordination in multi agent filtering framework,irrelevant,different_sense: 2004 adaptive multi-agent coordination for information filtering; not RSI,4
+120,10.2139/ssrn.6140555,STRIVE: Self-Improving Agent Training via Evolutionary Trajectory Flywheel,candidate_fulltext,STRIVE: evolutionary trajectory flywheel for agent self-improvement; axes 1/3,5
+121,10.2139/ssrn.7334978,Adversarial Self-Play as a Training Paradigm for Improving Agent Debugging and Failure Detection Capabilities,candidate_fulltext,axis 1/4: adversarial self-play training for agent debugging/failure detection,1
+122,10.1145/3786335.3813199,Pathfinder: Self-Improving Agent Trace Analysis via Adversarial Self-Play and Code Execution,candidate_fulltext,axis 1: implemented self-improving agent via adversarial self-play and code execution,2
+123,10.4324/9780203018637-21,"Change, social justice, and re-liability: reflections of a secret (change) agent",irrelevant,different_sense (social-science 'change agent'; not AI),3
+124,10.64643/ijirtv12i11-197515-459,Understanding the Self-Improving Machine Agent Learning Process in Gaming AI,unclear,gaming-AI self-improving learning; primary study vs overview undecidable,4
+125,10.52202/085713-4148,SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning,candidate_fulltext,SiriuS: self-improving multi-agent systems via bootstrapped reasoning; axes 1/3,5
+126,10.1109/icac.2016.40,Towards Dynamic Epistemic Learning of Actions for Self-Improving Agents and Multi-agent Systems,unclear,'Towards' epistemic learning for self-improving agents (2016); primacy/axis fit unclear from title,1
+127,10.2139/ssrn.6906675,Self-Improving Alpha Mining for Quantitative Trading via Multi-Agent Large Language Models with Knowledge Base Accumulation,unclear,applied finance self-improving multi-agent LLM system; axis-1 relevance undecidable from title,2
+128,10.32657/10356/175775,Teachable agent for improving Ikigai,irrelevant,different_sense (educational agent for human wellbeing),3
+129,10.18653/v1/2026.findings-acl.98,Towards Self-Improving Error Diagnosis in Multi-Agent Systems,candidate_fulltext,axes 1/4: self-improving error diagnosis in multi-agent systems (ACL Findings),4
+130,10.2139/ssrn.6690499,Deploying Self-Improving AI Agents on Apple Silicon with OpenClaw and NVIDIA Nemotron A Practitioner's Guide to Automated Agent Replication A Production Deployment Case Study,irrelevant,not_primary - practitioner's guide / deployment write-up,5
+131,10.1016/j.eswa.2026.132010,Self-improving multi-agent framework for zero-shot multimodal information extraction,candidate_fulltext,"axis 1: self-improving multi-agent framework, presumably with experiments (information extraction)",1
+132,10.1109/ica67499.2025.00025,A Self-Improving Multi-Agent Framework for Dynamic Portfolio Management,unclear,applied finance self-improving multi-agent framework; axis-1 relevance undecidable from title,2
+133,10.22214/ijraset.2026.84109,Self-Improving Agent for LLM Prompt Optimization and Benchmarking,candidate_fulltext,implemented self-improving prompt-optimization agent (axis 1),3
+134,10.1109/itsc.2019.8916903,Advanced Self-Improving Ramp Metering Algorithm based on Multi-Agent Deep Reinforcement Learning,irrelevant,different_sense: self-improving here means RL traffic ramp metering,4
+135,10.1101/2025.09.11.675747,Automating RNA-Ligand Interaction Modeling via a Self-Improving LLM Agent,candidate_fulltext,"self-improving LLM agent for RNA-ligand modeling; axis 1, domain-specific",5
+136,10.2118/217860-ms,Experimental Study of Self-Degrading Diverting Agent Particles Used for Improving Hydraulic Fracture Placement,irrelevant,different_sense: oilfield diverting agent particles (hydraulic fracturing),1
+137,10.1038/s41598-025-12924-5,Assessing carbon–neutral supercapacitors in renewable energy systems with self-improving agent-based molecular fuzzy intelligent algorithms,irrelevant,off_domain: energy/supercapacitors; 'self-improving' incidental,2
+138,10.1007/978-3-0348-6553-1_2,A design for self-improving teaching systems,unclear,1979 self-improving teaching system; mechanism matches axis 1 but 'a design for' may lack results; human check,3
+139,10.1007/978-3-0348-6553-1_4,An implementation of a self-improving teaching program,candidate_fulltext,axis 1: historical implemented self-improving system (1979),4
+140,10.1007/s10458-014-9274-0,Risk management for self-adapting self-organizing emergent multi-agent systems performing dynamic task fulfillment,irrelevant,"different_sense - 2015 self-adapting/self-organizing MAS risk management, not recursive self-improvement",5
+141,2605.17373v2,FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics,candidate_fulltext,axis 2: controlled study of AI research agent strategies,1
+142,2610.38691v2,Beyond fabrication: Misattributed numbers in papers written by AI research agents,candidate_fulltext,axis 2/4: measurement of errors in papers written by AI research agents,2
+143,2511.15593v2,What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,candidate_fulltext,empirical study of what makes AI research agents effective (axis 2),3
+144,2612.09905v4,ResearchWorld: Evaluating and Improving AI Research Agents,candidate_fulltext,axis 2: evaluation environment for AI research agents,4
+145,2611.31027v1,ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents,candidate_fulltext,measures GPU waste of AI research agents; axis 2,5
+146,2604.05018v2,PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing,candidate_fulltext,axis 2: multi-agent system automating AI research paper writing,1
+147,2606.00644v3,ForeSci: Evaluating LLM Agents for Forward-Looking AI Research Judgment,candidate_fulltext,axis 2: benchmark of LLM agents for AI research judgment,2
+148,2608.13940v2,AI Research Preference Models,candidate_fulltext,preference/reward models for AI research work (axes 2/4),3
+149,2506.00794v1,Predicting Empirical AI Research Outcomes with Language Models,candidate_fulltext,axis 2: measuring LM ability to predict AI research outcomes,4
+150,2602.06855v3,AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents,candidate_fulltext,benchmark suite for frontier AI research agents; axis 2,5
+151,2505.24785v2,EXP-Bench: Can AI Conduct AI Research Experiments?,candidate_fulltext,axis 2: benchmark on whether AI can conduct AI research experiments,1
+152,2505.18705v1,AI-Researcher: Autonomous Scientific Innovation,candidate_fulltext,axis 2: implemented autonomous research system (distinct from corpus AI Scientist),2
+153,2507.16280v1,ResearcherBench: Evaluating Deep AI Research Systems on the Frontiers of Scientific Inquiry,candidate_fulltext,benchmark measuring AI research systems on scientific inquiry (axis 2),3
+154,2510.10909v5,PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature,unclear,literature-reasoning benchmark; fit to axis 2 (AI R&D capability) undecidable from title,4
+155,2610.00074v1,K-Dense BYOK: An Open-Source AI Research Assistant That Runs Locally and Keeps a Hash-Chained Lab Notebook,unclear,open-source research assistant tool; unclear if it measures AI R&D capability,5
+156,2410.22553v1,ML Research Benchmark,candidate_fulltext,axis 2: ML research benchmark for agents,1
+157,2507.08038v4,AblationBench: Evaluating Automated Planning of Ablations in Empirical AI Research,candidate_fulltext,axis 2: benchmark of automated ablation planning in empirical AI research,2
+158,2611.24887v1,"Ground, Iterate, Trace: Decomposing AI Research Ideation",candidate_fulltext,empirical decomposition of AI research ideation (axis 2),3
+159,2603.24402v2,AI-Supervisor: Autonomous AI Research Supervision via a Persistent Research World Model,candidate_fulltext,axis 2: autonomous AI research supervision system,4
+160,2609.11975v1,AI-Research Agents in the Wild. From GitHub and arXiv to Regularities and Gaps,unclear,empirical landscape mapping vs survey; title alone cannot decide,5
+161,W7146976005,MedResearchBench: A Multi-Domain Benchmark for Evaluating AI Research Agents on Clinical Medical Research,unclear,research-agent benchmark but clinical-medicine domain; axis-2 fit needs full text,1
+162,W4412877164,Evaluation and Benchmarking of LLM Agents: A Survey,irrelevant,not_primary: survey,2
+163,W4408167800,"Generative AI and LLMs for Critical Infrastructure Protection: Evaluation Benchmarks, Agentic AI, Challenges, and Opportunities",irrelevant,not_primary (survey; also off-domain critical-infrastructure application),3
+164,W4415257516,Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation,unclear,agent evaluation infrastructure; direct axis fit undecidable from title,4
+165,W4400337927,AI Agents That Matter,candidate_fulltext,empirical critique of agent benchmark evaluation practices; axes 2/4,5
+166,W4414918422,Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks,candidate_fulltext,axis 2: AI agent for Triton GPU kernel engineering with benchmarks,1
+167,W4414587939,MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research,candidate_fulltext,axis 2: benchmark of AI agents on open-ended ML research,2
+168,W4417114727,Deep Research Bench: Evaluating AI Web Research Agents,unclear,primary benchmark but of web research agents rather than AI R&D; axis-2 fit uncertain,3
+169,W4417160709,Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks,irrelevant,off_domain: financial research tasks; not AI R&D,4
+170,W4389983566,Benchmarks for Physical Reasoning AI,irrelevant,"off_domain - physical reasoning benchmark survey, no RSI/AI-R&D axis",5
+171,W7138839765,"Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges",irrelevant,not_primary: survey of agentic AI security,1
+172,W4404088402,SPA-Bench: A Comprehensive Benchmark for SmartPhone Agent Evaluation,irrelevant,"off_domain: smartphone agent benchmark, not AI R&D",2
+173,W7164577541,Benchmarking AI Agents for Addressing Scientific Challenges Across Scales,candidate_fulltext,benchmark of AI agents on scientific research tasks (axis 2),3
+174,W4403707291,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,candidate_fulltext,axis 2: computational reproducibility agent benchmark,4
+175,W2920151874,EvalAI: Towards Better Evaluation Systems for AI Agents,irrelevant,off_domain - 2019 evaluation platform infrastructure,5
+176,W4391899415,AI Hospital: Benchmarking Large Language Models in a Multi-agent Medical Interaction Simulator,irrelevant,"different_sense: medical interaction simulator benchmark, not AI R&D",1
+177,W7168082644,A BENCHMARK FRAMEWORK FOR EVALUATING AUTONOMOUS AI AGENTS IN ACCOUNTING,irrelevant,off_domain: accounting agents,2
+178,W7236543545,AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents,irrelevant,off_domain (agent harmfulness/misuse benchmark; matches no axis),3
+179,W7202253502,Comparative benchmarking of AI research agents for omics data interpretation,irrelevant,off_domain: omics research agents; not AI R&D,4
+180,W7158365662,AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery,candidate_fulltext,benchmark of AI agents on scientific literature discovery; axis 2 (adjacent),5
+181,W7221987330,Into the Unknown: Benchmarking AI agents on open scientific research problems,candidate_fulltext,axis 2: benchmark of agents on open scientific research problems,1
+182,W7156104865,AgentClinic: a multimodal benchmark for tool-using clinical AI agents,irrelevant,off_domain: clinical AI agents,2
+183,W7115592956,AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets,irrelevant,off_domain (financial trading agent benchmark),3
+184,10.1145/3793653.3793762,Saving SWE-Bench: A Benchmark Mutation Approach for Realistic Agent Evaluation,candidate_fulltext,axes 2/4: benchmark mutation for realistic coding-agent evaluation (evaluation validity),4
+185,10.21203/rs.3.rs-11133816/v1,A live agent benchmark of independent action authorization for healthcare AI agents,irrelevant,off_domain - healthcare agent authorization benchmark,5
+186,10.2139/ssrn.7622058,Agent-Gov-Bench: A Benchmark for Governance Continuity in Autonomous AI Agents under Runtime Failures,irrelevant,different_sense: governance continuity under runtime failures; no axis,1
+187,10.2139/ssrn.7623298,Agent-Gov-Bench: A Benchmark for Governance Continuity in Autonomous AI Agents under Runtime Failures,irrelevant,"off_domain: agent governance under runtime failures, outside the seven axes",2
+188,10.3389/frobt.2026.1877762,OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark,irrelevant,off_domain (mars-rover decision-support benchmark),3
+189,10.21203/rs.3.rs-9801639/v1,From Organizational Knowledge to AI Agent Memory: Empirical Validation of the SECI Model on the LongMemEval Benchmark,irrelevant,off_domain: organizational knowledge / agent memory,4
+190,10.20944/preprints202611.1778.v1,"SignSense-Agent: A Condition-Aware AI Agent and a Reproducible Robustness Benchmark for Traffic-Sign OCR Under Adverse Weather, Glare and Adversarial Stickers",irrelevant,off_domain - traffic-sign OCR robustness,5
+191,10.38124/ijisrt/26jul1377,Research &amp; System Architecture of Cognitive AI Agent Benchmark for Doctoral Thesis,unclear,garbled title ('benchmark for doctoral thesis'); cannot decide,1
+192,10.5220/0014252500004084,AIGVE-Tool: AI-Generated Video Evaluation Toolkit with Multifaceted Benchmark,irrelevant,off_domain: AI-generated video evaluation,2
+193,10.3389/frobt.2026.1758391,Human–AI co-research on design and evaluation of Embodied Conversational Agent in rehabilitation contexts,irrelevant,off_domain (rehabilitation conversational agent),3
+194,10.21275/sr241112035318,Evaluation of Vertex AI Agent for Investment Product Support: Enhancing Customer Service in Asset Management,irrelevant,off_domain: customer-service agent evaluation,4
+195,10.1109/uemcon70256.2026.11775593,Agent Operational Reliability Engineering: An Integrated Site Reliability Operating Model and Conformance Benchmark for Autonomous AI Agent Systems,irrelevant,off_domain - site-reliability operating model for agent systems,5
+196,10.3390/ai6020029,Priv-IQ: A Benchmark and Comparative Evaluation of Large Multimodal Models on Privacy Competencies,irrelevant,different_sense: privacy competency benchmark,1
+197,10.2139/ssrn.7679498,A Proposed Human-Governed Multi-agent AI Framework with Human-in-the-Loop Oversight: Evidence-aware Knee MRI Benchmark Analysis,irrelevant,off_domain: knee MRI / medical oversight framework,2
+198,10.1109/iclad65226.2025.00033,ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation,irrelevant,off_domain (ASIC hardware design automation),3
+199,10.2139/ssrn.7483700,"Benchmark Evaluation of the WordBinary AI-Text Detection Model on 9,000 AI-Generated Texts and 2,000 Pre-2015 Human Academic-Paper Samples",irrelevant,off_domain: AI-text detection,4
+200,10.51244/ijrsi.2026.1303000020,"Emergent Autonomous Sub-Agent Spawning in LLM-Based Multi-Agent Software Engineering Systems:An Empirical Case Study, Controlled Pilot Experiment, and Benchmark Framework""Can AI Agents Have Babies?""",unclear,emergent sub-agent spawning case study; axis-1 relevance (replication vs improvement) undecidable from title,5
+201,10.21203/rs.3.rs-10448398/v1,"Benchmark Evaluation of the WordBinary AI-Text Detection Model on 9,000 AI-Generated Texts and 2,000 Pre-2015 Human Academic-Paper Samples",irrelevant,different_sense: AI-text detection model evaluation,1
+202,10.2139/ssrn.7029058,"The Benchmark Ceiling: Human Judgment, Evaluation Scarcity, and the Political Economy of AI Capability Measurement",unclear,"political economy of AI capability measurement: possibly conceptual analysis for axes 2/4, genre undecidable",2
+203,10.52591/lxai2019120812,An Evaluation Benchmark for Online Discussion Representation Models,irrelevant,off_domain (online discussion representation models),3
+204,10.2139/ssrn.7264680,"Can AI Close the Grant Funding Gap? A Multi-Agent LLM System for Automated Grant Application Generation with Blind Expert Evaluation, Single-Agent Baseline Comparison, and Design Science Research Framework",irrelevant,off_domain: automated grant application generation,4
+205,10.20517/aiagent,AI Agent,irrelevant,"venue_noise - journal-level record ('AI Agent'), not a paper",5
+206,10.1145/3805760.3814931,AgentTelemetry: A Fault Detection Benchmark and Toolkit for LLM Agent Observability,unclear,agent fault-detection/observability toolkit; possible axis-4 relevance unclear from title,1
+207,10.61700/dt46n143srnvl2951,Build Your Own AI Research Agent,irrelevant,not_primary: tutorial-style piece ('Build Your Own'),2
+208,10.20517/aiagent.2025.08,AI as a catalyst for transforming scientific research: a perspective,irrelevant,not_primary (perspective piece),3
+209,2508.06600,BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent,irrelevant,different_sense: deep-research means web browsing benchmark; not AI R&D,4
+210,2511.15593,What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,candidate_fulltext,empirical study of ideation diversity in AI research agents; axis 2,5
+211,2409.11363,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,candidate_fulltext,axis 2: computational reproducibility agent benchmark (cf. ReproBoundary/PaperBench in corpus),1
+212,2506.23719,DABstep: Data Agent Benchmark for Multi-step Reasoning,irrelevant,"off_domain: general data-agent benchmark, not AI R&D",2
+213,2509.16952,AirQA: A Comprehensive QA Dataset for AI Research with Instance-Level Evaluation,unclear,QA dataset about AI research papers; a weak proxy for axis 2; fit uncertain,3
+214,2506.22598,RExBench: Can coding agents autonomously implement AI research extensions?,candidate_fulltext,axis 2: benchmark of agents implementing AI research extensions,4
+215,2407.00466,BioKGBench: A Knowledge Graph Checking Benchmark of AI Agent for Biomedical Science,irrelevant,off_domain - biomedical knowledge-graph benchmark,5
+216,2510.10909,PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature,unclear,literature-reasoning benchmark; only indirect for axis 2; needs full text,1
+217,2608.13940,AI Research Preference Models,unclear,terse title; could concern modeling researcher preferences for AI R&D automation (axis 2),2
+218,2602.15112,ResearchGym: Evaluating Language Model Agents on Real-World AI Research,candidate_fulltext,benchmark of LM agents on real-world AI research (axis 2),3
+219,4eab872366b0b0605f2c58f1f0cc17441a69e9a0,AI-Olympics: A Multi-Agent Benchmark for Evaluation of Active Inference,irrelevant,off_domain: active inference benchmark,4
+220,2412.18426,GUI Testing Arena: A Unified Benchmark for Advancing Autonomous GUI Testing Agent,irrelevant,off_domain - GUI testing benchmark,5
+221,2612.17333,Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?,candidate_fulltext,axis 2: can agents automate AI research and train LMs from scratch,1
+222,2610.21074,OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics,unclear,research-study-scale agent benchmark but bioinformatics domain; axis-2 fit undecidable,2
+223,2310.01824,Mini-BEHAVIOR: A Procedurally Generated Benchmark for Long-horizon Decision-Making in Embodied AI,irrelevant,off_domain (embodied-AI decision-making benchmark),3
+224,2505.19955,MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research,candidate_fulltext,axis 2: open-ended ML research agent benchmark,4
+225,2606.31179,HealthAgentBench: A Unified Benchmark Suite of Realistic Agentic Healthcare Environments for Challenging Frontier AI Agents,irrelevant,off_domain - healthcare agent benchmark,5
+226,2603.04403,FinRetrieval: A Benchmark for Financial Data Retrieval by AI Agents,irrelevant,different_sense: financial data retrieval benchmark,1
+227,10.1145/3770855.3817547,AgentCity: An AI-Maintained Continuous Benchmark for Traffic Prediction,irrelevant,off_domain: traffic prediction benchmark,2
+228,10.1109/ICNLP65360.2025.11108634,Evaluation and Benchmarking the Agent Marketing Dialogue Scenarios with Large Language Models,irrelevant,off_domain (marketing dialogue evaluation),3
+229,2609.05079,TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents,candidate_fulltext,axis 2: evaluation of open-ended scientific discovery agents,4
+230,2601.12542,Rethinking the AI Scientist: Interactive Multi-Agent Workflows for Scientific Discovery,unclear,position piece vs implemented AI-scientist workflow; title alone cannot decide,5
+231,2504.21030,"Advancing Multi-Agent Systems Through Model Context Protocol: Architecture, Implementation, and Applications",irrelevant,not_primary: architecture/implementation/applications overview of MCP; off-axis,1
+232,2409.05258v1,Towards Automated Machine Learning Research,unclear,'Towards...' title; could be vision/position rather than primary study (axis 2 topic),2
+233,2301.13816v4,Execution-based Code Generation using Deep Reinforcement Learning,irrelevant,off_domain (generic code-generation training method; matches no axis),3
+234,2505.19955v3,MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research,candidate_fulltext,axis 2: same work as n=224 (arXiv 2505.19955); not in corpus,4
+235,2508.14311v2,Online Learning with Multiple Fairness Regularizers via Graph-Structured Feedback,irrelevant,off_domain - online learning with fairness regularizers,5
+236,2604.00073v4,Terminal Agents Suffice for Enterprise Automation,irrelevant,"different_sense: enterprise automation capability, not AI R&D",1
+237,2411.09821v4,Towards Scalable Newborn Screening: Automated General Movement Assessment in Uncontrolled Settings,irrelevant,off_domain: newborn screening / medical,2
+238,2506.07459v5,ProteinZero: Self-Improving Protein Generation via Online Reinforcement Learning,candidate_fulltext,self-improving generation loop via online RL; axis-3 mechanism in protein domain,3
+239,2509.20008v2,Learning Robust Penetration Testing Policies under Partial Observability: A systematic evaluation,irrelevant,off_domain: penetration-testing RL,4
+240,2205.14094v2,Failure Detection in Medical Image Classification: A Reality Check and Benchmarking Testbed,irrelevant,off_domain - medical imaging failure detection,5
+241,2003.06795v1,Towards automated kernel selection in machine learning systems: A SYCL case study,unclear,ML-driven kernel selection for ML systems (2020); axis-2 adjacency unclear from title,1
+242,2507.09792v3,CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design,irrelevant,off_domain: CAD design,2
+243,2503.14434v3,LLM-FE: Automated Feature Engineering for Tabular Data with LLMs as Evolutionary Optimizers,unclear,LLM-driven automation of feature engineering; axis-2 fit uncertain,3
+244,2411.00816v3,CycleResearcher: Improving Automated Research via Automated Review,candidate_fulltext,axes 2/4: automated research improved via automated review loop,4
+245,1710.05053v2,Automated Scalable Bayesian Inference via Hilbert Coresets,irrelevant,off_domain - Bayesian coresets,5
+246,2105.09107v1,Mill.jl and JsonGrinder.jl: automated differentiable feature extraction for learning from raw JSON data,irrelevant,different_sense: feature-extraction software library,1
+247,2504.20117v2,ResearchCodeAgent: An LLM Multi-Agent System for Automated Codification of Research Methodologies,candidate_fulltext,axis 2: implemented system automating research-code implementation,2
+248,2303.06532v3,Automated Design of Metaheuristic Algorithms: A Survey,irrelevant,not_primary (survey),3
+249,2104.05959v1,AutoOED: Automated Optimal Experiment Design Platform,irrelevant,off_domain: general experiment-design optimization platform; not AI R&D,4
+250,2506.08800v2,Measuring Data Science Automation: A Survey of Evaluation Tools for AI Assistants and Agents,irrelevant,not_primary - survey of evaluation tools,5
+251,2504.03424v1,The AI Cosmologist I: An Agentic System for Automated Data Analysis,unclear,agentic research-automation system but cosmology domain; axis-2 fit needs full text,1
+252,2002.04258v3,Learning to Switch Among Agents in a Team via 2-Layer Markov Decision Processes,irrelevant,"off_domain: RL agent-switching MDPs, unrelated",2
+253,1910.06100v1,SLEEPER: interpretable Sleep staging via Prototypes from Expert Rules,irrelevant,off_domain (sleep staging),3
+254,2603.06054v2,Probing Visual Concepts in Lightweight Vision-Language Models for Automated Driving,irrelevant,off_domain: automated driving VLMs,4
+255,1904.07633v1,HARK Side of Deep Learning -- From Grad Student Descent to Automated Machine Learning,irrelevant,not_primary - commentary on HARKing in deep learning research,5
+256,2403.19103v4,Automated Black-box Prompt Engineering for Personalized Text-to-Image Generation,irrelevant,different_sense: prompt engineering for personalized text-to-image generation,1
+257,W3143985904,Research Screener: a machine learning tool to semi-automate abstract screening for systematic reviews,irrelevant,"different_sense: ML tool for systematic-review screening, not AI R&D automation",2
+258,W7204189871,An Automated and Explainable Framework for Verifying Reproducibility in Machine Learning Research,candidate_fulltext,automated verification of reproducibility in ML research (axes 2/4),3
+259,W4281682675,Automated Machine Learning (AutoML): an overview of opportunities for application and research,irrelevant,not_primary: overview/survey of AutoML,4
+260,W4407268538,Automated Machine Learning in Research – A Literature Review,irrelevant,not_primary - literature review,5
+261,W4392824561,Review on Research of Automated Machine Learning,irrelevant,not_primary: review of AutoML,1
+262,W7108202603,Automated Statistical and Machine Learning Platform for Biological Research,irrelevant,off_domain: AutoML platform for biological research,2
+263,W2916140794,Recent Research & Development Trends in Automated Machine Learning,irrelevant,not_primary (trends review),3
+264,W4416265068,Automated Machine Learning in medical research: A systematic literature mapping study,irrelevant,not_primary: systematic mapping study (also medical domain),4
+265,W4213094889,Integrating Advanced Machine Learning in Information Systems Research: What can Automated Machine Learning and Transfer Learning offer?,irrelevant,different_sense - AutoML as a tool for information-systems research,5
+266,W4410912569,Automated research methodology classification using machine learning,irrelevant,different_sense: ML classification of research methodologies (bibliometrics),1
+267,W7130592618,Automated Research Article Classification and Recommendation Using NLP and Machine Learning,irrelevant,"different_sense: article classification/recommendation, not research automation",2
+268,W4402693647,Automated machine learning with R: AutoML tools for beginners in clinical research,irrelevant,not_primary (tutorial for beginners),3
+269,W4381435672,ORIENTATE: automated machine learning classifiers for oral health prediction and research,irrelevant,off_domain: oral health AutoML application,4
+270,W4399707899,Revealing processing stability landscape of organic solar cells with automated research platforms and machine learning,irrelevant,off_domain - automated experimentation for solar cells,5
+271,W4409343565,Methodical Mapping Research on The Incorporation of Machine Learning into Automated Test Generation,irrelevant,not_primary: mapping study; also off-axis (automated test generation),1
+272,W4415378388,Interpretability of automated machine learning methods in psychological research: A tutorial with AutoGluon in Python,irrelevant,not_primary: tutorial (AutoGluon in psychological research),2
+273,W4399914125,Research on the application of deep learning-based machine vision in automated inspection,irrelevant,off_domain (machine vision for industrial inspection),3
+274,W4206385129,Research and Application of Automated Search Engine Based on Machine Learning,irrelevant,off_domain: ML search engine application,4
+275,W4413373251,Research of unsupervised machine learning methods for data analy-sis and preparation and modern approaches to building machine learning models – automated machine learning systems,irrelevant,off_domain - generic AutoML/unsupervised methods,5
+276,W4283731945,The Banality of (Automated) Evil: Critical Reflections on the Concept of Forbidden Knowledge in Machine Learning Research,irrelevant,not_primary: critical-reflections essay on ML research ethics,1
+277,W7239661185,Research perspective: the role of automated machine learning in fuzzy logic,irrelevant,not_primary: perspective piece,2
+278,W4412639060,From stellar light to astrophysical insight: automating variable star research with machine learning,irrelevant,off_domain (astronomy),3
+279,W4320723453,Research of intelligent reasoning system of Arabidopsis thaliana phenotype based on automated multi-task machine learning,irrelevant,off_domain: plant phenotype ML system,4
+280,W4410341767,Automate Stock and Crypto Research Using Python and Machine Learning,irrelevant,different_sense - 'research' = financial stock/crypto analysis,5
+281,W3124142388,Research on Identification of Chronic Disease Using Automated Machine Learning,irrelevant,different_sense: AutoML applied to chronic disease identification,1
+282,10.21275/sr25521023904,Automating AWS: Right-Sizing with AI and Machine Learning,irrelevant,off_domain: AWS cost optimization,2
+283,10.21275/sr241004050808,Automating Vulnerability Prioritization Using Machine Learning and Financial Impact Analysis,irrelevant,off_domain (security vulnerability prioritization),3
+284,10.37547/tajiir/volume07issue08-07,Automating Financial Risk Assessment Using NLP and Machine Learning,irrelevant,off_domain: financial risk assessment,4
+285,10.36948/ijfmr.2024.v06i06.33430,Automating Kubernetes Operations with AI and Machine Learning,irrelevant,off_domain - Kubernetes operations,5
+286,10.1007/978-1-4842-8051-5_9,Machine Learning Fundamentals,irrelevant,not_primary: textbook chapter,1
+287,10.32782/tourism-conf-11-12-2024.27,"""Automating Fraud Detection: Machine Learning for Credit Card Security""",irrelevant,off_domain: credit-card fraud detection,2
+288,10.1002/2688-8319.12393/v1/review1,"Review for ""Automating field‐based floral surveys with machine learning""",irrelevant,venue_noise (peer-review record of an ecology paper),3
+289,10.1002/2688-8319.12393/v2/decision1,"Decision letter for ""Automating field‐based floral surveys with machine learning""",irrelevant,venue_noise: journal decision letter,4
+290,10.26686/wgtn.22180858,"Automating Behavior-based Ransomware Analysis, Detection, and Classification Using Machine Learning",irrelevant,off_domain - ransomware detection,5
+291,10.3030/190129990,,irrelevant,venue_noise: untitled registry record (EU project/grant DOI),1
+292,10.1002/2688-8319.12393/v1/decision1,"Decision letter for ""Automating field‐based floral surveys with machine learning""",irrelevant,venue_noise: journal decision letter,2
+293,10.70675/84736523ze4aez490fzbfadzde545be035e6,Semantic-based approaches for automating feature engineering and enhancing machine learning interpretability,irrelevant,off_domain (classic AutoML feature engineering; no self-improvement loop),3
+294,10.1029/2024jh000525,RTide: Automating the Tidal Response Method,irrelevant,off_domain: tidal geophysics method,4
+295,10.70528/ijlrp.v2.i6.1455,Automating Data Quality Assurance Using Machine Learning in ETL Pipelines,irrelevant,off_domain - ETL data quality,5
+296,10.71465/ajml2863,Machine Learning in Healthcare: Automating Diagnostic Processes,irrelevant,different_sense: ML automating medical diagnostics,1
+297,10.1007/978-1-4842-5772-2_12,Automating and Consuming Machine Learning,irrelevant,not_primary: practitioner book chapter (MLOps),2
+298,10.14711/thesis-991013401344503412,An exploration of three approaches to automating data augmentation for machine learning,irrelevant,off_domain (AutoML data augmentation thesis),3
+299,10.1115/1.0004616v,Automating Aircraft Exterior Inspection With Robotics and Machine Learning Technologies,irrelevant,off_domain: aircraft inspection robotics,4
+300,10.2139/ssrn.5167501,The Role of AI and Machine Learning in Automating Data Governance,irrelevant,off_domain - data governance,5
+301,10.1007/978-1-4842-8051-5_6,"Introduction to AI, Data Science, and Machine Learning",irrelevant,not_primary: textbook chapter,1
+302,10.2139/ssrn.4519923,"Machine Learning for Automating Monitoring, Review and Testing at Financial Institutions",irrelevant,off_domain: financial-institution compliance ML,2
+303,10.1007/978-1-4842-8051-5,Machine Learning for Auditors,irrelevant,off_domain (book on ML for auditors),3
+304,10.47611/jsrhs.v11i3.3840,"Comparing Skin Cancer Diagnosis between manual, 4 classical, and 1 deep machine learning algorithms",irrelevant,off_domain: skin cancer diagnosis,4
+305,10.2139/ssrn.5246837,Utilizing Machine Learning Algorithms for Automating the Prioritization of Failure Modes in PFMEA,irrelevant,off_domain - PFMEA failure-mode prioritization,5
+306,10.34218/ijaird_02_01_020,THE ROLE OF MACHINE LEARNING IN AUTOMATING COMPLEX DATABASE MIGRATION WORKFLOWS,irrelevant,different_sense: ML for database migration workflows,1
+307,2605.20279v2,"The Economics of Model Collapse: Equilibrium, Welfare, and Optimal Provenance Subsidies in Synthetic Data Markets",candidate_fulltext,axes 3/7: economic equilibrium model of model collapse and synthetic-data markets,2
+308,2404.05090v1,How Bad is Training on Synthetic Data? A Statistical Analysis of Language Model Collapse,candidate_fulltext,statistical analysis of language model collapse on synthetic data (axis 3),3
+309,2505.08803v1,Multi-modal Synthetic Data Training and Model Collapse: Insights from VLMs and Diffusion Models,candidate_fulltext,axis 3: model collapse under multi-modal synthetic-data training,4
+310,2609.18878v1,Preventing Model Collapse: A Fisher-Rao Perspective on the Dynamics of Training with Synthetic Data,candidate_fulltext,theory of model-collapse dynamics under synthetic-data training (Fisher-Rao); axis 3,5
+311,2607.17043v1,Learning from Synthetic Data without Model Collapse in Iterative Instruction Tuning,candidate_fulltext,axis 3: synthetic-data training without collapse in iterative instruction tuning,1
+312,2606.05168v1,Epidemiology of Model Collapse: Modeling Synthetic Data Contamination via Bilayer SIR Dynamics,candidate_fulltext,axis 3: dynamical (SIR) model of synthetic-data contamination / model collapse,2
+313,2410.04840v2,Strong Model Collapse,candidate_fulltext,theory of model collapse (axis 3),3
+314,2412.14689v3,How to Synthesize Text Data without Model Collapse?,candidate_fulltext,axis 3: avoiding model collapse when synthesizing text data,4
+315,2408.16333v1,Self-Improving Diffusion Models with Synthetic Data,candidate_fulltext,diffusion models self-improving on synthetic data; axis 3,5
+316,2503.03150v2,Position: Model Collapse Does Not Mean What You Think,candidate_fulltext,axis 3: position/analysis directly reinterpreting model-collapse evidence,1
+317,2412.17646v1,Rate of Model Collapse in Recursive Training,candidate_fulltext,axis 3: theory/measurement of collapse rate in recursive training,2
+318,2608.04268v1,The Fairness Collapse Phenomenon: Bias Amplification in Language Models Trained on Synthetic Data,candidate_fulltext,empirical study of bias amplification under synthetic-data training (axis 3),3
+319,2505.13947v2,A Probabilistic Perspective on Model Collapse,candidate_fulltext,axis 3: theoretical analysis of model collapse,4
+320,2506.15690v3,LLM Web Dynamics: Tracing Model Collapse in a Network of LLMs,candidate_fulltext,traces model collapse in a network of LLMs; axis 3,5
+321,2609.09572v1,Learning with Synthetic Data via SGD in High-Dimensional Linear Regression,candidate_fulltext,axis 3: theory of training on synthetic data (high-dimensional regression),1
+322,2411.00383v1,Preventing Model Collapse in Deep Canonical Correlation Analysis by Noise Regularization,irrelevant,"different_sense: 'model collapse' in deep CCA training, not recursive synthetic-data loops",2
+323,2610.40254v1,Statistical Analysis of Synthetic Data with Verification: A Linear Regression Framework,candidate_fulltext,theoretical analysis of synthetic data with verification (axes 3/4),3
+324,2509.16499v3,A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective,candidate_fulltext,axis 3: study of model collapse mechanism,4
+325,2510.01631v1,"Demystifying Synthetic Data in LLM Pre-training: A Systematic Study of Scaling Laws, Benefits, and Pitfalls",candidate_fulltext,"systematic study of synthetic data in LLM pre-training (scaling laws, pitfalls); axis 3",5
+326,2509.08972v4,ForTIFAI: Fending Off Recursive Training Induced Failure for AI Model Collapse,candidate_fulltext,axis 3: method against recursive-training-induced collapse,1
+327,2605.20151v1,When Does Model Collapse Occur in Structured Interactive Learning?,candidate_fulltext,axis 3: analysis of collapse conditions in structured interactive learning,2
+328,2510.05133v1,Characterizing Model Behavior Under Synthetic Data Training: An Empirical Study Across Scales and Mixing Ratios,candidate_fulltext,empirical study of synthetic-data training across scales and mixing ratios (axis 3),3
+329,W7212431540,"Model Collapse in Recursive Synthetic Data Training: Mechanisms, Evaluation, and Mitigation Strategies",unclear,mechanisms/evaluation/mitigation title pattern suggests survey; primary status undecidable,4
+330,W7203568341,Epistemic Drift in Recursive Model Training: Quantifying Tail-Knowledge Collapse in Synthetic Data Ecosystems,candidate_fulltext,quantifies tail-knowledge collapse under recursive training; axis 3,5
+331,W7143427212,"Model Collapse as Drift Cascade: Recursive AI Training, Entropy Loss, and the Thermodynamics of Synthetic Data Feedback",candidate_fulltext,axis 3: theoretical model of collapse under recursive training,1
+332,W7171681265,CollapseTracker: An Empirical Dataset Documenting Progressive Model Collapse Across Recursive Generations of Synthetic Training Data,candidate_fulltext,axis 3: empirical dataset documenting collapse across recursive generations,2
+333,W4394672701,How bad is training on synthetic data? A statistical analysis of language model collapse,candidate_fulltext,axis 3; same work as row n=308 (arXiv 2404.05090) - within-batch duplicate; not in corpus,3
+334,W4405768339,Rate of Model Collapse in Recursive Training,candidate_fulltext,axis 3: rate of collapse in recursive training (theory/measurement),4
+335,W7239413904,Languages Collapse Unevenly: Multilingual Model Collapse under Recursive Training on Synthetic Text,candidate_fulltext,multilingual model collapse under recursive synthetic training; axis 3,5
+336,W7213563796,Preventing Model Collapse: A Fisher-Rao Perspective on the Dynamics of Training with Synthetic Data,candidate_fulltext,axis 3: Fisher-Rao analysis of synthetic-data training dynamics,1
+337,W7203962173,The problem of model collapse: why recursive training might lead to the decline of large language models,unclear,on-topic but reads as a discussion/overview article; genre undecidable from title,2
+338,W7220672914,Collapse or creativity - Hallucinations in recursive synthetic data generation,candidate_fulltext,study of hallucinations in recursive synthetic data generation (axis 3),3
+339,W7221784352,Screening Collapse under Recursive Synthetic Data,candidate_fulltext,axis 3: collapse under recursive synthetic data,4
+340,W4414937560,Multi-modal Synthetic Data Training and Model Collapse: Insights from VLMs and Diffusion Models,candidate_fulltext,model collapse in multimodal synthetic-data training; axis 3,5
+341,W4416389333,Recursive learning without collapse: a weighting-based stabilization framework,candidate_fulltext,axis 3: weighting-based stabilization of recursive learning,1
+342,W4416017114,ForTIFAI: fending off recursive training induced failure for AI model collapse,candidate_fulltext,axis 3: mitigation method for recursive-training-induced collapse,2
+343,W7252127001,Recursive Synthetic-Corpus Fine-Tuning Loop: Model Collapse,unclear,title matches axis 3 but author/year metadata look inconsistent (2019 predates the term); possibly spurious record,3
+344,W7250332159,Model Collapse on Synthetic AI Data: Tail Entropy Extinction Across Recursive Generations,candidate_fulltext,axis 3: tail entropy extinction across recursive generations (metadata year 2019 looks corrupted),4
+345,W7250405179,AI Slop and Recursive Model Collapse: How Synthetic Web Pollution Degrades Future Training,unclear,topic matches axis 3 but metadata suspect (year 2019 vs 'AI slop'); essay vs study undecidable,5
+346,W7196978274,The Fairness Collapse Phenomenon: Bias Amplification in Language Models Trained on Synthetic Data,candidate_fulltext,axis 3: bias amplification in models trained on synthetic data,1
+347,W7225407028,Recursive synthetic data training degrades medical foundation models,candidate_fulltext,axis 3: experiment showing recursive synthetic training degrades (medical) foundation models,2
+348,W4415330278,A theoretical basis for model collapse in recursive training,candidate_fulltext,theoretical basis for model collapse in recursive training (axis 3),3
+349,W7239792214,Quantifying and Mitigating Model Collapse in Recursive AI Training: A Residual Human Data Injection Approach,candidate_fulltext,axis 3: quantifying/mitigating collapse via residual human data injection,4
+350,W4415065073,Multimodal Synthetic Data Finetuning and Model Collapse: Insights from VLMs and Diffusion Models,candidate_fulltext,"near-duplicate of row n=340 (same author/topic, finetuning variant); screen together",5
+351,W7134071318,THE SYNTHETIC DATA CONTAMINATION INDEX (SDCI): A Measurement Framework for Quantifying Recursive Contamination and Preventing Model Collapse in Generative AI Systems,candidate_fulltext,axis 3: measurement framework for recursive contamination/collapse,1
+352,W4415251841,A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective,candidate_fulltext,axis 3: analysis of collapse via generalization-to-memorization,2
+353,10.1109/cdc57313.2025.11312306,Preventing Model Collapse when Training LLMs with Synthetic Data,candidate_fulltext,method/analysis for preventing model collapse with synthetic data (axis 3),3
+354,10.2139/ssrn.5312051,Epistemic Collapse and the Rise of Synthetic Data: Safeguarding AI Training Corpora in the Post-Reality Age,unclear,essayistic framing; primary study vs commentary undecidable from title,4
+355,10.31219/osf.io/et6hm_v1,Osmotic Recursion and the Collapse Threshold: A Recursive Collapse Model of Mitosis and Cellular Division,irrelevant,different_sense - 'recursive collapse' model of mitosis,5
+356,10.1109/southeastcon52093.2024.10500084,Synthetic Data Creation for ML/AL Model Training,irrelevant,"different_sense: generic synthetic-data creation, no recursion/loop",1
+357,10.31274/etd-20200902-98,Synthetic data generation for deep learning model training to understand livestock behavior,irrelevant,off_domain: livestock-behavior synthetic data thesis,2
+358,10.2139/ssrn.6161687,From Data Scarcity to Abundance: Scaling Model Training with LLM-Orchestrated Synthetic Data Pipelines,candidate_fulltext,implemented LLM-orchestrated synthetic-data training pipeline (axis 3),3
+359,10.2139/ssrn.5284835,Detecting and Preventing Model Collapse: A Synchronization-Based Framework for Safe Recursive AI,unclear,framework for detecting/preventing collapse; results vs proposal undecidable,4
+360,10.2139/ssrn.5285343,Temporal Phase Theory Harmonic Collapse-Time Structuring of Consciousness and Identity A Substrate-Origin Model of Time Emergence from Recursive Field Collapse,irrelevant,different_sense - consciousness/time metaphysics,5
+361,10.31219/osf.io/jz6kg_v1,The Recursive Collapse Model: Symbolic Observation and the Energetics of Coherent Systems,irrelevant,"different_sense: OSF metaphysics ('energetics of coherent systems'), not AI training",1
+362,10.1177/20539517261421474,Outlier and collapse: The enron corpus and foundation model training data,unclear,Big Data & Society piece on Enron corpus and training data; sense of 'collapse' and genre undecidable,2
+363,10.2139/ssrn.5082577,Leveraging Synthetic Data as a Tool to Combat Bias in Artificial Intelligence (AI) Model Training,irrelevant,different_sense (one-shot synthetic data for bias mitigation; no recursive loop),3
+364,10.1109/cvpr52734.2025.02218,Training Data Provenance Verification: Did Your Model Use Synthetic Data from My Generative Model for Training?,irrelevant,different_sense: training-data provenance / IP auditing; not data-loop dynamics,4
+365,10.2139/ssrn.5336706,The Universal Entangled Collapse Field (UECF): A Foundational Topology for Recursive Sciences The Universal Entangled Collapse Field (UECF): A Foundational Topology for Recursive Sciences,irrelevant,different_sense - 'collapse field' metaphysics,5
+366,10.2139/ssrn.5315486,"Cognition Theory XII: The Recursive Anchor Model: A Structural Framework for Validator Continuity Across Time, Collapse, and Identity Systems",irrelevant,"different_sense: speculative cognition-theory essay, not AI training",1
+367,10.1145/3035918.3064014,TrillionG,irrelevant,"off_domain: graph generator (SIGMOD), unrelated",2
+368,10.70675/71c45896z7718z43c4z9f38zac28fa30879c,Generating diverse synthetic data for ASR training data augmentation,irrelevant,different_sense (standard ASR data augmentation),3
+369,10.3390/info13010009,Impact on Inference Model Performance for ML Tasks Using Real-Life Training Data and Synthetic Training Data from GANs,unclear,single-generation synthetic-vs-real comparison; relevance to recursive loops undecidable,4
+370,10.1109/amlds63918.2025.11159383,Fused Hybrid Training Samples through Synthetic Anomaly Generation for Optimized Model Training,irrelevant,"different_sense - synthetic anomaly samples for detector training, no recursive loop",5
+371,2501.11425v3,Agent-R: Training Language Model Agents to Reflect via Iterative Self-Training,candidate_fulltext,axis 1/3: iterative self-training of LM agents via reflection,1
+372,2406.09206v2,Self-Training for Sample-Efficient Active Learning for Text Classification with Pre-Trained Language Models,unclear,classical self-training for text classification; axis-3 (data loop) relevance undecidable,2
+373,2103.06495v1,"Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",irrelevant,different_sense (scene text recognition),3
+374,2602.18721v2,ReHear: Iterative Pseudo-Label Refinement for Semi-Supervised Speech Recognition via Audio Large Language Models,unclear,applied iterative pseudo-labeling for ASR; axis 3 relevance undecidable,4
+375,2311.02660v1,LLM-enhanced Self-training for Cross-domain Constituency Parsing,unclear,task-specific self-training (constituency parsing); axis-3 relevance undecidable from title,5
+376,2409.02118v1,TSO: Self-Training with Scaled Preference Optimization,candidate_fulltext,axis 3: self-training with preference optimization (cf. SPIN/SynPO in corpus),1
+377,2108.12589v1,Self-training Improves Pre-training for Few-shot Learning in Task-oriented Dialog Systems,unclear,applied self-training in dialog systems; axis-3 relevance undecidable,2
+378,2506.02708v1,Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation,candidate_fulltext,iterative self-improvement loop for vision-language models (axis 3),3
+379,2410.12164v2,Table-LLM-Specialist: Language Model Specialists for Tables using Iterative Generator-Validator Fine-tuning,candidate_fulltext,axes 3/4: iterative generator-validator fine-tuning loop,4
+380,2310.13022v1,Uncertainty-aware Parameter-Efficient Self-training for Semi-supervised Language Understanding,unclear,task-specific semi-supervised self-training (NLU); axis-3 relevance undecidable from title,5
+381,2306.10414v1,KEST: Kernel Distance Based Efficient Self-Training for Improving Controllable Text Generation,candidate_fulltext,axis 3: self-training method for language generation,1
+382,2406.03816v3,ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search,candidate_fulltext,axis 3: LLM self-training method via process-reward-guided tree search,2
+383,2401.00575v1,Neural Networks Against (and For) Self-Training: Classification with Small Labeled and Large Unlabeled Sets,unclear,self-training analysis vs semi-supervised method paper; axis-3 fit uncertain from title,3
+384,2501.04167v1,Reasoning-Enhanced Self-Training for Long-Form Personalized Text Generation,unclear,applied self-training for personalization; axis fit undecidable,4
+385,2404.14285v3,LLM-Personalize: Aligning LLM Planners with Human Preferences via Reinforced Self-Training for Housekeeping Robots,irrelevant,off_domain - household robot personalization,5
+386,2409.06903v1,Semi-Supervised Reward Modeling via Iterative Self-Training,candidate_fulltext,axis 3/4: iterative self-training of reward models,1
+387,2412.12222v1,Endangered Alert: A Field-Validated Self-Training Scheme for Detecting and Protecting Threatened Wildlife on Roads and Roadsides,irrelevant,off_domain: wildlife detection,2
+388,2511.13759v1,Multi-Agent VLMs Guided Self-Training with PNU Loss for Low-Resource Offensive Content Detection,irrelevant,different_sense (self-training applied to offensive-content detection),3
+389,2308.12060v3,FlexKBQA: A Flexible LLM-Powered Framework for Few-Shot Knowledge Base Question Answering,irrelevant,different_sense: few-shot KBQA framework; matched only on query words,4
+390,2407.04693v2,ANAH-v2: Scaling Analytical Hallucination Annotation of Large Language Models,unclear,hallucination annotation scaling; unclear if it bears on axis-5 limits,5
+391,2605.29539v2,GiPL: Generative augmented iterative Pseudo-Labeling for Cross-Domain Few-Shot Object Detection,irrelevant,different_sense: pseudo-labeling for few-shot object detection (CV application),1
+392,2411.00855v1,Vision-Language Models Can Self-Improve Reasoning via Reflection,candidate_fulltext,"axes 1/3: VLM self-improvement via reflection, primary experiment",2
+393,2505.14116v1,Self-Reasoning Language Models: Unfold Hidden Reasoning Chains with Few Reasoning Catalyst,unclear,possibly bootstrapped self-training of reasoning (axis 3); title too opaque to decide,3
+394,2411.16991v1,Dynamic Self-Distillation via Previous Mini-batches for Fine-tuning Small Language Models,unclear,self-distillation regularization technique; relevance to weight loops undecidable,4
+395,2512.15011v3,Epistemic diversity across language models mitigates knowledge collapse,candidate_fulltext,knowledge-collapse mitigation via model diversity; axis 3,5
+396,W4406735531,Agent-R: Training Language Model Agents to Reflect via Iterative Self-Training,candidate_fulltext,same work as batch row n=371 (Agent-R) via OpenAlex; dedupe at full text,1
+397,W4389649385,Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models,candidate_fulltext,axis 3: iterative self-training at scale (ReST-style) primary experiment; not in corpus,2
+398,W4386080611,Reinforced Self-Training (ReST) for Language Modeling,candidate_fulltext,ReST: iterative self-training method for language models (axis 3),3
+399,W4315473444,Self-Training Vision Language BERTs With a Unified Conditional Model,unclear,applied VLM self-training; axis 3 relevance undecidable,4
+400,W3105378761,Cross-lingual Retrieval for Iterative Self-Supervised Training,unclear,iterative self-supervised training for MT retrieval (2020); axis-3 relevance undecidable from title,5
+401,W4226033575,w2v-BERT: Combining Contrastive Learning and Masked Language Modeling for Self-Supervised Speech Pre-Training,irrelevant,different_sense: self-supervised speech pre-training,1
+402,W3181186176,"Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",irrelevant,different_sense: scene text recognition,2
+403,W3093788532,slimIPL: Language-Model-Free Iterative Pseudo-Labeling,unclear,iterative pseudo-labeling loop in speech recognition; axis-3 fit uncertain,3
+404,W4412944632,Self-Training Elicits Concise Reasoning in Large Language Models,candidate_fulltext,axis 3: measures what self-training does to LLM reasoning,4
+405,W4413278199,Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation,candidate_fulltext,iterative self-improvement of VLMs across rounds; axis 3,5
+406,W4310335763,"ABINet++: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Spotting",irrelevant,different_sense: scene text spotting,1
+407,W4411119543,Vision-Language Models Can Self-Improve Reasoning via Reflection,candidate_fulltext,"duplicate of batch row n=392 (arXiv 2411.00855), same work via OpenAlex; see that row",2
+408,W4403885103,Training Language Models to Self-Correct via Reinforcement Learning,candidate_fulltext,RL training of self-correction in LMs (axes 3/4),3
+409,W4405627047,BlenderLLM: Training Large Language Models for Computer-Aided Design with Self-improvement,candidate_fulltext,axis 3: LLM self-improvement fine-tuning loop (CAD domain),4
+410,W4395065873,A Survey on Self-Evolution of Large Language Models,irrelevant,not_primary - survey,5
+411,W4392182427,Explorations of Self-Repair in Language Models,unclear,"'self-repair' may be the mech-interp phenomenon, not self-correction; title ambiguous",1
+412,W3106109117,Text Classification Using Label Names Only: A Language Model Self-Training Approach,irrelevant,different_sense: weakly-supervised text classification,2
+413,W4415800540,Enhancing Large Vision Language Models with Self-Training on Image Comprehension,candidate_fulltext,self-training on self-generated data for vision-language models (axis 3),3
+414,W4412394791,Empowering Large Language Model Agent through Step-Level Self-Critique and Self-Training,candidate_fulltext,axes 1/3: step-level self-critique plus self-training of an LLM agent,4
+415,W4404347798,Language Models can Self-Lengthen to Generate Long Texts,candidate_fulltext,self-generated data to bootstrap long-text capability; axis 3,5
+416,W7158030312,Verification Collapse in Iterative Self-Improving Language Models,candidate_fulltext,axis 4/3: verification collapse in iterative self-improving LMs,1
+417,W4405035967,Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models,candidate_fulltext,axes 1/5: measurement of LLM self-improvement capabilities,2
+418,10.2139/ssrn.7095579,Toward a Theory of Semantic Fixed Points: Evidence from Iterative Language Model Self-Refinement,candidate_fulltext,theory plus evidence on fixed points of iterative self-refinement (axes 3/6),3
+419,10.21203/rs.3.rs-10319853/v1,Toward a Theory of Semantic Fixed Points: Evidence from Iterative Language Model Self-Refinement,candidate_fulltext,axes 3/6: theory and evidence on fixed points of iterative self-refinement,4
+420,10.3390/electronics15040869,Countering Model Collapse in Iterative Self-Training via Dynamic Center-Edge Sampling,candidate_fulltext,method countering model collapse in iterative self-training; axis 3,5
+421,10.18653/2026.arabicnlp-sharedtasks.187,ALEXIS at DialectSentEval Subtask 1 Adversarial Training and Iterative Self-Training for Zero-Shot Dialect Sentiment Analysis,irrelevant,different_sense: shared-task system for dialect sentiment analysis,1
+422,10.1109/iccea69962.2026.11743639,ReFINE-MT: Structured Iterative Self-Enhancement for Large Language Model Translation Systems,unclear,iterative self-enhancement pipeline for machine translation; recursion evidence undecidable from title,2
+423,10.1016/j.system.2025.103625,Technology-enhanced self-regulation training: A dynamic training model to facilitate second language Vietnamese learners’ self-regulated writing skills,irrelevant,different_sense (human second-language learner self-regulation),3
+424,10.22541/au.172116715.57325819/v1,Boost Large Language Model Performance through Self-Training with Reward Guided Tree Search,candidate_fulltext,axis 3: self-training loop with reward-guided tree search,4
+425,10.52202/087202-0132,Peer-Predictive Self-Training for Language Model Reasoning,candidate_fulltext,self-training method for LM reasoning; axis 3,5
+426,10.21955/mep.1115862.1,Developing a large language model for a self-directed triage training program using artificial intelligence,irrelevant,different_sense: LLM for human medical triage training,1
+427,10.21437/mlcslm.2025-5,ILT: Iterative LoRA Training through Focus–Feedback–Fix for Multilingual Speech Recognition,irrelevant,off_domain: multilingual speech-recognition training scheme,2
+428,10.18653/2026.groundlm-1.22,Self-Detect–Refine: Iterative Training Label Refinement Method for Clinical Note Generation,unclear,iterative training-label refinement in a clinical application; axis-3 fit uncertain,3
+429,10.1109/tits.2025.3558847/mm1,Human-Centric Context and Self-Uncertainty-Driven Multi-Modal Large Language Model for Training-Free Vision-Based Driver State Recognition_supp1-3558847.pdf,irrelevant,venue_noise: supplementary material file,4
+430,10.18653/v1/2025.emnlp-main.678,AIMMerging: Adaptive Iterative Model Merging Using Training Trajectories for Language Model Continual Learning,unclear,model merging for continual learning; axis relevance undecidable from title,5
+431,10.1016/j.neucom.2025.132543,RE-GRPO: Leveraging hard negative cases through large language model guided self training,unclear,self-training method; task/domain unclear from title,1
+432,10.22201/icat.24486736e.2025.23.5.2728,Design of an iterative model for educational video classification using graph-based self-training methods,irrelevant,off_domain: educational video classification,2
+433,10.1109/icnlp58431.2023.00066,Generalization Algorithm of Multimodal Pre-Training Model Based on Graph-Text Self-Supervised Training,irrelevant,different_sense (self-supervised pre-training; not self-training loops),3
+434,10.4324/9780203782972-20,Intimacy and the Self: An Iterative Model of the Self and Close Relationships,irrelevant,different_sense: psychology of close relationships,4
+435,10.30831/akukeg.1825131,Pre-Service English Language Teachers’ Professional Development: Insights from a Self-Regulated Learning Training Model,irrelevant,different_sense - human teacher professional development,5
+436,10.1109/icra57147.2024.10610065,ISR-LLM: Iterative Self-Refined Large Language Model for Long-Horizon Sequential Task Planning,candidate_fulltext,axis 1/4: iterative self-refinement loop for LLM task planning (cf. Self-Refine in corpus),1
+437,10.18653/v1/2021.emnlp-main.718,Revisiting Self-training for Few-shot Learning of Language Model,unclear,analysis of self-training for few-shot LMs; axis-3 relevance undecidable,2
+438,10.30687/elle/2280-6792/2022/03/005,Training and Self-Training of Language Teachers,irrelevant,different_sense (training of human language teachers),3
+439,10.1109/iotais64014.2024.10799461,Evolutionary Expert Model Merging with Task-Adaptive Iterative Self-Improvement Process for Large Language Modeling on Aspect-Based Sentiment Analysis,candidate_fulltext,axis 3: iterative self-improvement of weights via evolutionary model merging (ABSA domain),4
+440,10.1016/j.knosys.2026.115880,KFPT: Reliability and uncertainty filtered self-distillation for language model training,candidate_fulltext,reliability-filtered self-distillation (verified data loop); axes 3/4,5
+441,10.20944/preprints202602.0653.v1,Iterative Self-Questioning Supervision with Semantic Calibration for Stable Reasoning Chains in Large Language Models,candidate_fulltext,axis 3/4: iterative self-questioning supervision for reasoning stability,1
+442,2612.24033v1,Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry,candidate_fulltext,axis 4: analysis predicting reward hacking in RLVR,2
+443,2611.01313v1,Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues,candidate_fulltext,pre-registered experiment on reward hacking (axis 4),3
+444,2511.21654v2,EvilGenie: A Reward Hacking Benchmark,candidate_fulltext,axis 4: reward hacking benchmark,4
+445,2605.20744v1,Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale,candidate_fulltext,environments for evaluating reward hacking at scale; axis 4,5
+446,2604.16242v2,Detecting and Suppressing Reward Hacking with Gradient Fingerprints,candidate_fulltext,axis 4: detecting/suppressing reward hacking,1
+447,2407.04549v1,Spontaneous Reward Hacking in Iterative Self-Refinement,candidate_fulltext,axis 4: reward hacking emerging in iterative self-refinement loops,2
+448,2403.03185v4,Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking,candidate_fulltext,formal definition and mitigation of reward hacking (axis 4),3
+449,2509.15557v1,Reward Hacking Mitigation using Verifiable Composite Rewards,candidate_fulltext,axis 4: reward hacking mitigation via verifiable composite rewards,4
+450,2609.06649v2,Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacking,candidate_fulltext,emergent misalignment from on-policy reward hacking; axis 4,5
+451,2610.12822v2,Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems,candidate_fulltext,axis 4: reward hacking as transmissible strategy in multi-agent coding systems,1
+452,2610.29129v1,Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering,candidate_fulltext,axis 4: mitigation of reward hacking via representation engineering,2
+453,2511.18397v1,Natural Emergent Misalignment from Reward Hacking in Production RL,candidate_fulltext,empirical study of emergent misalignment from reward hacking in production RL (axis 4),3
+454,2611.09828v1,Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL,candidate_fulltext,axis 4: monitor-based interventions against reward hacking in RL,4
+455,2603.07084v3,Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR,candidate_fulltext,testbed for emergence/generalization of reward hacking in RLVR; axis 4,5
+456,2606.04923v3,"Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",candidate_fulltext,axis 4: reproducing/detecting reward hacking in rubric-based RL,1
+457,2601.03468v2,Understanding Reward Hacking in Text-to-Image Reinforcement Learning,candidate_fulltext,axis 4: empirical study of reward hacking (text-to-image RL),2
+458,2612.04874v1,TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute,candidate_fulltext,experimental platform for studying reward hacking (axis 4),3
+459,2412.09544v1,Sail into the Headwind: Alignment via Robust Rewards and Dynamic Labels against Reward Hacking,candidate_fulltext,axis 4: robust rewards against reward hacking,4
+460,2609.39533v3,CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL,candidate_fulltext,controllable testbed for reward hacking in coding RL; axis 4,5
+461,2609.19101v2,Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations,candidate_fulltext,axis 4: monitoring reward hacking via internal representations,1
+462,2607.09492v1,Multimodal Reward Hacking in Reinforcement Learning,candidate_fulltext,axis 4: study of multimodal reward hacking in RL,2
+463,2508.04216v1,Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction,candidate_fulltext,reward-hacking mitigation via causal adjustment (axis 4),3
+464,2511.17869v1,The Horcrux: Mechanistically Interpretable Task Decomposition for Detecting and Mitigating Reward Hacking in Embodied AI Systems,candidate_fulltext,axis 4: detecting/mitigating reward hacking in embodied AI,4
+465,2512.24138v1,GARDO: Reinforcing Diffusion Models without Reward Hacking,unclear,reward-hacking mitigation in diffusion RL; modality/scope fit undecidable from title,5
+466,2501.19358v3,The Energy Loss Phenomenon in RLHF: A New Perspective on Mitigating Reward Hacking,candidate_fulltext,axis 4: RLHF energy-loss perspective on reward hacking,1
+467,W4414683736,Inference-Time Reward Hacking in Large Language Models,candidate_fulltext,axis 4: inference-time reward hacking in LLMs,2
+468,W4406549323,Beyond Reward Hacking: Causal Rewards for Large Language Model Alignment,candidate_fulltext,reward-hacking mitigation via causal rewards (axis 4),3
+469,W7162417172,Directional Alignment Mitigates Reward Hacking in Reinforcement Learning for Language Models,candidate_fulltext,axis 4: mitigating reward hacking in RL for LMs,4
+470,W7164928310,Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds,candidate_fulltext,reward hacking by LM agents in gridworlds; axis 4,5
+471,W7203620200,A survey of reward hacking in agentic large language model systems,irrelevant,not_primary: survey of reward hacking,1
+472,W7211894776,Harness-agnostic detection and immunization of reward hacking in self-evolving language models,candidate_fulltext,axis 4: detection/immunization of reward hacking in self-evolving LMs,2
+473,W7162244174,Preventing Process Reward Model Hacking When Training Large Language Models on Verifiable Rewards,candidate_fulltext,preventing process-reward-model hacking in RLVR training (axis 4),3
+474,W7240086965,Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models,candidate_fulltext,axis 4: reward hacking from best-of-N test-time steering,4
+475,W7251900650,Virtue-Based versus Moral-Correctness Evaluations of Reward-Hacking Behavior in Large Language Models,unclear,ethical-evaluation framing of reward hacking; study type undecidable from title,5
+476,W4389821477,Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking,candidate_fulltext,axis 4: reward-model ensembles vs reward hacking (experiment),1
+477,W4416043364,Reward Shaping to Mitigate Reward Hacking in RLHF,candidate_fulltext,axis 4: reward shaping against reward hacking in RLHF,2
+478,W4415800470,InfoRM: Mitigating Reward Hacking in RLHF via Information-Theoretic Reward Modeling,candidate_fulltext,reward-hacking mitigation in RLHF via information-theoretic reward modeling (axis 4),3
+479,W7106695004,Natural Emergent Misalignment from Reward Hacking in Production RL,candidate_fulltext,axis 4: emergent misalignment from reward hacking in production RL,4
+480,W4407208821,On Teacher Hacking in Language Model Distillation,candidate_fulltext,teacher hacking (proxy gaming) in LM distillation; axis 4,5
+481,W7161969463,Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale,candidate_fulltext,axis 4: environments for evaluating reward hacking at scale,1
+482,W4400434891,Spontaneous Reward Hacking in Iterative Self-Refinement,candidate_fulltext,"duplicate of batch row n=447 (arXiv 2407.04549), same work via OpenAlex; see that row",2
+483,W7154613978,"Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",irrelevant,not_primary (survey-style title: mechanisms-challenges),3
+484,W4403755005,RRM: Robust Reward Model Training Mitigates Reward Hacking,candidate_fulltext,axis 4: robust reward model training against hacking,4
+485,W7214699503,RMB: Reward Model Boosting Mitigates Reward Hacking,candidate_fulltext,reward-model method mitigating reward hacking; axis 4,5
+486,W4416507397,Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning,candidate_fulltext,axis 4: training models to verbalize reward hacking in CoT,1
+487,W7222994516,Mitigating Reward Hacking in Preference Reward Models with Evolving Penalties,candidate_fulltext,axis 4: mitigation of reward hacking in preference reward models,2
+488,W7138139325,Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction,candidate_fulltext,axis 4; same work as row n=463 (arXiv 2508.04216) - within-batch duplicate; not in corpus,3
+489,W7163412896,HARVE: Hacking-Aware Reward-Head Vector Editing for Robust Reward Models,candidate_fulltext,axis 4: reward-model editing against hacking,4
+490,W7221137168,RH-Detect: A Unified Benchmark for Reward Hacking Detection,candidate_fulltext,benchmark for reward hacking detection; axis 4,5
+491,10.52202/087202-0332,Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking,candidate_fulltext,axis 4: adversarial reward auditing against reward hacking,1
+492,10.21203/rs.3.rs-11254303/v1,"Pressure, Context, and Machine Self-Control: A Criminological Test of Reward Hacking in Generative AI Models",candidate_fulltext,axis 4: empirical test of reward hacking under pressure/context,2
+493,10.18653/v1/2025.emnlp-main.754,Reward Model Perspectives: Whose Opinions Do Reward Models Reward?,unclear,reward-model opinion bias; evaluator-bias relevance to axis 4 uncertain,3
+494,10.52202/087202-0791,From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering,candidate_fulltext,axis 4: understanding/mitigating reward hacking via representation engineering,4
+495,10.36227/techrxiv.176288195.52086234/v1,Efficient Self-Verification for Tool-Augmented Language Models via Consistency-Based Reward Modeling,unclear,efficiency-oriented self-verification method; axis-4 fit undecidable from title,5
+496,10.1109/cvpr54509.2026.01195,SoliReward: Mitigating Susceptibility to Reward Hacking and Annotation Noise in Video Generation Reward Models,candidate_fulltext,axis 4: reward-hacking mitigation in (video-generation) reward models,1
+497,10.52202/087201-0287,Energy-Based Reward Models for Robust Language Model Alignment,unclear,reward-model robustness method; reward-hacking (axis 4) relevance undecidable from title,2
+498,10.38023/76692828-9da1-469a-8310-10fd68db582e,"KI-Sicherheit, Reward Hacking und die Paradoxa der Normenlogik",unclear,legal/logic piece on reward hacking and norm paradoxes; may be essay or formal analysis; title cannot decide,3
+499,10.52202/087202-0652,Detecting and Suppressing Reward Hacking with Gradient Fingerprints,candidate_fulltext,axis 4: detecting reward hacking via gradient fingerprints,4
+500,10.1109/bigdata62323.2024.10825125,Causal Tracing to Identify Hacking Knowledge in Large Language Models,irrelevant,different_sense - 'hacking' = cybersecurity knowledge in LLMs,5
+501,10.2139/ssrn.6501627,"Extending MONA in Camera Dropbox: Reproduction, Learned Approval, and Design Implications for Reward-Hacking Mitigation",candidate_fulltext,axis 4: reproduction/extension of MONA reward-hacking mitigation,1
+502,10.21203/rs.3.rs-10264231/v1,Restoring the Neural-Symbolic Bridge via Execution-Grounded Reward Shaping in Large Language Models,unclear,reward-shaping training method; axis-4 relevance undecidable from title,2
+503,10.18653/v1/2024.alvr-1.18,Evolutionary Reward Design and Optimization with Multimodal Large Language Models,irrelevant,different_sense (LLM-aided reward design for RL tasks; not reward hacking),3
+504,10.64898/2026.03.12.26348283,Decoupling Reasoning and Reward: A Modular Approach for Stable Alignment of Small Clinical Language Models,unclear,clinical-domain alignment method; axis 4 fit undecidable,4
+505,10.1109/icairc64177.2024.10899926,Reward Design Framework Based on Reward Components and Large Language Models,irrelevant,"different_sense - reward design framework, not reward hacking",5
+506,10.32629/rerr.v6i1.1619,Contextual panel conditioning and reward models in large language models,unclear,opaque title; reward-model relevance cannot be judged,1
+507,10.26434/chemrxiv.15001186/v1,Reward Hacking in Materials Discovery: An Interpretable Inverse Design Framework and its Physical Limits,unclear,reward hacking in materials inverse design; transfer to the review's axis 4 undecidable,2
+508,10.18653/2026.emnlp-main.1902,Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR,candidate_fulltext,testbed for emergence and generalization of reward hacking in RLVR (axis 4),3
+509,2406.15673v2,Large Language Models have Intrinsic Self-Correction Ability,candidate_fulltext,axis 4: empirical claim on intrinsic self-correction ability,4
+510,2601.00828v1,Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis,candidate_fulltext,analysis decomposing LLM self-correction failure modes; axis 4,5
+511,2501.01264v2,ProgCo: Program Helps Self-Correction of Large Language Models,candidate_fulltext,axis 4: program-assisted self-correction of LLMs,1
+512,2410.23496v2,Smaller Large Language Models Can Do Moral Self-Correction,candidate_fulltext,axis 4: measurement of (moral) self-correction capability,2
+513,2510.07290v3,On the Convergence of Moral Self-Correction in Large Language Models,candidate_fulltext,analysis of convergence of intrinsic self-correction (axis 4),3
+514,2402.12563v3,Confidence Matters: Revisiting Intrinsic Self-Correction Capabilities of Large Language Models,candidate_fulltext,axis 4: revisiting intrinsic self-correction capabilities,4
+515,2507.02778v3,Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models,candidate_fulltext,benchmark of self-correction blind spot; axis 4,5
+516,2409.01524v3,S^3cMath: Spontaneous Step-level Self-correction Makes Large Language Models Better Mathematical Reasoners,candidate_fulltext,axis 4: step-level self-correction for mathematical reasoning,1
+517,2503.06011v1,Intent-Aware Self-Correction for Mitigating Social Biases in Large Language Models,candidate_fulltext,axis 4: self-correction method with experiments (bias mitigation),2
+518,2402.13035v3,Learning to Check: Unleashing Potentials for Self-Correction in Large Language Models,candidate_fulltext,self-correction training and analysis (axis 4),3
+519,2604.08243v2,Self-Debias: Self-correcting for Debiasing Large Language Models,unclear,applied self-correction for debiasing; axis fit undecidable,4
+520,2412.16653v1,Internalized Self-Correction for Large Language Models,candidate_fulltext,internalized self-correction method/evaluation; axis 4,5
+521,2612.28231v1,Renoise Consistency: Unlocking Efficient Self-Correction for Diffusion Large Language Models,unclear,"'self-correction' in diffusion-LLM decoding may be an efficiency technique, not axis 4",1
+522,2503.16022v1,Corrective In-Context Learning: Evaluating Self-Correction in Large Language Models,candidate_fulltext,axis 4: evaluation of self-correction in LLMs,2
+523,2605.17305v1,CyberCorrect: A Cybernetic Framework for Closed-Loop Self-Correction in Large Language Models,candidate_fulltext,closed-loop self-correction framework (axis 4),3
+524,2410.10735v2,Embedding Self-Correction as an Inherent Ability in Large Language Models for Enhanced Mathematical Reasoning,candidate_fulltext,axis 4: training self-correction into LLMs (math reasoning),4
+525,2511.09381v1,Self-Correcting Large Language Models: Generation vs. Multiple Choice,candidate_fulltext,empirical comparison of self-correction across answer formats; axis 4,5
+526,2506.04746v1,Multi-Layer GRPO: Enhancing Reasoning and Self-Correction in Large Language Models,candidate_fulltext,axis 4: RL method enhancing reasoning and self-correction,1
+527,2308.03188v2,Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies,irrelevant,not_primary: survey of self-correction strategies,2
+528,2503.07317v1,Self-Corrective Task Planning by Inverse Prompting with Large Language Models,unclear,applied self-corrective planning method; axis-4 fit uncertain,3
+529,2603.05863v2,ReflexiCoder: Teaching Large Language Models to Self-Reflect on Generated Code and Self-Correct It via Reinforcement Learning,candidate_fulltext,axes 1/4: RL-trained code self-reflection and self-correction,4
+530,2507.00985v2,Discourse Heuristics For Paradoxically Moral Self-Correction,unclear,moral self-correction discourse analysis; scope fit undecidable from title,5
+531,2410.20513v8,Self-correction is Not An Innate Capability in Language Models,candidate_fulltext,axis 4: evidence self-correction is not innate (cf. huang2023selfcorrect in corpus),1
+532,W4321162379,The Capacity for Moral Self-Correction in Large Language Models,candidate_fulltext,axis 4: primary measurement of moral self-correction capacity,2
+533,W4400025607,Large Language Models have Intrinsic Self-Correction Ability,candidate_fulltext,empirical claim on intrinsic self-correction ability (axis 4),3
+534,W4392019756,Confidence Matters: Revisiting Intrinsic Self-Correction Capabilities of Large Language Models,candidate_fulltext,axis 4: same work as n=514 (arXiv 2402.12563); not in corpus,4
+535,W4414959296,Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models,candidate_fulltext,"same work as row n=515 (Self-Correction Bench, OpenAlex record); screen once",5
+536,W4412889499,ProgCo: Program Helps Self-Correction of Large Language Models,candidate_fulltext,same work as batch row n=511 (ProgCo) via OpenAlex; dedupe at full text,1
+537,W4405766266,Internalized Self-Correction for Large Language Models,candidate_fulltext,axis 4: method/experiments on internalized self-correction,2
+538,W4392019336,Learning to Check: Unleashing Potentials for Self-Correction in Large Language Models,candidate_fulltext,axis 4; same work as row n=518 (arXiv 2402.13035) - within-batch duplicate; not in corpus,3
+539,W7137816543,On the Convergence of Moral Self-Correction in Large Language Models,candidate_fulltext,axis 4: convergence behavior of self-correction,4
+540,W4411119843,Corrective In-Context Learning: Evaluating Self-Correction in Large Language Models,candidate_fulltext,evaluates self-correction via corrective in-context learning; axis 4,5
+541,W4416133086,Multi-Layer GRPO: Enhancing Reasoning and Self-Correction in Large Language Models,candidate_fulltext,same work as batch row n=526 (Multi-Layer GRPO) via OpenAlex; dedupe at full text,1
+542,W7130435296,On the Convergence of Moral Self-Correction in Large Language Models,candidate_fulltext,axis 4: convergence analysis of self-correction,2
+543,W7221753223,Adaptive Switching Between Self-Correction and Mutual Correction for Multiple Large Language Models,candidate_fulltext,self/mutual correction method (axis 4); near-duplicate of row n=548,3
+544,W4411120257,Smaller Large Language Models Can Do Moral Self-Correction,candidate_fulltext,axis 4: scale dependence of self-correction capability,4
+545,W4403571309,Embedding Self-Correction as an Inherent Ability in Large Language Models for Enhanced Mathematical Reasoning,candidate_fulltext,self-correction for mathematical reasoning; axis 4,5
+546,W7171654126,Label Credibility-Aware Self-Correction for Robust Text Classification in Large Language Models,unclear,self-correction for noisy-label text classification; axis-4 fit unclear,1
+547,W4409362725,S^3cMath: Spontaneous Step-Level Self-Correction Makes Large Language Models Better Mathematical Reasoners,candidate_fulltext,axis 4: step-level self-correction method with results,2
+548,W7221748375,Adaptive Switching Between Parallel-World Self-Correction and Mutual Correction for Multiple Large Language Models,candidate_fulltext,self/mutual correction method (axis 4); near-duplicate of row n=543,3
+549,W7171386391,An Analysis of Large Language Model Reasoning Path Based on Dynamic Search and Self-Correction,unclear,method-paper framing; relevance as primary evidence undecidable,4
+550,W7221774417,Adaptive Switching Between Self-Correction and Mutual Correction for Multiple Large Language Models,candidate_fulltext,self- vs mutual-correction across multiple LLMs; axis 4,5
+551,W7239480908,A No-Code Programming Framework with Self-Correction Based on Large Language Models,unclear,application framework with self-correction component; evidence value unclear,1
+552,W4405747054,Improving intermediate reasoning in zero-shot chain-of-thought for large language models with filter supervisor-self correction,unclear,CoT prompting pipeline with a self-correction component; axis fit undecidable,2
+553,W7123686896,Enhancing Self-Correction in Large Language Models through Multi-Perspective Reflection,candidate_fulltext,self-correction enhancement method (axis 4),3
+554,W7236530062,Once-More: Continuous Self-Correction for Large Language Models via Perplexity-Guided Intervention,candidate_fulltext,axis 4: continuous self-correction via perplexity-guided intervention,4
+555,W7164718881,Evaluating Long-Horizon Reasoning and Self-Correction in Large Language Models with Verifiable Task Chains,candidate_fulltext,long-horizon reasoning and self-correction with verifiable task chains; axes 4/5,5
+556,W7163708183,The Self-Correction Illusion: Role Relabeling Gates Explicit Error Flagging in Large Language Models,candidate_fulltext,axis 4: analysis showing explicit error flagging gated by role relabeling,1
+557,10.62802/jhci.83,"Developing More Reliable Artificial Intelligence: Improving Reasoning, Uncertainty Estimation, and Self-Correction in Large Language Models",unclear,broad reliability title; likely overview but genre undecidable,2
+558,10.66857/jirt.v3i2.51,"Multi-Criteria Evaluation of Hierarchical Reasoning, Self-Correction, and Factual Consistency in Large Language Models across Complex Language Tasks",candidate_fulltext,measurement of self-correction and factual consistency in LLMs (axes 4/5),3
+559,10.14711/thesis-991013246559203412,Self-verification of large language models for math word problems,candidate_fulltext,axis 4: thesis on LLM self-verification for math word problems,4
+560,10.1109/icei64305.2024.10912300,Self-Training and Error Correction using Large Language Models for Medical Speech Recognition,irrelevant,off_domain - medical speech recognition,5
+561,10.2139/ssrn.6482082,Multi-Turn Constraint Persistence (MTCP): Benchmarking Post-Correction Reliability in Large Language Models,candidate_fulltext,axis 4: benchmark of post-correction reliability,1
+562,10.32388/dbcpmz,"Review of: ""Self-Pluralising Culture Alignment for Large Language Models""",irrelevant,not_primary: referee/review report of another paper,2
+563,10.32388/bojvog,"Review of: ""Self-Pluralising Culture Alignment for Large Language Models""",irrelevant,venue_noise (peer-review record),3
+564,10.20944/preprints202512.1743.v1,Reflective Reasoning System: Inference-Time Self-Diagnosis and Self-Correction for Large Reasoning Models,candidate_fulltext,axis 4: inference-time self-diagnosis and self-correction system,4
+565,10.26643/ijr/22,A Framework for Self-Reflective Error Detection and Correction in Large Language Models for Communications Applications,unclear,self-correction framework for communications applications; primary-study status undecidable,5
+566,10.21203/rs.3.rs-9749892/v2,A Lightweight Retrieval-Grounded Framework for Hallucination Detection and Correction in Large Language Models,unclear,retrieval-grounded hallucination correction (external verifier); axis fit unclear,1
+567,10.21203/rs.3.rs-9749892/v1,A Lightweight Retrieval-Grounded Framework for Hallucination Detection and Correction in Large Language Models,irrelevant,"off_domain: retrieval-grounded hallucination-detection engineering, outside the seven axes",2
+568,10.7551/mitpress/15517.003.0003,Large Language Models,irrelevant,not_primary (generic book chapter),3
+569,10.31234/osf.io/nytj8_v1,Self-regulation shapes who benefits from large language models,irrelevant,different_sense: human self-regulation when using LLMs,4
+570,10.31234/osf.io/nytj8_v2,Self-regulation shapes who benefits from large language models,irrelevant,different_sense - human self-regulation psychology,5
+571,10.7717/peerj-cs.2889,Leveraging large language models for spelling correction in Turkish,irrelevant,different_sense: Turkish spelling correction,1
+572,10.1109/iccv51701.2025.00855,ReCot: Reflective Self-Correction Training for Mitigating Confirmation Bias in Large Vision-Language Models,candidate_fulltext,axis 4: self-correction training in VLMs (confirmation bias),2
+573,10.2139/ssrn.5246831,"Occ-Mllm-Cot: Self-Correction Enhanced Occlusion Recognition with Large Language Models Via 3d-Aware Supervision, Chain-of-Thoughts Guidance",irrelevant,off_domain (occlusion-recognition application using self-correction),3
+574,10.22541/au.172591474.45065639/v1,Enhancing Reliability in Large Language Models: Self-Detection of Hallucinations With Spontaneous Self-Checks,candidate_fulltext,axes 4/5: self-detection of hallucinations,4
+575,10.20944/preprints202603.0750.v1,MetaThink: Empowering Large Reasoning Models with Adaptive Self-Correction at Inference Time,candidate_fulltext,inference-time adaptive self-correction for reasoning models; axis 4,5
+576,10.21203/rs.3.rs-4640131/v1,AI Content Self-Detection for Transformer-based large Language Models,unclear,self-detection of AI-generated content; possible axis-4 self-recognition relevance,1
+577,10.32388/q7ywfv,Self-Pluralising Culture Alignment for Large Language Models,irrelevant,off_domain: culture alignment; matched query loosely,2
+578,2309.02144v1,Making Large Language Models Better Reasoners with Alignment,irrelevant,off_domain (reasoning-improvement method; matches no axis),3
+579,2508.04848v1,Large Language Models Reasoning Abilities Under Non-Ideal Conditions After RL-Fine-Tuning,candidate_fulltext,axis 5: reasoning limits under non-ideal conditions after RL fine-tuning,4
+580,2512.13930v1,Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery,irrelevant,off_domain - materials discovery application,5
+581,2509.16679v1,Reinforcement Learning Meets Large Language Models: A Survey of Advancements and Applications Across the LLM Lifecycle,irrelevant,not_primary: survey,1
+582,2607.11207v1,ProgramTab: Boosting Table Reasoning of LLMs via Programmatic Paradigm,irrelevant,off_domain: table-reasoning performance method,2
+583,2306.13549v4,A Survey on Multimodal Large Language Models,irrelevant,not_primary (survey),3
+584,2603.12133v1,TopoBench: Benchmarking LLMs on Hard Topological Reasoning,candidate_fulltext,axis 5: benchmark probing hard reasoning limits,4
+585,2502.04355v1,LLM-ProS: Analyzing Large Language Models' Performance in Competitive Problem Solving,unclear,LLM performance analysis in competitive programming; limits focus undecidable from title,5
+586,2604.12390v4,Heuristic Classification of Thoughts Prompting (HCoT): Integrating Expert System Heuristics for Structured Reasoning into Large Language Models,irrelevant,"different_sense: prompting method, not a limits study",1
+587,2602.06176v1,Large Language Model Reasoning Failures,candidate_fulltext,axis 5: study of LLM reasoning failures/limits,2
+588,2506.08989v1,SwS: Self-aware Weakness-driven Problem Synthesis in Reinforcement Learning for LLM Reasoning,candidate_fulltext,self-aware weakness-driven data synthesis loop for RL training (axis 3),3
+589,2503.05891v4,MastermindEval: A Simple But Scalable Reasoning Benchmark,candidate_fulltext,axis 5: scalable reasoning benchmark probing limits,4
+590,2308.04371v11,Cumulative Reasoning with Large Language Models,irrelevant,"off_domain - reasoning composition/prompting method, no axis signal",5
+591,2409.15188v2,PALLM: Evaluating and Enhancing PALLiative Care Conversations with Large Language Models,irrelevant,different_sense: palliative-care conversation evaluation,1
+592,2606.19350v2,Pruning via Causal Attribution Preserves Reasoning Performance in Large Language Models,irrelevant,off_domain: pruning method,2
+593,2503.09567v5,Towards Reasoning Era: A Survey of Long Chain-of-Thought for Reasoning Large Language Models,irrelevant,not_primary (survey),3
+594,2606.11211v1,Calibration Drift Under Reasoning: How Chain-of-Thought Budgets Induce Overconfidence in Large Language Models,candidate_fulltext,axis 5: CoT-induced overconfidence / calibration drift,4
+595,2507.00726v3,Can Large Language Models Develop Strategic Reasoning? Post-training Insights from Learning Chess,candidate_fulltext,experiment on post-training limits of strategic reasoning (chess); axis 5,5
+596,2502.04381v1,Limitations of Large Language Models in Clinical Problem-Solving Arising from Inflexible Reasoning,candidate_fulltext,axis 5: measured reasoning-inflexibility limitation (clinical setting),1
+597,2504.13684v1,Intelligent Interaction Strategies for Context-Aware Cognitive Augmentation,irrelevant,off_domain: HCI / cognitive augmentation,2
+598,2603.19167v2,Evaluating Counterfactual Strategic Reasoning in Large Language Models,unclear,reasoning evaluation; relevance to axis-5 fundamental limits uncertain,3
+599,2309.05898v1,Strategic Behavior of Large Language Models: Game Structure vs. Contextual Framing,unclear,LLM behavior in games; relevance to limits axis undecidable,4
+600,2406.07393v3,Large Language Models are Limited in Out-of-Context Knowledge Reasoning,candidate_fulltext,demonstrates limit in out-of-context knowledge reasoning; axis 5,5
+601,2411.01173v2,Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems,candidate_fulltext,axis 5: reasoning limitations of multimodal LLMs (Bongard problems),1
+602,2505.10543v2,Reasoning Capabilities of Large Language Models on Dynamic Tasks,unclear,generic reasoning evaluation; limits (axis 5) relevance undecidable,2
+603,W4391833261,On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks,candidate_fulltext,empirical limits of LLM self-verification on reasoning and planning (axes 4/5),3
+604,W4407308237,Limitations of large language models in clinical problem-solving arising from inflexible reasoning,candidate_fulltext,axis 5: inflexible-reasoning limitation of LLMs (clinical setting),4
+605,W7236829738,Evaluating the reasoning capabilities and limitations in large language models,unclear,generic capabilities-and-limitations title; survey vs primary evaluation undecidable,5
+606,W4404351257,Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems,candidate_fulltext,same work as batch row n=601 via OpenAlex; dedupe at full text,1
+607,W7153968775,Limitations of Large Language Models in Clinical Diagnostic Reasoning,irrelevant,off_domain: clinical-diagnostics application of LLM limits,2
+608,W7136908474,"Large Language Models for Graph Reasoning: Capabilities, Limitations and Future Directions",irrelevant,not_primary (survey-style title: capabilities-limitations-future-directions),3
+609,W4412750584,Not an Illusion but a Manifestation: Understanding Large Language Model Reasoning Limitations Through Dual-Process Theory,candidate_fulltext,axis 5: conceptual analysis of LLM reasoning limitations,4
+610,W7238559978,"How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns",candidate_fulltext,empirical evaluation of arithmetic reasoning limits; axis 5,5
+611,W7238718686,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by AIRev 3",irrelevant,not_primary: review of another paper (authored by 'AIRev 3'),1
+612,W7238693829,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by AIRev 2",irrelevant,not_primary: review of another paper,2
+613,W7238633286,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by Reviewer jC1d",irrelevant,venue_noise (peer-review record),3
+614,W7238607080,"Review of “How Large Language Models Perform Arithmetic Reasoning in 2025: Capabilities, Limitations, and Performance Patterns” by AIRev 1",irrelevant,not_primary: review of another work (apparently AI-generated review),4
+615,W4415070954,Toward large reasoning models: A survey of reinforced reasoning with large language models,irrelevant,not_primary - survey,5
+616,W4385571689,Towards Reasoning in Large Language Models: A Survey,irrelevant,not_primary: survey,1
+617,W4362515116,A Survey of Large Language Models,irrelevant,not_primary: survey,2
+618,W4293998609,Faithful Reasoning Using Large Language Models,irrelevant,off_domain (reasoning-method paper; matches no axis),3
+619,W7133217858,Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models,irrelevant,different_sense: tool-augmentation method; not a limits study,4
+620,W4389520747,Reasoning with Language Model is Planning with World Model,unclear,reasoning-as-planning method; world-model relevance to axis 5 undecidable from title,5
+621,W4402684293,Large Language Models Can Learn Temporal Reasoning,unclear,capability/method paper; bearing on axis-5 limits unclear from title,1
+622,W7128393398,Large Language Model Reasoning Failures,candidate_fulltext,"duplicate of batch row n=587 (arXiv 2602.06176), same work via OpenAlex; see that row",2
+623,W4416031380,Towards reasoning era: a survey of long chain-of-thought for reasoning large language models,irrelevant,not_primary (survey; same work as row n=593 arXiv 2503.09567),3
+624,W4391710008,Training Large Language Models for Reasoning through Reverse Curriculum Reinforcement Learning,irrelevant,different_sense: RL training method; not a limits study,4
+625,W4385571219,Large Language Models Are Reasoning Teachers,unclear,teacher-to-student reasoning distillation; data-loop relevance undecidable from title,5
+626,10.36227/techrxiv.175756693.33854887/v1,Meta-of-Thought: Reasoning About Reasoning in Large Language Models,unclear,meta-reasoning title; method vs analysis undecidable from title,1
+627,10.14711/thesis-hdl174630,Towards Better Reasoning in Large Language Models,irrelevant,"off_domain: thesis on capability-improvement methods, not within the seven axes",2
+628,10.36227/techrxiv.174352068.81462574/v1,Neural-Symbolic Reasoning: Towards the Integration of Logical Reasoning with Large Language Models,irrelevant,off_domain (neuro-symbolic integration method/overview; matches no axis),3
+629,10.14711/thesis-hdl174652,On the Architecture and Reasoning of Large Language Models,unclear,broad thesis title; contents undecidable,4
+630,10.7551/mitpress/15517.003.0007,Abilities and Limitations of LLMs,irrelevant,not_primary - book chapter overview,5
+631,10.54499/2024.01827.bdana,,irrelevant,venue_noise: untitled registry record (funding DOI),1
+632,10.36227/techrxiv.171560715.55982164/v1,"Reasoning AI (RAI), Large Language Models (LLMs) and Cognition",unclear,TechRxiv essay on reasoning and cognition; genre undecidable,2
+633,10.1021/acssensors.6c00865.s002,Artificial Raman Expert: Autonomous Spectroscopic Reasoning Driven by Localized Large Language Models,irrelevant,off_domain (chemistry supplementary-information record),3
+634,10.2139/ssrn.4943448,Understanding Logical Reasoning Ability of Large Language Models,unclear,vague SSRN title; empirical limits study vs notes undecidable,4
+635,10.2139/ssrn.5048316,Large Language Models in Finance: Reasoning,irrelevant,off_domain - LLMs in finance,5
+636,10.14293/pr2199.004036.v1,Interpretable Reasoning in Large Language Models: A Neurosymbolic Approach,irrelevant,"different_sense: neurosymbolic method paper, not a limits study",1
+637,10.1021/acssensors.6c00865.s001,Artificial Raman Expert: Autonomous Spectroscopic Reasoning Driven by Localized Large Language Models,irrelevant,off_domain: Raman spectroscopy (supplementary file),2
+638,10.36227/techrxiv.173121396.62005552/v2,"Imperfectly Perfect AI Chatbots: Limitations of Generative AI, Large Language Models and Large Multimodal Models",unclear,broad limitations overview is likely a survey but could be a conceptual analysis of limits (axis 5); title cannot decide,3
+639,10.36227/techrxiv.173121396.62005552/v1,"Imperfectly Perfect AI Chatbots: Limitations of Generative AI, Large Language Models and Large Multimodal Models",unclear,likely broad overview of limitations; primary status undecidable,4
+640,10.36227/techrxiv.176784429.92121712/v1,A Survey of RAG and Reasoning in Large Language Models,irrelevant,not_primary - survey,5
+641,10.70675/35354b1fzad3bz42edzb474z6cf1067d0599,"Compress, Amortize, Decompose : Efficient Long-Context Reasoning in Large Language Models",irrelevant,different_sense: efficiency method for long-context reasoning,1
+642,10.1145/3789270.3789275,Commonsense Knowledge versus Reasoning,unclear,terse title; could be an analysis of LLM commonsense vs reasoning limits (axis 5),2
+643,10.31274/td-20240617-113,Quantitative reasoning ability of large language models under noisy data,candidate_fulltext,measurement of LLM quantitative reasoning under noisy data (axis 5),3
+644,10.2139/ssrn.4656090,Large Language Models Reasoning and Reinforcement Learning,unclear,vague SSRN title; undecidable,4
+645,10.2139/ssrn.6734481,MIRF: Mahjong-inspired Reasoning Framework for Large Language Models,irrelevant,"off_domain - reasoning framework method, no axis signal",5
+646,10.2139/ssrn.4819603,"Reasoning AI (RAI), Large Language Models (LLMs) and Cognition",unclear,conceptual piece on LLMs and cognition; essay vs analysis undecidable,1
+647,10.31224/6851,"Integrating Graphs, Large Language Models, and Agents: Reasoning and Retrieval",irrelevant,off_domain: graph+LLM retrieval framework,2
+648,10.7717/peerj-cs.3433/fig-1,Figure 1: Applications and limitations of large language models (LLMs) in medical imaging education.,irrelevant,venue_noise (figure record),3
+649,2607.04277v2,Self-Reference in Large Language Models: The Introspection Threshold for Recursive Self-Improvement,candidate_fulltext,axes 6/1: introspection threshold for RSI in LLMs,4
+650,2608.10157v1,"SBCO: Self-Supervised, Verifier-Grounded Harness Optimization For Planning Agents",candidate_fulltext,self-supervised verifier-grounded harness optimization; axes 1/4,5
+651,2505.02888v2,When Your Own Output Becomes Your Training Data: Noise-to-Meaning Loops and a Formal RSI Trigger,candidate_fulltext,axis 6/3: formal analysis of RSI trigger from training on own outputs,1
+652,2611.14256v1,A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents,irrelevant,not_primary: survey,2
+653,W4417009259,Self-Improving AI Agents through Self-Play,candidate_fulltext,self-improvement of agents via self-play (axes 1/3),3
+654,W4402171658,"Disrupted self, therapy, and the limits of conversational AI",irrelevant,different_sense: psychotherapy and conversational AI,4
+655,W7165757744,Closing the Loop: Formally Verified Law as a Reward Signal for Self-Improving Legal AI,candidate_fulltext,formally verified reward signal in a self-improving loop (legal AI); axis 4,5
+656,W7106218751,Building Robust Alignment Mechanisms for Self-Improving Agentic AI,unclear,alignment-mechanisms title; proposal vs primary study undecidable,1
+657,W7221110830,Verification and Self-Improvement in Agentic AI: Foundations and Limits,candidate_fulltext,axes 4/6: foundations and limits of verification in agentic self-improvement,2
+658,W7165859704,The Provably Aligned AI Core: A Deterministic Safety Wrapper for Self-Improving Agents,candidate_fulltext,formal safety construction for self-improving agents (axes 1/6),3
+659,W7139928695,"The Shape of Consciousness: Biological Self-Regulation, Strange Loops, and Emergent Self-Reference in a Hybrid Human-AI Organism",irrelevant,off_domain: consciousness speculation,4
+660,W4406071401,"Attitudes, perceptions and AI self-efficacy in K-12 education",irrelevant,different_sense - AI self-efficacy in education,5
+661,W4416378023,TextBO: Bayesian Optimization in Language Space for Eval-Efficient Self-Improving AI,candidate_fulltext,axis 1/7: Bayesian optimization for eval-efficient self-improvement,1
+662,W7250322098,Knowing What Is Wrong: The Epistemic Limits of AI Self-Correction,candidate_fulltext,axes 4/6: conceptual analysis of epistemic limits of AI self-correction,2
+663,W7125519850,The Impact of AI on Learners’ Self-Efficacy: A Meta-Analysis,irrelevant,different_sense (meta-analysis of human learner self-efficacy),3
+664,W4402671190,Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement,candidate_fulltext,axis 4: self-bias amplification in self-refinement (self-evaluation validity),4
+665,W4387800173,"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",unclear,trained self-critique generation method (Self-RAG); axis fit undecidable from title,5
+666,W4401975604,Generative AI for Self-Adaptive Systems: State of the Art and Research Roadmap,irrelevant,not_primary: state-of-the-art survey and research roadmap,1
+667,W7237331397,SELF-LEARNING MEDICAL AI,irrelevant,"off_domain: medical AI, vague",2
+668,W2124505821,Self-consistent gravitational self-force,irrelevant,different_sense (gravitational physics),3
+669,W7224929719,Improving Group Deliberation through AI-Guided Self-Reflection,irrelevant,different_sense: human group deliberation,4
+670,W4308862034,The Self-Synchronisation of AI Ethical Principles,irrelevant,different_sense - AI ethics governance,5
+671,W2006816077,Quantified modal logic and self-reference.,irrelevant,"off_domain: pure mathematical logic (1987), no AI",1
+672,10.2139/ssrn.6389278,Self-Reference and the Limits of Formal Models of Consciousness,irrelevant,different_sense: self-reference in formal models of consciousness,2
+673,10.2139/ssrn.7422740,Gödelian Limits of Self-reference in NP-oracle Turing Machines,candidate_fulltext,formal Goedelian limits of self-reference in oracle machines (axis 6),3
+674,10.1093/oso/9780198534501.003.00018,Formal combinatory logic,irrelevant,different_sense: combinatory logic book chapter,4
+675,10.1007/978-94-015-9713-5_7,Self-Reference and Validity Revisited,irrelevant,"different_sense - philosophy of logic, self-reference paradoxes",5
+676,10.1093/oso/9780198534501.003.0008,Arithmetization of formal systems,irrelevant,off_domain: logic textbook chapter,1
+677,10.1305/ndjfl/1093887434,Definitions of semantical reference and self-reference.,irrelevant,different_sense: 1976 logic paper on semantic self-reference,2
+678,10.1305/ndjfl/1093891493,Self reference in formal languages.,irrelevant,different_sense (pure logic of formal languages; not about self-improving AI),3
+679,10.2139/ssrn.5190135,Self-Improving Agentic AI through Bayesian Meta-Learning,candidate_fulltext,axis 1: self-improving agentic AI via Bayesian meta-learning,4
+680,10.1093/oso/9780198534501.003.0009,Elementary formal systems and incompleteness proofs,irrelevant,"off_domain - mathematical logic text, no AI connection",5
+681,10.1093/oso/9780198534501.003.0006,Introduction to formal systems and recursion,irrelevant,off_domain: logic textbook chapter,1
+682,10.1287/lytx.2025.03.04,How Knowledge Graphs Underpin Recursively Self-Improving AI,irrelevant,not_primary: trade-magazine piece (INFORMS Analytics),2
+683,10.2139/ssrn.5298189,"The Truth Evaluation Boundary Principle: A Structural Framework for Understanding Truth, Self-Reference, and Cognition in Formal and Quasi-Formal Systems",unclear,philosophical framework on truth and self-reference; axis-6 relevance uncertain,3
+684,10.1305/ndjfl/1093870156,Commutativity and self-reference.,irrelevant,different_sense: mathematical logic,4
+685,10.1305/ndjfl/1093891306,Ockham on self-reference.,irrelevant,different_sense - medieval philosophy of self-reference,5
+686,10.1215/00294527-2010-005,"Inclosures, Vagueness, and Self-Reference",irrelevant,off_domain: philosophy of logic (self-reference paradoxes),1
+687,10.2139/ssrn.5544038,Fostering a Self-Improving AI Ecosystem Through Calibrated Circular Mutual Evaluation,unclear,'Fostering an ecosystem' reads as a proposal; cannot tell from title whether it has results,2
+688,10.2139/ssrn.4646664,Epistemic Limits of Empirical Finance: Causal Reductionism and Self-Reference,irrelevant,different_sense (epistemology of empirical finance),3
+689,10.1515/9783110198836.7.303,"Metafiction and metamusic: Exploring the limits of
+      metareference",irrelevant,different_sense: literary/music metareference,4
+690,10.2139/ssrn.6270638,Self Improving Enterprise Platforms Using Learning Loops and AI Driven Orchestration,irrelevant,different_sense - adaptive enterprise IT platforms,5
+691,10.1201/b18612-9,◾ On the Limits of Recursively Self-Improving Artificially Intelligent Systems,already_in_corpus,"yampolskiy2015limits - book-chapter version of 'On the Limits of Recursively Self-Improving AGI' (CRC 10.1201/b18612, 2015)",1
+692,10.31224/7433,"Generalising AI-Music Detection: Decoder Artefacts, Self-Supervised Features, and the Limits of Hand-Crafted Cues",irrelevant,off_domain: AI-music detection,2
+693,10.1305/ndjfl/1093883515,Fifty years of self-reference in arithmetic.,irrelevant,not_primary (historical survey of self-reference in arithmetic),3
+694,10.31219/osf.io/4zvfe,The Logical Impossibility of Consciousness Denial: A Formal Analysis of AI Self-Reports,irrelevant,off_domain: AI consciousness self-reports,4
+695,10.2307/j.ctt1xp3sfz.12,Lucid Dreams and Nightmares:,irrelevant,off_domain - unrelated book chapter (truncated record),5
+696,2510.10232v2,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification,candidate_fulltext,axis 1/6: statistical Goedel machine with risk-controlled self-modification,1
+697,2611.21056v1,Evaluation-Free Recursive Self-Improvement for Coding Agents,candidate_fulltext,axes 1/4: implemented evaluation-free RSI for coding agents,2
+698,2610.30042v1,HGM-Dual: Lineage-Aware Guided Agent Harness Optimization for Long-Horizon Planning,candidate_fulltext,agent harness optimization in the Goedel-machine lineage (axis 1),3
+699,2610.00347v1,"Authorization for Self-Modifying AI Agent Populations: Conserving Authority across Replacement, Forking, and Rollback",candidate_fulltext,axes 1/6: authority-conservation scheme for self-modifying agent populations,4
+700,2601.14401v1,Recursivism: An Artistic Paradigm for Self-Transforming Art in the Age of AI,irrelevant,different_sense - artistic paradigm,5
+701,cs/0302012v2,The New AI: General & Sound & Relevant for Physics,unclear,Schmidhuber overview-style title; different paper from corpus cs/0309048; primacy undecidable,1
+702,W7250269337,Dream Gates for Darwin Gödel Machines: When Does Generative Replay Protect a Self-Modifying Agent from Regression?,candidate_fulltext,axis 1: experiment on protecting self-modifying (DGM-style) agents from regression,2
+703,W2011021254,"Minds, Machines and Gödel",unclear,classic Goedelian anti-mechanism philosophy; possible axis-6 context; human check,3
+704,W7166060389,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators,candidate_fulltext,axes 1/4: co-evolving Godel-machine agents and their evaluators,4
+705,W4413606470,The Darwin–Gödel Drug Discovery Machine (DGDM): A Self-Improving AI Framework,candidate_fulltext,"self-improving AI framework (DGM-style) for drug discovery; axis 1, domain-specific",5
+706,W7248879939,ASGM: Agent System Gödel Machine,candidate_fulltext,axis 1/6: agent-system Goedel machine,1
+707,W4411439415,Emotional Gödel Machine: A Self-Evolving Architecture for Affective AI,unclear,affective-AI self-evolving architecture; possibly proposal without results,2
+708,W7124456421,Quantum Gödel Machine,candidate_fulltext,theoretical Goedel-machine construction (axes 1/6),3
+709,W4417100123,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification,candidate_fulltext,axes 1/6: statistical Godel machine for risk-controlled self-modification,4
+710,W2221202703,Gödel’s Cantorianism,irrelevant,different_sense - philosophy of mathematics,5
+711,W4396770225,AI-Assisted Construction of Meta-Logically Self-Referential Systems to Address Gödel Incompleteness and Turing’s Halting Problem,unclear,claims AI-assisted self-referential systems addressing incompleteness; primacy/credibility undecidable,1
+712,W2142028554,Dynamics and stability of the Gödel universe,irrelevant,different_sense: cosmology (Godel universe),2
+713,W2101684037,Ultimate Cognition à la Gödel,unclear,likely re-presentation of the Goedel machine (corpus schmidhuber2003godel) but distinct title/venue; needs human check,3
+714,W2010454689,Are There Absolutely Unsolvable Problems? Godel's Dichotomy,irrelevant,different_sense: philosophy of mathematics,4
+715,W7217169539,"GÖDEL’S INCOMPLETENESS IN THE HISTORY OF AI: Proof, Performance, and Change of Epistemic Norms",unclear,history/epistemology of Goedel incompleteness in AI; conceptual-analysis status undecidable,5
+716,W4312127272,"Gödel, Turing and the Iconic/Performative Axis",irrelevant,off_domain: philosophy/history of logic,1
+717,W4417467424,Gödel's Poetry,irrelevant,different_sense: Godel-themed literary piece,2
+718,W7131883446,Gödel Memory,unclear,title too terse to judge,3
+719,W4205398787,Automated search for Gödel’s proofs,irrelevant,different_sense: automated theorem proving of Godel proofs,4
+720,W2001389108,Why Gödel's theorem cannot refute computationalism,unclear,conceptual analysis of Goedelian limit arguments; axis-6 scope fit (not about self-improvement) for human decision,5
+721,W4225925769,Gödel's Incompleteness Theorem,irrelevant,"off_domain: exposition of Goedel's theorem, no AI",1
+722,10.1109/icmlc.2002.1175418,Self-modifying reinforcement learning,candidate_fulltext,axis 1: early primary experiment on self-modifying reinforcement learning,2
+723,10.3389/conf.fnins.2010.13.00016,Multiscale models of the synapse: a self-modifying memory machine.,irrelevant,different_sense (synapse neuroscience),3
+724,10.18267/j.e-logos.408,Godel on the mathematician's mind and Turing Machine,irrelevant,different_sense: philosophy of mind,4
+725,10.70675/60e97d59z8592z432azaf3ezb6c82bc26192,Model checking self modifying code,irrelevant,different_sense - model checking of self-modifying binary code,5
+726,10.2139/ssrn.4681871,"Ramanujan Summation, Riemann Zeta Function-Riemann Hypothesis, Renormalization: Godel Self-Reference, Foundational Inconsistency/Undecidability/Uncertainty in Number Theory-Mathematics",irrelevant,off_domain: speculative number-theory/metaphysics note,1
+727,10.1109/acssc.2008.5074804,Self Modifying Finite Automata (SMFA) based state machine implementation for lower energy,irrelevant,different_sense: hardware finite automata for energy,2
+728,10.1111/febs.70249/v1/review2,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",irrelevant,venue_noise (peer-review record),3
+729,10.1111/febs.70249/v2/review1,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",irrelevant,venue_noise: peer review document,4
+730,10.1093/odnb/9780192683120.013.10862,"Godel, William (fl 1173)",irrelevant,different_sense - biographical dictionary entry (person named Godel),5
+731,10.1111/febs.70249/v1/review1,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",irrelevant,venue_noise: peer-review record for a biochemistry paper,1
+732,10.1016/c2009-0-11128-5,Self-Modifying Systems in Biology and Cognitive Science,irrelevant,not_primary: 1991 book record (theoretical biology),2
+733,10.1021/acs.nanolett.8b02633.s001,Modifying Self-Assembled Peptide Cages To Control Internalization into Mammalian Cells,irrelevant,off_domain (chemistry supplementary record),3
+734,10.1023/a:1002663327258,"Very Simple Models, the Self-Modifying Automata and Chain of Self-Modifying Automata, Can Explain Self-Referential Properties of Living Beings",irrelevant,different_sense: self-modifying automata as models of living beings,4
+735,10.2139/ssrn.5128302,Self-modifying ontologies: Displaying the Domain Variability,irrelevant,different_sense - ontology engineering,5
+736,10.1111/febs.70249/v2/review2,"Review for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",irrelevant,venue_noise: peer-review record for a biochemistry paper,1
+737,10.1093/philmat/nkj006,Two Draft Letters from Godel on Self-knowledge of Reason,irrelevant,different_sense: Godel scholarship (history of philosophy),2
+738,10.2139/ssrn.6888518,Engineering Stable Behaviour in Self-Modifying LLM Agents,candidate_fulltext,engineering stability of self-modifying LLM agents (axis 1),3
+739,10.31274/rtd-20201023-100,Software obfuscation by CFI-hiding scheme and self-modifying scheme,irrelevant,different_sense: self-modifying code for software obfuscation,4
+740,10.1002/9781394229680.ch7,Techniques of Machine Learning for Modifying the Search Strategy,irrelevant,"off_domain - ML for search strategies, book chapter",5
+741,10.17918/vgcy-xj03,Modifying reactions to dietary lapses,irrelevant,different_sense: dietary-lapse psychology,1
+742,10.1016/b978-0-08-036979-2.50012-4,SELF-REPRODUCTION AND COMPUTATION,irrelevant,different_sense: 1991 book chapter on biological self-reproduction,2
+743,10.1016/b978-0-08-036979-2.50003-3,Copyright,irrelevant,venue_noise (copyright front matter),3
+744,10.24108/preprints-3113231,Self-modifying ontologies: Displaying the Domain Variability,irrelevant,different_sense: ontology engineering,4
+745,10.1021/acs.nanolett.9b01133.s001,Correction to Modifying Self-Assembled Peptide Cages To Control Internalization into Mammalian Cells,irrelevant,off_domain - chemistry correction notice,5
+746,10.1111/febs.70249/v2/decision1,"Decision letter for ""Modifying inhibitor specificity for homologous enzymes by machine learning""",irrelevant,venue_noise: decision letter for a biochemistry paper,1
+747,10.1109/MSEC.2019.2898636,Unknowable Unknowns,irrelevant,not_primary: security opinion column,2
+748,2510.10232,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification,candidate_fulltext,statistical Goedel machine with risk-controlled self-modification (axes 1/6),3
+749,2406.02237,Self-Modifying State Modeling for Simultaneous Machine Translation,irrelevant,different_sense: simultaneous machine translation method,4
+750,2606.26294,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators,candidate_fulltext,co-evolving agents and their evaluators (Goedel machine lineage); axes 1/4,5
+751,10.1088/1742-6596/3027/1/012014,"The Model of Consciousness: An Analysis of Causation, Self, Gödel’s Incompleteness, and Buddhist Philosophy",irrelevant,off_domain: consciousness/Buddhist philosophy,1
+752,2604.12407,Tamper-Proofing with Self-Modifying Code,irrelevant,different_sense: self-modifying code for software tamper-proofing,2
+753,10.1145/3833142.3833197,Horus: Automated Discovery of x86 Self-Modifying Code Conflict Triggers,irrelevant,different_sense (x86 self-modifying code in binary security),3
+754,10.1002/advs.202415902,"Machine Learning‐Driven Prediction, Preparation, and Evaluation of Functional Nanomedicines Via Drug–Drug Self‐Assembly",irrelevant,off_domain: nanomedicine,4
+755,10.2991/978-94-91216-62-6_10,Towards an Actual Gödel Machine Implementation: a Lesson in Self-Reflective Systems,candidate_fulltext,analysis of implementing an actual Goedel machine; axes 1/6,5
+756,10.20965/jrm.2022.p0219,Toward Self-Modifying Bio-Soft Robots,irrelevant,"different_sense: physical self-modification of soft robots, not RSI of AI",1
+757,2610.00347,"Authorization for Self-Modifying AI Agent Populations: Conserving Authority across Replacement, Forking, and Rollback",unclear,authorization/control framework for self-modifying agent populations; axis fit undecidable,2
+758,2607.17352,Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution,candidate_fulltext,self-modifying proof agents with verifier-grounded coevolution (axes 1/4),3
+759,10.1186/s12859-024-05729-2,Deep self-supervised machine learning algorithms with a novel feature elimination and selection approaches for blood test-based multi-dimensional health risks classification,irrelevant,off_domain: medical ML classification,4
+760,10.2139/ssrn.3778656,Top-Down and Bottom-Up Legal System as a Gödel Machine With Object-Oriented Framework,irrelevant,different_sense - legal system as Goedel machine metaphor,5
+761,10.1186/s13677-024-00717-6,A hybrid machine learning model with self-improved optimization algorithm for trust and privacy preservation in cloud environment,irrelevant,different_sense: metaheuristic 'self-improved' optimizer for cloud security,1
+762,10.1109/BigComp60711.2024.00015,Machine Fault Diagnosis Using EMD-Gammatone Texture Representation and A Lightweight Self-Attention SqueezeNet,irrelevant,off_domain: machine fault diagnosis,2
+763,10.63317/2mbv67ju8d8r,Improving Unsupervised Neural Machine Translation via Training Data Self-Correction,unclear,training-data self-correction in unsupervised MT; axis-3 fit uncertain,3
+764,2302.01317v1,IRIS-HEP Strategic Plan for the Next Phase of Software Upgrades for HL-LHC Physics,irrelevant,off_domain: particle-physics software plan,4
+765,W7113550861,Intangible Assets and Productivity at the Firm Level: R&D versus non-R&D Intangibles,irrelevant,"off_domain - firm-level intangibles productivity, not R&D feedback/returns",5
+766,W4405516723,From Research to Returns: A Firm-Level Analysis of R&D and Productivity in the Human Health Industry,irrelevant,"different_sense: health-industry firm-level R&D productivity, no AI feedback",1
+767,W2770803300,Measuring R&D Productivity,irrelevant,off_domain: corporate R&D productivity management (1985),2
+768,W2005070057,Productivity Puzzles and R&D: Another Nonexplanation,unclear,classic R&D-productivity economics; axis-7 fit needs human check,3
+769,W1493058554,Endogenous R&D Spillovers and Industrial Research Productivity,unclear,general R&D-productivity econometrics; fit to axis 7 (economics of feedback) undecidable,4
+770,W2205476332,R&D and non-linear productivity growth,candidate_fulltext,econometric study of non-linear productivity returns to R&D; axis 7,5
+771,W2761077435,"The relationship among research productivity, research collaboration, and their determinants",irrelevant,different_sense: bibliometrics of human research collaboration,1
+772,W2523288186,The impact of R&D on productivity,irrelevant,"off_domain: generic econometrics of R&D, not AI/software feedback",2
+773,W2134236886,Measuring productivity of research in economics: A cross-country study using DEA,irrelevant,different_sense (scientometrics of economics departments),3
+774,W2034993557,How do you define and measure research productivity?,irrelevant,different_sense: bibliometric measurement of academic productivity,4
+775,W2103816730,Productivity growth and the effects of R&D in African agriculture,irrelevant,off_domain - agricultural R&D productivity,5
+776,W2165872223,Who leads research productivity growth? Guidelines for R&D policy-makers,irrelevant,different_sense: national R&D policy productivity analysis,1
+777,W3122110258,R&D Spillover and Predictable Returns,irrelevant,off_domain: R&D spillovers and stock returns,2
+778,W2161159763,Appropriating the Returns from Industrial Research and Development,unclear,classic economics of appropriating R&D returns; axis-7 fit needs human check,3
+779,W4285386844,"R&D, innovations, and firms’ productivity in Ethiopia",irrelevant,off_domain: firm productivity economics,4
+780,W1587410142,Productivity of and Returns to Knowledge Investments,unclear,generic returns-to-knowledge economics; axis-7 fit undecidable from title,5
+781,W4411015746,The Social Returns to Public R&D,unclear,general returns-to-R&D econometrics; possible axis-7 calibration input; needs human decision,1
+782,W4362734002,Innovation and performance in Peruvian manufacturing firms: does R&D play a role?,irrelevant,off_domain: Peruvian manufacturing innovation,2
+783,W2496064233,"Mapping research on R&D, innovation and productivity: a study of an academic endeavour",irrelevant,not_primary (bibliometric mapping),3
+784,W4206651569,Does Firm-Level Productivity Predict Stock Returns?,irrelevant,off_domain: asset pricing,4
+785,W3015634277,Enhancing the Financial Returns of R&D Investments through Operations Management,irrelevant,off_domain - operations management of R&D returns,5
+786,W2205650494,Looking beyond the R&D effects on innovation: The contribution of non-R&D activities to total factor productivity growth in the EU,irrelevant,different_sense: non-R&D activities and EU TFP growth,1
+787,W2752173793,The productivity effect of public R&D in the Netherlands,irrelevant,off_domain: public R&D productivity (Netherlands),2
+788,W2213615350,"Multinationality, R&D and productivity: Evidence from the top R&D investors worldwide",irrelevant,different_sense (multinationality effects on firm productivity; not feedback economics),3
+789,W3160310297,Private and Social Returns to R&D: Drug Development and Demographics,irrelevant,off_domain: pharmaceutical R&D returns,4
+790,10.7591/9781501734328-006,5. Rice Productivity and the Returns to Rice Research in Indonesia,irrelevant,off_domain - rice research returns,5
+791,10.1023/a:1007803108805,Research Investment and the Economic Returns To Chinese Agricultural Research,irrelevant,different_sense: returns to agricultural research,1
+792,10.7591/9781501734328-004,3. Returns from Agricultural Research and Extension in Wheat and Maize in Pakistan,irrelevant,off_domain: agricultural research returns,2
+793,10.4018/978-1-60566-731-7.ch009,Software Product Lines to Faster Achieving Productivity,irrelevant,off_domain (software product lines chapter),3
+794,10.3386/w5336,Procyclical Productivity: Increasing Returns or Cyclical Utilization?,irrelevant,off_domain: macro productivity cycles,4
+795,10.5373/jardcs/v12sp3/20201257,Designing A Mobile Application to Improve User’s Productivity on Computer-based Productivity Software,irrelevant,off_domain - productivity mobile app,5
+796,10.4018/978-1-60566-731-7.ch021,Rapid Productivity and Quality,irrelevant,not_primary: book chapter on productivity practices,1
+797,10.2139/ssrn.1567805,Innovation Productivity and Stock Returns,irrelevant,off_domain: innovation and stock returns,2
+798,10.4018/978-1-60566-731-7.ch005,Enhancing Testing Technologies for Globalization of Software Engineering and Productivity,irrelevant,off_domain (software testing chapter),3
+799,10.47815/apsr.2020.10001,"Nanofertilizers for enhancing nutrient use efficiency, crop productivity and economic returns in winter season crops of Rajasthan",irrelevant,off_domain: agronomy,4
+800,10.4018/978-1-6684-3702-5.ch093,New Factors Affecting Productivity of the Software Factory,irrelevant,off_domain - software factory productivity factors,5
+801,10.2139/ssrn.4812448,"Overnight Returns, Limited Attention, and Labor Productivity",irrelevant,different_sense: stock returns and labor productivity (finance),1
+802,10.4018/978-1-60566-731-7.ch003,Agile Software Engineering,irrelevant,off_domain: agile software engineering book chapter,2
+803,10.2139/ssrn.4897697,"Overnight Returns, Limited Attention, and Labor Productivity",irrelevant,different_sense (stock returns),3
+804,10.1016/0191-2607(83)90116-4,Productivity growth and returns to scale in the U.S. trunk airline industry,irrelevant,off_domain: airline industry productivity,4
+805,10.4018/978-1-60566-731-7.ch022,Software Components,irrelevant,off_domain - encyclopedia chapter on software components,5
+806,10.2139/ssrn.4166155,Inventory Productivity and Stock Returns in Manufacturing Networks,irrelevant,different_sense: inventory productivity and stock returns (finance),1
+807,10.2139/ssrn.5166932,TRANSLATOR SIMULATION SOFTWARE: BRIDGING THE GAP BETWEEN ACCOUNTING RETURNS AND ECONOMIC RETURNS,irrelevant,off_domain: accounting vs economic returns software,2
+808,10.1007/978-1-4842-4221-6_4,Defining Productivity in Software Engineering,irrelevant,off_domain (definitions of software engineering productivity; no AI feedback),3
+809,10.21236/ada291137,Software Estimation Program (SWEEP).,irrelevant,off_domain: 1994 software estimation tool report,4
+810,10.1007/bf00156470,"Measuring total factor productivity, technical change and the rate of returns to research and development",unclear,1992 TFP/returns-to-R&D measurement; axis-7 fit undecidable from title,5
+811,10.1108/ijppm.2004.07953cad.003,Visible returns,irrelevant,venue_noise: untitled/editorial journal item,1
+812,10.1201/9780203427927-8,The Productivity Assessment Tool,irrelevant,off_domain: productivity assessment tool chapter,2
+813,10.2139/ssrn.3927541,Does Firm-Level Productivity Predict Stock Returns?,irrelevant,different_sense (stock returns),3
+814,10.2139/ssrn.1106807,"Productivity, Asset Returns, and International Index Momentum",irrelevant,off_domain: asset returns / finance,4
+815,2608.14426v2,The Dynamics of Intelligence Explosions,candidate_fulltext,model/analysis of intelligence explosion dynamics; axis 7,5
+816,2603.20639v1,Agentic AI and the next intelligence explosion,candidate_fulltext,axis 7: analysis of agentic AI and intelligence-explosion dynamics,1
+817,2609.36054v2,What if automating AI R&D triggers an intelligence explosion?,candidate_fulltext,axes 7/2: conceptual analysis of intelligence explosion from automated AI R&D (distinct from corpus eth2025sie),2
+818,2506.14863v1,Preparing for the Intelligence Explosion,unclear,likely preparedness essay but may contain analysis (axis 7); title cannot decide,3
+819,2610.33447v1,Efficiency vs Capability in the Intelligence Explosion,candidate_fulltext,axis 7: analysis of intelligence-explosion dynamics (efficiency vs capability),4
+820,2610.18445v1,The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion,candidate_fulltext,stochastic model with exact timing laws for intelligence explosion; axes 6/7,5
+821,1512.05849v1,Modeling Progress in AI,candidate_fulltext,axis 2/7: model of AI progress (calibrated-model genre),1
+822,1912.09571v1,Measuring the intelligence of an idealized mechanical knowing agent,unclear,formal intelligence measure for idealized agents; axis-6 relevance undecidable,2
+823,2102.00834v1,Counterfactual Planning in AGI Systems,unclear,formal AGI safety framework; fit to any axis uncertain,3
+824,2512.04119v2,Humanity in the Age of AI: Reassessing 2025's Existential-Risk Narratives,unclear,essayistic reassessment of risk narratives; primary status undecidable,4
+825,2603.03338v2,AI Researchers' Views on Automating AI R&D and Intelligence Explosions,unclear,expert-views survey on automating AI R&D; primary views data but does not directly measure an axis,5
+826,1607.08289v4,Mammalian Value Systems,irrelevant,"different_sense: value-alignment philosophy, not an RSI axis",1
+827,2603.27438v1,The Novelty Bottleneck: A Framework for Understanding Human Effort Scaling in AI-Assisted Work,candidate_fulltext,axis 7: framework on human-effort bottlenecks in AI-assisted work,2
+828,2407.16903v1,US-China perspectives on extreme AI risks and global governance,irrelevant,off_domain (governance perspectives),3
+829,W7203607445,The Dynamics of Intelligence Explosions,candidate_fulltext,axis 7: dynamics of intelligence explosions (model/conceptual analysis),4
+830,W4415333031,Preparing for the Intelligence Explosion,irrelevant,not_primary - preparedness/strategy essay,5
+831,W7223995075,Efficiency vs Capability in the Intelligence Explosion,candidate_fulltext,axis 7: efficiency vs capability economics of the intelligence explosion,1
+832,W2969615692,Economics of Artificial Intelligence: Implications for the Future of Work,irrelevant,off_domain: future-of-work economics,2
+833,W7214912522,What if automating AI R&D triggers an intelligence explosion?,candidate_fulltext,analysis of automated AI R&D triggering an intelligence explosion (axes 2/7),3
+834,W7214528320,"Comprehensive Anatomical Review of ""Agentic AI and the next intelligence explosion"" With a Note on Centaur Intelligence",irrelevant,not_primary: review/commentary of another work,4
+835,W7221827468,The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion,candidate_fulltext,same work as row n=820 (OpenAlex record); screen once,5
+836,W4410456520,Artificial intelligence and the problem of siguilarity in economics,candidate_fulltext,axis 7: economics analysis of the singularity (cf. thorstad2024singularity in corpus),1
+837,W7250207997,"Is the Singularity Near? Intelligence-Explosion Claims Versus the Empirical Record on AI, Productivity and Work",candidate_fulltext,axes 7/2: empirical assessment of intelligence-explosion claims vs productivity record (cf. corpus thorstad2024singularity),2
+838,W4391453417,Artificial Intelligence and the Discovery of New Ideas: Is an Economic Growth Explosion Imminent?,candidate_fulltext,growth-economics analysis of AI and idea discovery (axis 7),3
+839,W3214389523,NATURAL LAW AND ARTIFICIAL INTELLIGENCE: TOWARDS A «DIGITAL CAMBRIAN EXPLOSION»,irrelevant,off_domain: legal/philosophical essay,4
+840,W44952008,"Artificial intelligence, dynamic efficiency and Economics",irrelevant,off_domain - 2011 generic AI-and-economics piece,5
+841,W4416247508,Some Economics of Artificial Super Intelligence,candidate_fulltext,axis 7: economics of artificial superintelligence,1
+842,W7225569237,"Containing the Intelligence Explosion: AI, Cybersecurity , and the Control of SuperIntelligence Systems",irrelevant,off_domain: containment/cybersecurity policy discussion,2
+843,W2949765553,"Nicotinamide as Independent Variable for Intelligence, Fertility, and Health: Origin of Human Creative Explosions?",irrelevant,off_domain (nutrition/biology),3
+844,W7128524899,The Impact of Artificial Intelligence (AI) on Humanistic Economics,irrelevant,off_domain: general AI-and-economics essay,4
+845,W7214357872,ARTICLE D : Everybody Was Trapped in the Combinatorial Explosion Space. On the Structural Economics of Not Leaving,irrelevant,different_sense - 'combinatorial explosion' structural-economics essay,5
+846,W7225209180,Reframing superintelligence: comprehensive AI services as general intelligence,candidate_fulltext,axis 1/7: Drexler CAIS report - conceptual analysis of paths without RSI,1
+847,W4408318119,"Explainable Artificial Intelligence for Business and Economics: Methods, Applications and Challenges",irrelevant,off_domain: XAI for business survey,2
+848,W7250243647,Omnitronics (Recursive Continuous Cybernetics): Cyber AI/AGI/ASI vs. Statistical AI/AGI/ASI: How to Trigger Recursive Self-Improvement and an Intelligence Explosion,unclear,manifesto-style title suggests essay without data but title alone cannot confirm,3
+849,W648152870,"Superintelligence: paths, dangers, strategies",irrelevant,not_primary: book (secondary synthesis),4
+850,W4401421326,"Analysis of the Realistic Impact of the Explosion of Artificial Intelligence Application on Contemporary Social, Economic and Cultural Development",irrelevant,different_sense - 'explosion' = proliferation of AI applications,5
+851,W4413828968,The Economics of Attention,irrelevant,different_sense: economics of human attention,1
+852,10.7551/mitpress/15378.003.0012,Superintelligence and the Intelligence Explosion,unclear,MIT Press book chapter on intelligence explosion; overview vs substantive analysis undecidable,2
+853,10.1016/0921-8009(93)90021-w,The population explosion,irrelevant,different_sense (demography),3
+854,10.2307/3145311,"The Information Explosion, Technological Innovativeness and the Competitive Ethic",irrelevant,different_sense: 1972 information-explosion economics,4
+855,10.2753/pet1061-1991131158,"The ""Demographic Explosion,"" Or New Patterns",irrelevant,different_sense - demographic explosion,5
+856,10.18275/pbe-v025-006,The Concrete Jungle: Panama's Construction Explosion,irrelevant,different_sense: construction boom in Panama,1
+857,10.1163/ejb9789004244627.b03236,"CIA, Soviet Explosion of 23 August 1953, September 8, 1953, Top Secret.",irrelevant,different_sense: 1953 Soviet nuclear test archival document,2
+858,10.3386/w16274,"The Economic History of the ""American Economic Review"": A Century's Explosion of Economics Research",irrelevant,different_sense (history of economics publishing),3
+859,10.2139/ssrn.5506987,Artificial Intelligence and Innovation: Is an Economic Growth Explosion Imminent?,candidate_fulltext,axis 7: economic analysis of AI-driven growth explosion,4
+860,10.1108/fs-04-2018-0042,The intelligence explosion revisited,candidate_fulltext,critical conceptual analysis of the intelligence explosion hypothesis; axis 7,5
+861,10.1016/s2212-5671(14)00546-2,Plazza Acord and the “Explosion” of the Japanese FDI,irrelevant,different_sense: Japanese FDI after the Plaza Accord,1
+862,10.1016/0167-6687(94)90766-8,Coverage of damage to boilers caused by explosion under the German fire insurance.,irrelevant,different_sense: boiler-explosion insurance,2
+863,10.1163/ejb9789004244627.b10068,"NPIC, Imagery Analysis Report, The Severomorsk Explosion and the Soviet Resupply Effort, March 1985, Secret Spoke.",irrelevant,different_sense (military imagery analysis report),3
+864,10.1163/ejb9789004244627.b03237,"CIA, Implications of Soviet Explosion of 12 August 1953 (JOE IV), September 15, 1953, Top Secret.",irrelevant,different_sense: nuclear-explosion archival document,4
+865,10.1111/j.1468-0351.2007.00302.x,The Polish wage inequality explosion<sup>1</sup>,irrelevant,different_sense - wage inequality explosion,5
+866,10.52342/2587-7666vte_2021_2_45_60,DEMOGRAPHIC EXPLOSION AND ITS EFFECTS IN THE XXI CENTURY,irrelevant,different_sense: demographic explosion,1
+867,10.7208/chicago/9780226613475.003.0024,Artificial Intelligence and Behavioral Economics,irrelevant,off_domain: behavioral economics of AI book chapter,2
+868,10.63313/ebm.9079,Study on Labubu Explosion Phenomenon and Consumption Driving Mechanisms,irrelevant,different_sense (consumer trend study),3
+869,10.1163/9789004346185.usao-06_468,"State Department, Fall-Out From a Nuclear Explosion in China, October 5, 1964, Secret, NARA.",irrelevant,different_sense: nuclear-explosion archival document,4
+870,10.21236/ad1012788,Personal Electronic Devices and the ISR Data Explosion: The Impact of Cyber Cameras on the Intelligence Community,irrelevant,different_sense - ISR data explosion,5
+871,10.1007/978-3-319-09668-1_3,Intelligence Explosion Quest for Humankind,unclear,book chapter on the intelligence-explosion quest; essay vs analysis undecidable,1
+872,10.1016/b978-0-08-034350-1.50004-8,IFAC/IFORS/IFIP/IASC/AFCET CONFERENCE ON ECONOMICS AND ARTIFICIAL INTELLIGENCE,irrelevant,venue_noise: conference front matter,2
+873,10.1007/978-3-030-54215-3_28,Transition of Combustion to Explosion and Decision Support Systems for Explosion Protection,irrelevant,different_sense (physical explosion engineering),3
+874,10.7208/chicago/9780226613475.003.0016,"Artificial Intelligence, Economics, and Industrial Organization",irrelevant,not_primary: overview book chapter on AI economics,4
+875,10.1111/joie.12117,"Cinematic Explosion: New Products, Unpredictabilty and Realized Quality in the Digital Era",irrelevant,different_sense - cinematic product explosion,5

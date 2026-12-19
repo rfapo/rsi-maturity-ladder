@@ -51,10 +51,17 @@ version explicitly). The v3 draft already carries the text-verifiable claim.
 
 ## 5. Round-4 search triage (G1)
 
-`data/round4/triage.csv` (consolidated when the title-level screeners
-finish): title-level proposals over the 875 raw registry hits. **To do:**
-spot-check the "irrelevant" calls, then decide whether the
-candidate/unclear set enters a full-text screening round.
+`data/round4/triage.csv`: title-level proposals over the 875 raw registry
+hits — 363 candidate_fulltext (within-batch duplicates flagged in the
+reason field), 142 unclear, 366 irrelevant (each with a reason category),
+4 already_in_corpus (registry/book versions of included studies, among them
+the CRC chapter version of `yampolskiy2015limits`). **To do:** spot-check
+the "irrelevant" calls, then decide whether the candidate + unclear set
+(~505 titles, fewer after cross-batch deduplication) enters a full-text
+screening round; the screeners' "most promising" shortlists are in their
+reports and include several works squarely on the review's axes (e.g. the
+Red Queen Gödel Machine, ReST, Strong Model Collapse, Toby Ord's dynamics
+of intelligence explosions, EXP-Bench, RSIGym).
 
 ## 6. Declarations and policy (author only)
 

@@ -133,6 +133,22 @@ def test_blind_coding_consistent_if_present():
     assert abs(agree / 97 - rep["fields"]["stratum"]["percent_agreement"]) < 1e-3
 
 
+def test_round4_triage_consistent_if_present():
+    f = DATA / "round4" / "triage.csv"
+    if not f.exists():
+        return
+    rows = read_csv(f)
+    assert len(rows) == 875
+    assert len({r["n"] for r in rows}) == 875
+    allowed = {"candidate_fulltext", "already_in_corpus", "irrelevant",
+               "unclear"}
+    for r in rows:
+        assert r["decision"] in allowed, r["n"]
+        assert r["reason"], f"triage decision without a reason: n={r['n']}"
+    cands = read_csv(DATA / "round4" / "new_candidates.csv")
+    assert {r["n"] for r in rows} == {r["n"] for r in cands}
+
+
 def test_mc_validation_if_present():
     f = RESULTS / "mc_validation.json"
     if not f.exists():
