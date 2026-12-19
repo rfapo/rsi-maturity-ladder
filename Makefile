@@ -63,3 +63,6 @@ clean: ## remove build artefacts (never the committed data or the corpus)
 help:
 	@grep -hE '^[a-z][a-z-]*:.*?## ' $(MAKEFILE_LIST) \
 	    | awk 'BEGIN{FS=":.*?## "}{printf "  \033[36m%-10s\033[0m %s\n", $$1, $$2}'
+
+blog-publish: ## copy the blog post to docs/ (served by GitHub Pages)
+	cp paper/blog-rsi.html docs/index.html
