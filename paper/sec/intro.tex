@@ -9,13 +9,14 @@ A single line between ``partial'' and ``full'' RSI, with the returns threshold o
 
 The paper does two things. It proposes a maturity framework of six levels, from assisted automation (L0) to a supercritical regime (L5), in which each level is defined by a measurable quantity and a statistical test, and four hypotheses that separate the claims above: that systems can improve their mechanisms of improvement (H1), that the gains persist over generations (H2), that they accelerate on a declared scale (H3), and that the process reaches a supercritical regime (H4). And it places \nIncl{} primary studies within that framework, read in three rounds and organized on seven axes: (1) systems that modify themselves, (2) measured capability for AI R\&D and observed acceleration, (3) loops that pass through data and weights, (4) verification and reward hacking, (5) known limits of LLMs, (6) formal limits, and (7) the economics of feedback.
 
-The contributions are five.
+The contributions are six.
 \begin{enumerate}[leftmargin=1.6em]
   \item A framework of levels L0 to L5 built on one operational quantity, the improver gain $D(k)$ measured from the same start under the same budget by an independent evaluator, with its increment $g_k$ and a test for each level (\cref{sec:ladder,sec:hypotheses}).
   \item Four conditions restated by level: an improver condition; a verification condition in which the inflation of gains by selection is a diagnostic and the audited gain is tested against its own null; a substrate condition that depends on the update mechanism; and a returns condition that applies to L5 alone, with the growth regimes that lie below it (\cref{sec:conditions}).
   \item A corpus of \nIncl{} studies with every extracted result tabulated (\cref{app:evidence}), each coded by its proximity to a contrast between improvers, by hypothesis, by type of evidence, by peer-review status and by experimental family, together with two audits of the extraction (\cref{sec:methods,sec:corpus}).
   \item A synthesis by hypothesis and stratum, with the status of each level and the sensitivity of the direction counts to nine restrictions of the corpus (\cref{sec:synthesis}).
   \item Nine quantities that a study must report for its result to be placed within the framework (\cref{sec:metrics}) and eight open measurements stated as refutable propositions (\cref{sec:gaps}).
+  \item A validation of the instrument itself, not only its application: a seeded Monte Carlo of the classification rules on trajectories with known regimes, including the boundary of the null (\cref{app:mc}), and a recoding of the corpus by a coder blind to the first, with agreement reported and disagreements adjudicated (\cref{sec:blind}).
 \end{enumerate}
 \Cref{sec:related} sets this framework against the instruments it builds on.
 

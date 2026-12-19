@@ -214,10 +214,14 @@ def test_mc_validation_if_present():
             rate = cfg["scenarios"][null]["rate"]
             assert rate["L2"] <= 0.06 and rate["L3_v3"] <= 0.06
             assert rate["L4_v3"] <= 0.06
+        # boundary of the composite null: type-I at or near nominal alpha
+        assert cfg["scenarios"]["boundary_delta"]["rate"]["L2"] <= 0.07
+        assert cfg["scenarios"]["one_flat_increment"]["rate"]["L3_v3"] <= 0.07
     # the generated LaTeX tables must match the JSON
     truth_tex = (ROOT / "paper/tables/mc_truth.tex").read_text()
     assert ("case A" in truth_tex) and ("case B" in truth_tex)
-    assert truth_tex.count("\\\\") == 8
+    assert ("null boundary" in truth_tex)
+    assert truth_tex.count("\\\\") == 10
 
 
 # ---------------------------------------------------------------- round 3

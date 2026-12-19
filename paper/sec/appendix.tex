@@ -207,11 +207,13 @@ The classification rules of \cref{tab:ladder} are validated on simulated
 trajectories with known behaviour, a validation proposed in external
 review. The package distributed with this paper implements it (\texttt{code/mc\_validation.py},
 seeded and dependency-free; full results in
-\texttt{results/mc\_validation.json}). Eight scenarios fix a true trajectory
-$D(k)$, among them the review's two counterexamples: positive but vanishing
+\texttt{results/mc\_validation.json}). Ten scenarios fix a true trajectory
+$D(k)$, among them the review's two counterexamples --- positive but vanishing
 increments whose advantage never clears $\delta$ (case~A), and losses that
 shrink, so that increments increase while the advantage deteriorates
-(case~B). Each simulated experiment observes $R$ independent runs of the
+(case~B) --- and two settings at the boundary of the composite null: a true
+advantage exactly at the margin $\delta$, and a persistent trajectory with
+one increment exactly zero. Each simulated experiment observes $R$ independent runs of the
 trajectory with Gaussian noise of scale $\sigma$ and AR(1) correlation
 $\rho$ across generations, and applies the tests of
 \cref{sec:conditions}: $D(k^{*})>\delta$ at a pre-declared generation for
@@ -264,10 +266,14 @@ Scenario & L2 & L3 cum. & L4 cum. & L4 ineq. & Intended \\
 \end{table}
 
 \Cref{tab:mcrates} gives the statistical side. Three findings carry over to
-the design of any experiment placed on the framework. First, the nominal error
-is controlled everywhere: no null, deteriorating or product-only scenario is
-classified at L2 or above at more than the nominal rate, at any noise level
-tried. Second, the strict per-generation tests are conservative to the point
+the design of any experiment placed on the framework. First, within the configurations simulated the nominal error is controlled:
+no null, deteriorating or product-only scenario is classified at L2 or above
+at more than the nominal rate at any noise level tried, and at the boundary
+of the composite null the behaviour is the intended one --- a true advantage
+exactly at $\delta$ is classified L2 at about the nominal 5\% whatever the
+noise, and a single zero increment holds the strict-L3 rate at or below the
+nominal level even when every other increment is detected. These are claims
+about the simulated configurations, not universal guarantees. Second, the strict per-generation tests are conservative to the point
 of having no power at realistic noise: with $\sigma=\delta$ and five runs,
 true persistence and true acceleration are never detected, because each
 increment is small against $\sqrt{2}\sigma$. Power appears only when the

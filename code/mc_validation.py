@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Monte Carlo validation of the ladder's classification rules (L2-L4).
 
-Implements the validation proposed in the v2 external review: generate
-trajectories with known behaviour, apply the ladder's statistical tests, and
-record false positives, power and regime-classification accuracy, under both
-the corrected v3 rules (cumulative: L3 requires L2 and all increments
-positive; L4 requires L3 and strictly increasing increments) and the v2 rules
-as written (L3: all increments positive; L4: increasing increments), to show
-what the correction changes.
+Generates trajectories with known behaviour, applies the framework's
+statistical tests, and records false positives, power and
+regime-classification accuracy, under the cumulative tests (L3 requires L2
+and all increments positive; L4 requires L3 and strictly increasing
+increments) and under non-cumulative variants, to show what cumulativity
+changes. Internal result keys keep the historical labels v2 (non-cumulative)
+and v3 (cumulative).
 
 Model
 -----
@@ -35,13 +35,19 @@ product_only        product improves, improver does not: D(k) = 0
                     (L1 story; no L2).
 single_gain         D jumps to 2*delta at k=1, flat after (L2, not L3).
 vanishing_sub_delta g_k > 0 always but D(K) = 0.5*delta < delta
-                    (the review's case A: v2 called it L3; v3 must not).
+                    (the review's case A: non-cumulative L3 fires; cumulative must not).
 persistent          g_k = const > 0, D(K) = 3*delta (L2+L3, not L4).
 accelerated         g_k strictly increasing, D(K) approx 4*delta (L2+L3+L4).
 shrinking_losses    D(k) = -(0.4, 0.7, 0.9, 1.0, ...) scaled over K: losses
                     shrink, increments increase while D deteriorates
-                    (the review's case B: v2's L4 inequality holds; v3 must
-                    never call it acceleration).
+                    (the review's case B: the bare L4 inequality holds; the
+                    cumulative tests must never call it acceleration).
+boundary_delta      D(k) = delta exactly, flat: the boundary of the L2
+                    composite null (the empirical L2 rate is the type-I
+                    error at the boundary; intended classification: none).
+one_flat_increment  increments positive except one exactly zero, D(K) =
+                    3*delta: the boundary of the strict-L3 null (intended:
+                    L2, never L3).
 bounded_scale       the accelerated trajectory squashed by a ceiling at
                     4.5*delta: increments shrink near the ceiling, so L4 on
                     the raw scale is expected to fail (the scale caveat).
@@ -105,6 +111,18 @@ def trajectory(name: str, K: int) -> list[float]:
             cap = 4.5 * DELTA
             D = [cap * (1 - math.exp(-d / (0.55 * cap))) for d in D]
         return D
+    if name == "boundary_delta":
+        return [DELTA] * K
+    if name == "one_flat_increment":
+        inc = [3.0 * DELTA / (K - 1)] * K
+        inc[K // 2] = 0.0
+        D, acc = [], 0.0
+        for g in inc:
+            acc += g
+            D.append(acc)
+        # rescale so D(K) = 3*delta despite the zero increment
+        scale = 3.0 * DELTA / D[-1]
+        return [d * scale for d in D]
     if name == "shrinking_losses":
         # the review's case B, scaled over K: D worsens, increments increase
         base = [-0.4, -0.7, -0.9, -1.0]
@@ -117,13 +135,15 @@ def trajectory(name: str, K: int) -> list[float]:
     raise ValueError(name)
 
 
-SCENARIOS = ["null_selection", "product_only", "single_gain",
-             "vanishing_sub_delta", "persistent", "accelerated",
-             "shrinking_losses", "bounded_scale"]
+SCENARIOS = ["null_selection", "product_only", "boundary_delta",
+             "single_gain", "vanishing_sub_delta", "one_flat_increment",
+             "persistent", "accelerated", "shrinking_losses",
+             "bounded_scale"]
 
 # expected classification under the corrected (v3) rules
 EXPECTED = {"null_selection": "none", "product_only": "none",
-            "single_gain": "L2", "vanishing_sub_delta": "none",
+            "boundary_delta": "none", "single_gain": "L2",
+            "vanishing_sub_delta": "none", "one_flat_increment": "L2",
             "persistent": "L3", "accelerated": "L4",
             "shrinking_losses": "none", "bounded_scale": "L3"}
 

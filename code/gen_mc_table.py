@@ -11,15 +11,17 @@ R = json.loads((ROOT / "results/mc_validation.json").read_text())
 
 NAMES = {"null_selection": "Selection among equivalent proposals",
          "product_only": "Product improves, improver does not",
+         "boundary_delta": "True advantage exactly at $\\delta$ (null boundary)",
+         "one_flat_increment": "One increment exactly zero (strict-L3 boundary)",
          "single_gain": "Single gain above $\\delta$, then flat",
          "vanishing_sub_delta": "Positive, vanishing increments below $\\delta$ (case A)",
          "persistent": "Constant positive increments",
          "accelerated": "Increasing increments",
          "shrinking_losses": "Shrinking losses (case B)",
          "bounded_scale": "Increasing increments under a score ceiling"}
-ORDER = ["null_selection", "product_only", "single_gain",
-         "vanishing_sub_delta", "persistent", "accelerated",
-         "shrinking_losses", "bounded_scale"]
+ORDER = ["null_selection", "product_only", "boundary_delta", "single_gain",
+         "vanishing_sub_delta", "one_flat_increment", "persistent",
+         "accelerated", "shrinking_losses", "bounded_scale"]
 EXP = {"none": "none", "L2": "L2", "L3": "L3", "L4": "L4"}
 
 

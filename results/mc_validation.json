@@ -20,6 +20,14 @@
    "L4_v3": false,
    "expected_v3": "none"
   },
+  "boundary_delta": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
   "single_gain": {
    "L2": true,
    "L3_v2": false,
@@ -35,6 +43,14 @@
    "L4_v2_inequality": false,
    "L4_v3": false,
    "expected_v3": "none"
+  },
+  "one_flat_increment": {
+   "L2": true,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L2"
   },
   "persistent": {
    "L2": true,
@@ -86,6 +102,14 @@
    "L4_v3": false,
    "expected_v3": "none"
   },
+  "boundary_delta": {
+   "L2": false,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "none"
+  },
   "single_gain": {
    "L2": true,
    "L3_v2": false,
@@ -101,6 +125,14 @@
    "L4_v2_inequality": false,
    "L4_v3": false,
    "expected_v3": "none"
+  },
+  "one_flat_increment": {
+   "L2": true,
+   "L3_v2": false,
+   "L3_v3": false,
+   "L4_v2_inequality": false,
+   "L4_v3": false,
+   "expected_v3": "L2"
   },
   "persistent": {
    "L2": true,
@@ -166,31 +198,53 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.571,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.571
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.0045,
+      "L2": 0.0485,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
-     "v3_classification_accuracy": 0.9955
+     "v3_classification_accuracy": 0.9515
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.582,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.582
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0055,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9945
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 0.9745,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.9745
     },
     "persistent": {
      "rate": {
-      "L2": 0.973,
+      "L2": 0.97,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -201,7 +255,7 @@
     },
     "accelerated": {
      "rate": {
-      "L2": 1.0,
+      "L2": 0.999,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -223,7 +277,7 @@
     },
     "bounded_scale": {
      "rate": {
-      "L2": 0.9965,
+      "L2": 0.997,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -264,31 +318,53 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 0.9965
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.316,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.316
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.012,
+      "L2": 0.055,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
-     "v3_classification_accuracy": 0.988
+     "v3_classification_accuracy": 0.945
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.3275,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.3275
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.006,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.994
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 0.7185,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.7185
     },
     "persistent": {
      "rate": {
-      "L2": 0.7285,
+      "L2": 0.7005,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -299,7 +375,7 @@
     },
     "accelerated": {
      "rate": {
-      "L2": 0.9415,
+      "L2": 0.931,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -321,7 +397,7 @@
     },
     "bounded_scale": {
      "rate": {
-      "L2": 0.8645,
+      "L2": 0.8725,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -362,26 +438,48 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.906,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.906
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.0,
+      "L2": 0.044,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
+     "v3_classification_accuracy": 0.956
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.89,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.89
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0015,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9985
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
      "v3_classification_accuracy": 1.0
     },
     "persistent": {
@@ -460,42 +558,64 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 0.9995
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.5815,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.5815
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.002,
+      "L2": 0.044,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
-     "v3_classification_accuracy": 0.998
+     "v3_classification_accuracy": 0.956
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.589,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.589
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0055,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9945
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 0.9785,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.9785
     },
     "persistent": {
      "rate": {
-      "L2": 0.974,
-      "L3_v3": 0.0005,
-      "L3_v2": 0.0005,
+      "L2": 0.968,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "L3",
-     "v3_classification_accuracy": 0.0005
+     "v3_classification_accuracy": 0.0
     },
     "accelerated": {
      "rate": {
-      "L2": 1.0,
+      "L2": 0.999,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -517,7 +637,7 @@
     },
     "bounded_scale": {
      "rate": {
-      "L2": 0.9975,
+      "L2": 0.9985,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -558,31 +678,53 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.577,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.577
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.0045,
+      "L2": 0.053,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
-     "v3_classification_accuracy": 0.9955
+     "v3_classification_accuracy": 0.947
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.5825,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.5825
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0035,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9965
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 0.971,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.971
     },
     "persistent": {
      "rate": {
-      "L2": 0.9735,
+      "L2": 0.9835,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -615,7 +757,7 @@
     },
     "bounded_scale": {
      "rate": {
-      "L2": 0.9985,
+      "L2": 0.9975,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -656,16 +798,27 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
+    "boundary_delta": {
+     "rate": {
+      "L2": 0.046,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.954
+    },
     "single_gain": {
      "rate": {
-      "L2": 0.9675,
+      "L2": 0.972,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "L2",
-     "v3_classification_accuracy": 0.9675
+     "v3_classification_accuracy": 0.972
     },
     "vanishing_sub_delta": {
      "rate": {
@@ -676,6 +829,17 @@
       "L4_v2": 0.0
      },
      "expected_v3": "none",
+     "v3_classification_accuracy": 1.0
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
      "v3_classification_accuracy": 1.0
     },
     "persistent": {
@@ -754,31 +918,53 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 0.9925
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.2425,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.2425
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.015,
+      "L2": 0.0515,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
-     "v3_classification_accuracy": 0.985
+     "v3_classification_accuracy": 0.9485
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.2475,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.2475
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0185,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9815
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 0.581,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.581
     },
     "persistent": {
      "rate": {
-      "L2": 0.564,
+      "L2": 0.5795,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -789,7 +975,7 @@
     },
     "accelerated": {
      "rate": {
-      "L2": 0.857,
+      "L2": 0.8645,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -811,7 +997,7 @@
     },
     "bounded_scale": {
      "rate": {
-      "L2": 0.7805,
+      "L2": 0.7775,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -852,6 +1038,17 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
+    "boundary_delta": {
+     "rate": {
+      "L2": 0.0485,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9515
+    },
     "single_gain": {
      "rate": {
       "L2": 1.0,
@@ -874,16 +1071,27 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0375,
+      "L3_v2": 0.0375,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.9625
+    },
     "persistent": {
      "rate": {
       "L2": 1.0,
-      "L3_v3": 0.872,
-      "L3_v2": 0.872,
+      "L3_v3": 0.8635,
+      "L3_v2": 0.8635,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "L3",
-     "v3_classification_accuracy": 0.872
+     "v3_classification_accuracy": 0.8635
     },
     "accelerated": {
      "rate": {
@@ -910,13 +1118,13 @@
     "bounded_scale": {
      "rate": {
       "L2": 1.0,
-      "L3_v3": 0.288,
-      "L3_v2": 0.288,
+      "L3_v3": 0.2945,
+      "L3_v2": 0.2945,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "L3",
-     "v3_classification_accuracy": 0.288
+     "v3_classification_accuracy": 0.2945
     }
    }
   },
@@ -950,6 +1158,17 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
+    "boundary_delta": {
+     "rate": {
+      "L2": 0.0455,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9545
+    },
     "single_gain": {
      "rate": {
       "L2": 1.0,
@@ -972,6 +1191,17 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 1.0,
+      "L3_v3": 0.0425,
+      "L3_v2": 0.0425,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.9575
+    },
     "persistent": {
      "rate": {
       "L2": 1.0,
@@ -986,13 +1216,13 @@
     "accelerated": {
      "rate": {
       "L2": 1.0,
-      "L3_v3": 0.971,
-      "L3_v2": 0.971,
-      "L4_v3": 0.4105,
-      "L4_v2": 0.4185
+      "L3_v3": 0.975,
+      "L3_v2": 0.975,
+      "L4_v3": 0.4225,
+      "L4_v2": 0.4325
      },
      "expected_v3": "L4",
-     "v3_classification_accuracy": 0.4105
+     "v3_classification_accuracy": 0.4225
     },
     "shrinking_losses": {
      "rate": {
@@ -1048,31 +1278,53 @@
      "expected_v3": "none",
      "v3_classification_accuracy": 1.0
     },
-    "single_gain": {
+    "boundary_delta": {
      "rate": {
-      "L2": 0.5855,
-      "L3_v3": 0.0,
-      "L3_v2": 0.0,
-      "L4_v3": 0.0,
-      "L4_v2": 0.0
-     },
-     "expected_v3": "L2",
-     "v3_classification_accuracy": 0.5855
-    },
-    "vanishing_sub_delta": {
-     "rate": {
-      "L2": 0.004,
+      "L2": 0.052,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
       "L4_v2": 0.0
      },
      "expected_v3": "none",
-     "v3_classification_accuracy": 0.996
+     "v3_classification_accuracy": 0.948
+    },
+    "single_gain": {
+     "rate": {
+      "L2": 0.577,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.577
+    },
+    "vanishing_sub_delta": {
+     "rate": {
+      "L2": 0.0055,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "none",
+     "v3_classification_accuracy": 0.9945
+    },
+    "one_flat_increment": {
+     "rate": {
+      "L2": 0.978,
+      "L3_v3": 0.0,
+      "L3_v2": 0.0,
+      "L4_v3": 0.0,
+      "L4_v2": 0.0
+     },
+     "expected_v3": "L2",
+     "v3_classification_accuracy": 0.978
     },
     "persistent": {
      "rate": {
-      "L2": 0.9735,
+      "L2": 0.9805,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
@@ -1105,7 +1357,7 @@
     },
     "bounded_scale": {
      "rate": {
-      "L2": 0.997,
+      "L2": 0.999,
       "L3_v3": 0.0,
       "L3_v2": 0.0,
       "L4_v3": 0.0,
