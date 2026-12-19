@@ -1,8 +1,8 @@
 # RSI Maturity Ladder
 
-**An operational maturity ladder for recursive self-improvement claims, and a structured review of 107 studies.**
+**An operational maturity framework for recursive self-improvement claims, and a structured review of 121 studies.**
 
-Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Ladder and a Structured Evidence Review* by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026. The committed PDF is the delivered **version 2**; the LaTeX sources in `paper/` carry the **version 3 draft**, which implements the second external review's corrections (CI builds it from source).
+Evidence-review package for *On the Viability of Recursive Self-Improvement in AI: A Maturity Framework and a Structured Evidence Review* by [Rodrigo Paiva](mailto:rfapo@cesar.school) (CESAR School, Recife, Brazil), December 2026. The LaTeX sources in `paper/` are the current revised manuscript (CI builds it from source); `rsi-maturity-ladder-v2.pdf` is the earlier delivered version, kept for reference.
 
 📄 **[Read the paper](paper/rsi-maturity-ladder-v2.pdf)** · 🔬 [Rebuild the corpus](#reproducing) · 🗺️ [What remains open](GAPS.md) · 📰 [Lay-audience post (PT-BR)](paper/blog-rsi.html) — a no-FOMO walkthrough of what the evidence does and does not show
 
@@ -23,7 +23,7 @@ $$D(k) = \mathbb{E}_s\big[u(I_k(s,B)) - u(I_0(s,B))\big], \qquad g_k = D(k) - D(
 $s$, same budget $B$, utility $u$ measured on held-out tasks by an evaluator
 independent of the selection loop.
 
-## The ladder
+## The framework
 
 | Level | Claim | Operational criterion |
 |---|---|---|
@@ -70,7 +70,7 @@ persistence under matched budgets and independent evaluation remains
 unresolved; accelerating improvement and supercritical feedback are not
 established by the corpus examined.
 
-## What this package adds (round 3, 18 Dec 2026)
+## What this package adds (rounds 3--5, December 2026)
 
 1. **A corpus retrieval agent** (`code/download_corpus.py`). Rebuilds the
    full-text corpus from arXiv, OpenAlex-listed OA locations, ACL Anthology
@@ -89,20 +89,18 @@ established by the corpus examined.
    candidates** (two with candidate-level identity only), **1 overlap** with
    an included study (Huang et al. 2023), **2 not retrievable** by automation
    (NBER and OpenReview bot walls), **3 identities still unestablished**
-   (Chan 2026, Davidson 2023, Halperin 2024). Decisions are **proposals by an
-   AI reader-extractor, pending human adjudication** — consistent with the v2
-   reviewer's instruction that the human audit of the six direct studies has
-   priority over corpus growth.
-4. **A v3 draft of the manuscript** (`paper/`, version 3 in preparation)
-   implementing the second review's P0 corrections: cumulative L2–L4 tests
+   (Chan 2026, Davidson 2023, Halperin 2024). These proposals were subsequently
+   adjudicated under the published relevance gate (item 10).
+4. **The revised manuscript** (`paper/`), implementing the second review's
+   P0 corrections: cumulative L2–L4 tests
    (G10), SpecRSI restated as indicative — its design does not identify
    $g_k$ (G11), the Hyperagents × Surina attribution fixed with the
    reviewer's wording (G12), per-level statistical tests specified (G13),
    four renumbered hypotheses with dependencies stated (G14), $A(t)$/$D(k)$
    separated (G15), and the formal-precision fixes of G18.
-5. **A Monte Carlo validation of the ladder's rules**
-   (`code/mc_validation.py`, seeded, stdlib-only): the v2 rules misclassify
-   the review's two counterexamples, the corrected rules classify all eight
+5. **A Monte Carlo validation of the framework's rules**
+   (`code/mc_validation.py`, seeded, stdlib-only): non-cumulative variants misclassify
+   the review's two counterexamples, the cumulative tests classify all eight
    known-regime scenarios as intended, nominal error is controlled, and the
    power analysis shows an experiment must be sized for the smallest
    per-generation increment. Appendix tables are generated from

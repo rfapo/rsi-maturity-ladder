@@ -7,7 +7,7 @@ This is a structured review of evidence carried out in three rounds, with an ext
 
 \subsection{Question and eligibility}
 
-The question is how far up the ladder of \cref{tab:ladder} the evidence reaches for systems built on LLMs, and what it says about hypotheses H1 to H4. It was divided into sub-questions on seven axes: whether a self-improvement loop has been demonstrated and at which level of the system; whether the improver was compared or only its product; what measurements of AI R\&D capability show; what happens when the loop passes through data and weights; whether verification holds under optimization; which known limits of LLMs affect the loop; whether a formal limit exists; and whether the economic feedback reaches a critical value.
+The question is how far up the levels of \cref{tab:ladder} the evidence reaches for systems built on LLMs, and what it says about hypotheses H1 to H4. It was divided into sub-questions on seven axes: whether a self-improvement loop has been demonstrated and at which level of the system; whether the improver was compared or only its product; what measurements of AI R\&D capability show; what happens when the loop passes through data and weights; whether verification holds under optimization; which known limits of LLMs affect the loop; whether a formal limit exists; and whether the economic feedback reaches a critical value.
 
 A record was eligible if it was a primary study (an implemented system, a measurement, an experiment, a theorem, a calibrated model or a conceptual analysis of limits) bearing directly on one sub-question, published between 2003 and December 2026, with a full text that could be read. Peer-reviewed articles, preprints, working papers and technical reports with data were accepted. Essays without data or a formal model, news items, narrative scenarios, proposals without results, secondary sources, and texts of which only the abstract could be read were excluded and are listed (\cref{app:excluded}).
 
@@ -19,11 +19,11 @@ Each included study was opened in full text and passed through one form: what th
 
 \subsection{External review and second audit}
 
-The first version was then examined twice. A critical review of the manuscript identified nine gaps, five studies recorded as preprints that had been published in reviewed venues, and five relevant works absent from the corpus. A second audit was performed with another large language model (ChatGPT, developed by OpenAI), which had the manuscript and the review before it and was therefore not blind to the first coding. It did three things. It coded each of the 81 studies for its \emph{proximity} to a contrast between improvers (\cref{tab:coding}). It checked passages of the primary sources for 19 of the 81 studies and for 8 further works. And it ran a complementary web search of nine queries, logged verbatim, that returned 54 records: 12 probable duplicates, 8 already in the corpus, 7 excluded on sight and 27 candidates (\cref{app:searchlog}).
+The manuscript and corpus were then examined twice. A critical external review identified nine gaps, five studies recorded as preprints that had been published in reviewed venues, and five relevant works absent from the corpus. A second audit was performed with another large language model (ChatGPT, developed by OpenAI), which had the manuscript and the review before it and was therefore not blind to the first coding. It did three things. It coded each of the 81 studies for its \emph{proximity} to a contrast between improvers (\cref{tab:coding}). It checked passages of the primary sources for 19 of the 81 studies and for 8 further works. And it ran a complementary web search of nine queries, logged verbatim, that returned 54 records: 12 probable duplicates, 8 already in the corpus, 7 excluded on sight and 27 candidates (\cref{app:searchlog}).
 
 \subsection{Round 2}
 
-The first reviewer then assessed all 27 candidates and the 5 works named in the review. The arXiv registry confirmed the 23 arXiv identifiers among them with the titles given. Twenty-six studies were read and included; 4 were excluded after being opened (2 surveys, 1 benchmark not specific to AI R\&D, 1 proposal without results); 1 was the same study as one already in the corpus; and 1 could not be retrieved (\cref{fig:flow}). Nineteen of the 26 were read through the same retrieval tool, two through the tool and in the text of the PDF, and five in the text of the PDF alone: one of these whole and four in the sections that carry the statements used here. For two of the nineteen, long documents of which the tool had covered only the first part, the abstract, the theorems and the experiments were then read in the PDF text. The mode of reading of every study is recorded in the data file. In addition, the passages that carry the numbers quoted for the direct stratum and for the corrections of this version were checked in the text of the source PDFs, and the claims of the review and of the second audit that we adopt were each checked at the source before use. The corpus has \nIncl{} studies.
+The first reviewer then assessed all 27 candidates and the 5 works named in the review. The arXiv registry confirmed the 23 arXiv identifiers among them with the titles given. Twenty-six studies were read and included; 4 were excluded after being opened (2 surveys, 1 benchmark not specific to AI R\&D, 1 proposal without results); 1 was the same study as one already in the corpus; and 1 could not be retrieved (\cref{fig:flow}). Nineteen of the 26 were read through the same retrieval tool, two through the tool and in the text of the PDF, and five in the text of the PDF alone: one of these whole and four in the sections that carry the statements used here. For two of the nineteen, long documents of which the tool had covered only the first part, the abstract, the theorems and the experiments were then read in the PDF text. The mode of reading of every study is recorded in the data file. In addition, the passages that carry the numbers quoted for the direct stratum and for the audit corrections were checked in the text of the source PDFs, and the claims of the review and of the second audit that we adopt were each checked at the source before use. After round 2 the corpus had 107 studies.
 
 \begin{figure}[t]
 \centering
@@ -45,18 +45,18 @@ The first reviewer then assessed all 27 candidates and the 5 works named in the 
   \draw[flow] (c.south) |- (g.west);
   \draw[flow] (f.south) |- (g.east);
 \end{tikzpicture}
-\caption{Flow of records in the two rounds. Open boxes give the records that left the flow at each step and the reason. The 29 records of round 1 that were never opened, the records excluded in either round and the complete log of the complementary search are in \cref{app:excluded,app:searchlog}.}
+\caption{Flow of records in rounds 1 and 2; round 3 is described in \cref{sec:round3}. Open boxes give the records that left the flow at each step and the reason. The 29 records of round 1 that were never opened, the records excluded in either round and the complete log of the complementary search are in \cref{app:excluded,app:searchlog}.}
 \label{fig:flow}
 \end{figure}
 
-\subsection{Round 3 (this version)}
+\subsection{Round 3}
 \label{sec:round3}
 
-The round of this version closed the two retrieval debts of round 1 and added a relevance gate so that the corpus would not grow without bound. First, the 29 records of round 1 that had never been opened were resolved against registries with logged queries, retrieved where an open-access text exists, and screened in full text: 24 were eligible, 1 was already in the corpus, 2 are behind access walls and 3 could not be identified. Second, a fresh search with 13 literal, logged query strings was run against five registries (arXiv API, OpenAlex, Crossref, DBLP, Semantic Scholar), returning 914 unique records, of which 37 were already in the corpus; the remainder were screened at title level and 13 were read in full text.
+Round 3 closed the two retrieval debts of round 1 and added a relevance gate so that the corpus would not grow without bound. First, the 29 records of round 1 that had never been opened were resolved against registries with logged queries, retrieved where an open-access text exists, and screened in full text: 24 were eligible, 1 was already in the corpus, 2 are behind access walls and 3 could not be identified. Second, a fresh search with 13 literal, logged query strings was run against five registries (arXiv API, OpenAlex, Crossref, DBLP, Semantic Scholar), returning 914 unique records, of which 37 were already in the corpus; the remainder were screened at title level and 13 were read in full text.
 
 Because most of what is eligible adds citations without changing any sentence, inclusion in this round required passing a relevance gate, published with the data: a study enters only if it is a direct improver contrast (R1), fills a mechanism, formal-result or measurement gap that no included study covers (R2), contradicts or materially qualifies a conclusion of this manuscript (R3), or is the foundational statement of a concept the manuscript uses (R4, at most two). Everything else is excluded under one of nine predefined codes (duplicate, family-redundant, not primary, off-axis, inaccessible, identity unresolved, domain instance, superseded, metadata suspect), each decision carrying a one-line justification. Fourteen studies entered: six from the round-1 backlog and eight from the new search. The screening, the gate decisions and the extraction forms were produced by automated readers, and the final adjudication was made by an automated reviewer at the author's explicit instruction; no person screened, read or adjudicated, and the full decision files, including every exclusion, are in the replication package.
 
-The strength grade of the first version (A, B, C) combined three things that vary independently: whether a study was peer reviewed, what kind of evidence it offers, and how sound its design is. A reviewed paper can have narrow external validity, a preprint can report a careful experiment, and a correct theorem can have little bearing on real systems. The grade is retired, and each study now carries the separate fields of \cref{tab:coding}; the old grades remain in the data file as a record.
+Each study carries the separate fields of \cref{tab:coding} rather than a single strength grade, because such a grade would combine three things that vary independently: whether a study was peer reviewed, what kind of evidence it offers, and how sound its design is. A reviewed paper can have narrow external validity, a preprint can report a careful experiment, and a correct theorem can have little bearing on real systems. A legacy single grade remains in the data file as a record.
 
 \begin{table}[t]
 \centering
@@ -75,7 +75,7 @@ Stratum & D direct & Compares an earlier and a later improver, or is designed to
  & & Coder 2 for the 81 studies of round 1; coder 1 for round 2 \\
 \addlinespace
 Hypothesis & H1, H2, H4, context & The hypothesis of \cref{sec:hypotheses} that the study mainly informs; derived from axis and stratum (direct and meta-research $\to$ H1; axes 1, 3, 4 $\to$ H2; axis 7 $\to$ H4; else context), with two exceptions coded by judgment, the theory studies whose object is the supercritical regime itself \citep{burtsev2026criticality,yampolskiy2015limits}. H3, acceleration, has no coding bucket: no study reports the quantity it needs, and the evidence on it is read from the multi-round trajectories of the direct stratum \\
-Direction & S, M, A, N & Supports, mixed, against or neutral towards viability, on the scale of the first version; coder 1's judgement, kept as a description only \\
+Direction & S, M, A, N & Supports, mixed, against or neutral towards viability, on a legacy descriptive scale; coder 1's judgement, kept as a description only \\
 Evidence type & E, T, M, C, R, X & Experiment or measurement; theorem; calibrated model or estimate; conceptual analysis; report whose data third parties cannot verify; meta-research \\
 Peer review & confirmed, unconfirmed & Confirmed on a venue named by the arXiv record, a Crossref or OpenAlex record, a proceedings page or the paper's first page; workshops are not counted \\
 Family & label & Studies that share an experiment, a system lineage or a benchmark \\
@@ -85,11 +85,11 @@ Family & label & Studies that share an experiment, a system lineage or a benchma
 
 Both codings are preserved. They are not independent, since coder 2 saw coder 1's codes, and they measure different constructs, so no agreement statistic is computed between them and none should be. The strata assigned by coder 2 were adopted for the 81 studies without change. The 26 studies of round 2 were coded by coder 1 alone. For the studies of the direct stratum, six domains of risk of bias were assessed from the text of the papers: whether the two improvers start from the same artefacts under the same budget; whether evaluation is held out from selection; the number of independent runs; whether uncertainty is reported; whether information available to the two arms is controlled; and whether the result has been reproduced by another group (\cref{tab:direct}).
 
-\subsection{A third automated coding, blind to the first (version 3)}
+\subsection{A third automated coding, blind to the first}
 \label{sec:blind}
 
-For this version a third automated coder (Claude, December 2026, running in
-the replication package) recoded the corpus from the source texts alone. The
+A third automated coder (Claude), running in the replication package,
+recoded the corpus from the source texts alone. The
 coder received only the coding schema and the extracted full texts in the
 package's corpus directory, and was instructed not to open the data files,
 the manuscript or the notes, so unlike coder 2 it is blind to the published
@@ -109,13 +109,12 @@ one was accepted (a theorems paper misfiled as indirect,
 \citealp{fu2025selfverification}, now stratum T) and the rest keep the
 published code, with a one-line rationale per decision in
 \texttt{data/coding/adjudication\_coder3.csv}. The agreement figures above
-are measured against the coding as published in version 2, before that
-adjudication; the blind codes themselves are in
+are measured against the coding before that adjudication; the blind codes themselves are in
 \texttt{data/coding/blind\_coding.csv}.
 
 \subsection{Audit of publication status}
 
-The review showed that the first version undercounted reviewed studies. For this version the OpenAlex record attached to the arXiv identifier was read for \nAuditChecked{} studies not yet confirmed as reviewed (\nAuditCheckedOne{} of round 1 and 8 of round 2), one record at a time, and a venue was accepted when the record names a published version in a conference or a journal. This gave a venue for \nAuditFound{} of them, the five named in the review included. One further record names a workshop, which is not counted, and the two journal versions among them were also confirmed in Crossref. With the arXiv comments, proceedings pages and first pages already used, peer review is confirmed for \nPeer{} of the \nIncl{} studies: \nPeerOne{} of the 81 of round 1, where the first version had graded \nPeerVone{} as reviewed empirical or formal results and had left two reviewed conceptual articles outside that grade, and \nPeerTwo{} of the 26 of round 2. The count remains a lower bound, and a record in OpenAlex can itself be wrong.
+ArXiv comments and first pages alone undercount published venues, so the OpenAlex record attached to the arXiv identifier was read for \nAuditChecked{} studies not yet confirmed as reviewed (\nAuditCheckedOne{} of round 1 and 8 of round 2), one record at a time, and a venue was accepted when the record names a published version in a conference or a journal. This gave a venue for \nAuditFound{} of them, the five named in the review included. One further record names a workshop, which is not counted, and the two journal versions among them were also confirmed in Crossref. With the arXiv comments, proceedings pages and first pages already used, peer review is confirmed for \nPeer{} of the \nIncl{} studies: \nPeerOne{} of the 81 of round 1, \nPeerTwo{} of the 26 of round 2 and \nPeerThree{} of the \nRoundThree{} of round 3. The count remains a lower bound, and a record in OpenAlex can itself be wrong.
 
 \subsection{Audit of extracted numbers}
 
