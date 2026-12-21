@@ -64,8 +64,10 @@ help:
 	@grep -hE '^[a-z][a-z-]*:.*?## ' $(MAKEFILE_LIST) \
 	    | awk 'BEGIN{FS=":.*?## "}{printf "  \033[36m%-10s\033[0m %s\n", $$1, $$2}'
 
-blog-publish: ## copy the blog post to docs/ (served by GitHub Pages)
+blog-publish: ## copy the blog post (PT + EN) to docs/ (served by GitHub Pages)
 	cp paper/blog-rsi.html docs/index.html
+	cp paper/blog-rsi.html docs/blog-rsi.html
+	cp paper/blog-rsi-en.html docs/blog-rsi-en.html
 
 tables: ## regenerate numbers.tex, corpus counts, sensitivity and the evidence map from data/
 	$(PYTHON) code/gen_tables.py
