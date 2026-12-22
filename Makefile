@@ -68,6 +68,7 @@ blog-publish: ## copy the blog post (PT + EN) to docs/ (served by GitHub Pages)
 	cp paper/blog-rsi.html docs/index.html
 	cp paper/blog-rsi.html docs/blog-rsi.html
 	cp paper/blog-rsi-en.html docs/blog-rsi-en.html
+	cp paper/blog_assets/og-image.jpg docs/og-image.jpg
 
 tables: ## regenerate numbers.tex, corpus counts, sensitivity and the evidence map from data/
 	$(PYTHON) code/gen_tables.py
